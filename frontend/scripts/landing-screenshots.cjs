@@ -29,6 +29,11 @@ const points = (pairs) => pairs.map(([label, value]) => ({ label, value: String(
 
 const TEXT = {
   en: {
+    isEn: true,
+    party1: 'Apex Construction Materials Ltd.',
+    party2: 'Northgate Logistics Ltd.',
+    party3: 'Northern Metal Works Ltd.',
+    party4: 'Thames Food Group Ltd.',
     user: 'Sarah Miller',
     company: 'Miller Building Supply Ltd.',
     conversationTitle: 'Which customer invoices are overdue?',
@@ -129,7 +134,7 @@ function widgetData(key) {
 function conversation(text) {
   const proposal = {
     id: 512, action_name: 'invoice.create', resource: 'invoice', operation: 'create', target_id: '',
-    action_input: { party: 'Anadolu Yapı Malzemeleri A.Ş.', issue_date: '2026-10-13', due_date: '2026-11-12', lines: [{ description: text.line, quantity: '12.00', unit_price: '3450.00' }] },
+    action_input: { party: (text.party1 || 'Anadolu Yapı Malzemeleri A.Ş.'), issue_date: '2026-10-13', due_date: '2026-11-12', lines: [{ description: text.line, quantity: '12.00', unit_price: '3450.00' }] },
     preview: { target_label: '', reason: text.reason, changes: [] },
     summary: '', status: 'pending', can_approve: true, requested_by_username: 'ayse', resolved_by_username: null, result: null, error: '',
   }
@@ -141,9 +146,9 @@ function conversation(text) {
       message(2, 'assistant', text.a1, [{
         type: 'table', title: text.t1, resource: 'invoice', columns: ['party', 'due_date', 'days_overdue', 'balance_due'], total: 3,
         rows: [
-          { party: 'Ege Lojistik A.Ş.', due_date: '2026-09-09', days_overdue: 34, balance_due: '21400.00' },
+          { party: (text.party2 || 'Ege Lojistik A.Ş.'), due_date: '2026-09-09', days_overdue: 34, balance_due: '21400.00' },
           { party: 'Karadeniz Tekstil Ltd. Şti.', due_date: '2026-09-28', days_overdue: 15, balance_due: '13200.00' },
-          { party: 'Marmara Gıda Ltd. Şti.', due_date: '2026-10-06', days_overdue: 7, balance_due: '8000.00' },
+          { party: (text.party4 || 'Marmara Gıda Ltd. Şti.'), due_date: '2026-10-06', days_overdue: 7, balance_due: '8000.00' },
         ],
       }]),
       message(3, 'user', text.q2),
@@ -158,7 +163,9 @@ function conversation(text) {
 }
 
 function auditLog(text) {
-  const people = { ayse: { id: 2, username: 'ayse', full_name: 'Ayşe Demir' }, mehmet: { id: 3, username: 'mehmet', full_name: 'Mehmet Kaya' }, zeynep: { id: 4, username: 'zeynep', full_name: 'Zeynep Arslan' } }
+  const people = text.isEn
+    ? { ayse: { id: 2, username: 'sarah', full_name: 'Sarah Miller' }, mehmet: { id: 3, username: 'david', full_name: 'David Clark' }, zeynep: { id: 4, username: 'emma', full_name: 'Emma Wilson' } }
+    : { ayse: { id: 2, username: 'ayse', full_name: 'Ayşe Demir' }, mehmet: { id: 3, username: 'mehmet', full_name: 'Mehmet Kaya' }, zeynep: { id: 4, username: 'zeynep', full_name: 'Zeynep Arslan' } }
   const can = { can_revert: true, reason: null }
   const entry = (id, time, user, channel, action, label, extra = {}) => {
     const [resource, operation] = action.split('.')
@@ -168,12 +175,12 @@ function auditLog(text) {
   return {
     count: 8, next: null, previous: null,
     results: [
-      entry(418, '14:32', 'ayse', 'ai', 'invoice.create', 'INV-128 Anadolu Yapı Malzemeleri A.Ş.', { after: { id: 128 } }),
+      entry(418, '14:32', 'ayse', 'ai', 'invoice.create', (text.isEn ? 'INV-128 Apex Construction Materials Ltd.' : 'INV-128 Anadolu Yapı Malzemeleri A.Ş.'), { after: { id: 128 } }),
       entry(417, '14:10', 'mehmet', 'manual', 'item.update', text.renamed[1], { changes: renameChange, before: { name: renameChange[0].before }, after: { name: renameChange[0].after } }),
-      entry(416, '13:45', 'mehmet', 'manual', 'purchase_order.approve', 'PO-57 Marmara Çelik San. A.Ş.'),
-      entry(415, '13:20', 'ayse', 'manual', 'payment.create', 'Payment 21400.00 -> INV-119 Ege Lojistik A.Ş.'),
+      entry(416, '13:45', 'mehmet', 'manual', 'purchase_order.approve', (text.isEn ? 'PO-57 Midlands Steel Ltd.' : 'PO-57 Marmara Çelik San. A.Ş.')),
+      entry(415, '13:20', 'ayse', 'manual', 'payment.create', (text.isEn ? 'Payment 21400.00 -> INV-119 Northgate Logistics Ltd.' : 'Payment 21400.00 -> INV-119 Ege Lojistik A.Ş.')),
       entry(414, '12:05', 'zeynep', 'ai', 'leave_request.approve', text.leave),
-      entry(413, '11:48', 'mehmet', 'manual', 'bill.send_document', 'BILL-73 Trakya Ambalaj Ltd. Şti.', { reverts: 409, revert: { can_revert: false, reason: 'is_a_revert' } }),
+      entry(413, '11:48', 'mehmet', 'manual', 'bill.send_document', (text.isEn ? 'BILL-73 Thames Packaging Ltd.' : 'BILL-73 Trakya Ambalaj Ltd. Şti.'), { reverts: 409, revert: { can_revert: false, reason: 'is_a_revert' } }),
       entry(412, '10:15', 'zeynep', 'manual', 'journal_entry.post_entry', text.rent),
       entry(411, '09:40', 'ayse', 'ai', 'ai_chat', text.chat, { resource: 'conversation', operation: '', revert: { can_revert: false, reason: 'not_an_action' } }),
     ],
@@ -211,7 +218,7 @@ async function capture(browser, locale) {
     if (api === null || request.method() !== 'GET') return request.continue()
 
     if (api === 'core/auth/me/') return request.respond(json({ ...real.me, full_name: text.user, access: { is_org_admin: true, actions: [...allActions, 'entity.view', 'user.view', 'role.view', 'permission.view'] } }))
-    if (api === 'core/entities/') return request.respond(json({ count: 1, next: null, previous: null, results: [{ id: 1, name: text.company, code: 'DYM', currency: 'TRY', is_active: true }] }))
+    if (api === 'core/entities/') return request.respond(json({ count: 1, next: null, previous: null, results: [{ id: 1, name: text.company, code: text.isEn ? 'MBS' : 'DYM', currency: locale === 'tr' ? 'TRY' : 'EUR', is_active: true }] }))
     if (api === 'plugins/') return request.respond(json({ can_manage: true, plugins: real.plugins.plugins.map((p) => ({ ...p, is_licensed: true, is_enabled: true, is_active: true })) }))
     if (api === 'plugins/widgets/') return request.respond(json(real.widgets.map((w) => ({ ...w, is_available: true }))))
     const widget = api.match(/^plugins\/widgets\/(\w+)\/data\/$/)
