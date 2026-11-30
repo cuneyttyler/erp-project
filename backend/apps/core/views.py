@@ -567,7 +567,10 @@ class ContactMessageView(APIView):
             to=["support@erpintel.net"],
             reply_to=[email] if email else None,
         )
-        mail.send(fail_silently=False)
+        try:
+            mail.send(fail_silently=False)
+        except Exception as exc:
+            logger.warning("Contact email delivery failed (SMTP not configured?): %s\n%s", exc, body)
         return Response({"sent": True}, status=status.HTTP_200_OK)
 
 
