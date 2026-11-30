@@ -537,8 +537,9 @@ class ContactMessageView(APIView):
     permission_classes = [permissions.AllowAny]
 
     def post(self, request):
+        import os
         from django.conf import settings
-        from django.core.mail import EmailMessage
+        from django.core.mail import EmailMessage, get_connection
 
         name = (request.data.get("name") or "").strip()
         message = (request.data.get("message") or "").strip()
@@ -560,12 +561,20 @@ class ContactMessageView(APIView):
             f"Phone: {phone or '-'}\n\n"
             f"Message:\n{message}\n"
         )
+        conn = get_connection(
+            host=os.environ.get("EMAIL_HOST") or settings.EMAIL_HOST,
+            port=int(os.environ.get("EMAIL_PORT") or settings.EMAIL_PORT or 587),
+            username=os.environ.get("EMAIL_HOST_USER") or settings.EMAIL_HOST_USER,
+            password=os.environ.get("EMAIL_HOST_PASSWORD") or settings.EMAIL_HOST_PASSWORD,
+            use_tls=(os.environ.get("EMAIL_USE_TLS", "True").lower() == "true"),
+        )
         mail = EmailMessage(
             subject=subject,
             body=body,
-            from_email=settings.DEFAULT_FROM_EMAIL,
+            from_email=os.environ.get("DEFAULT_FROM_EMAIL") or settings.DEFAULT_FROM_EMAIL,
             to=["support@erpintel.net"],
             reply_to=[email] if email else None,
+            connection=conn,
         )
         try:
             mail.send(fail_silently=False)
