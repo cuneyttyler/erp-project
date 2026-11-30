@@ -1,21 +1,14 @@
 <script setup lang="ts">
 import { computed, onMounted, reactive, ref, watch } from 'vue'
+import { useI18n } from 'vue-i18n'
 
 import PageInsights from '@/core/dashboard/PageInsights.vue'
 import { useARAPStore, type DocumentLineInput } from '@/core/stores/arap'
+import AppModal from '@/shared/components/AppModal.vue'
 import DataTable, { type ColumnDef } from '@/shared/components/DataTable.vue'
 import { useEntityStore } from '@/shared/stores/entity'
-import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
-
-// REQ-CORE-AR-001/002/REQ-CORE-ENT-001: create, send, and record payments
-// against customer invoices, scoped to the current entity.
-// REQ-CORE-UX-001..004: DataTable reference integration -- status/actions
-// use per-column slots (custom badges/buttons) since a plain text or
-// inline-edit cell can't express "Gönder" / payment-recording controls;
-// every other column still gets the generic sort/filter/reorder/hide/
-// saved-views behavior for free.
 const arap = useARAPStore()
 const entity = useEntityStore()
 
@@ -27,6 +20,7 @@ function refresh() {
 onMounted(refresh)
 watch(() => entity.currentEntityId, refresh)
 
+const showCreateModal = ref(false)
 const form = reactive({
   party: null as number | null,
   issue_date: new Date().toISOString().slice(0, 10),
@@ -35,7 +29,25 @@ const form = reactive({
   lines: [{ description: '', quantity: '1', unit_price: '0' } as DocumentLineInput],
 })
 const error = ref('')
-const paymentDrafts = reactive<Record<number, { amount: string; date: string }>>({})
+const actionError = ref('')
+
+const editingRow = ref<any | null>(null)
+const editForm = reactive({ due_date: '', memo: '' })
+const editError = ref('')
+
+const payingRow = ref<any | null>(null)
+const payForm = reactive({ amount: '', date: new Date().toISOString().slice(0, 10) })
+const payError = ref('')
+
+function openCreate() {
+  error.value = ''
+  form.party = null
+  form.issue_date = new Date().toISOString().slice(0, 10)
+  form.due_date = new Date().toISOString().slice(0, 10)
+  form.memo = ''
+  form.lines = [{ description: '', quantity: '1', unit_price: '0' }]
+  showCreateModal.value = true
+}
 
 function addLine() {
   form.lines.push({ description: '', quantity: '1', unit_price: '0' })
@@ -49,24 +61,60 @@ async function submit() {
   }
   try {
     await arap.createInvoice(form.party, form.issue_date, form.due_date, form.memo, form.lines)
-    form.memo = ''
-    form.lines = [{ description: '', quantity: '1', unit_price: '0' }]
+    showCreateModal.value = false
   } catch (e: any) {
     error.value = e?.response?.data?.lines?.[0] ?? e?.response?.data?.detail ?? t('invoices.errors.create')
   }
 }
 
-function draftFor(id: number) {
-  if (!paymentDrafts[id]) {
-    paymentDrafts[id] = { amount: '0', date: new Date().toISOString().slice(0, 10) }
-  }
-  return paymentDrafts[id]
+function openEdit(row: any) {
+  editingRow.value = row
+  editForm.due_date = row.due_date ?? ''
+  editForm.memo = row.memo ?? ''
+  editError.value = ''
 }
 
-async function pay(id: number) {
-  const draft = draftFor(id)
-  await arap.payInvoice(id, draft.amount, draft.date)
-  draft.amount = '0'
+async function submitEdit() {
+  if (!editingRow.value) return
+  editError.value = ''
+  try {
+    await arap.updateInvoice(editingRow.value.id, { due_date: editForm.due_date, memo: editForm.memo })
+    editingRow.value = null
+  } catch (e: any) {
+    editError.value = e?.response?.data?.detail ?? t('common.error')
+  }
+}
+
+function openPay(row: any) {
+  payingRow.value = row
+  payForm.amount = String(row.balance_due ?? row.total ?? '0')
+  payForm.date = new Date().toISOString().slice(0, 10)
+  payError.value = ''
+}
+
+async function submitPay() {
+  if (!payingRow.value) return
+  payError.value = ''
+  const amt = Number(payForm.amount)
+  if (!Number.isFinite(amt) || amt <= 0) {
+    payError.value = 'Lütfen 0’dan büyük geçerli bir tutar girin.'
+    return
+  }
+  try {
+    await arap.payInvoice(payingRow.value.id, String(payForm.amount), payForm.date)
+    payingRow.value = null
+  } catch (e: any) {
+    payError.value = e?.response?.data?.amount?.[0] ?? e?.response?.data?.detail ?? 'Ödeme kaydedilemedi.'
+  }
+}
+
+async function sendDoc(id: number) {
+  actionError.value = ''
+  try {
+    await arap.sendInvoice(id)
+  } catch (e: any) {
+    actionError.value = e?.response?.data?.detail ?? 'İşlem başarısız.'
+  }
 }
 
 const statusLabels = computed<Record<string, string>>(() => ({
@@ -89,36 +137,22 @@ const columns = computed<ColumnDef[]>(() => [
 
 <template>
   <section class="p-8">
-    <h1 class="text-xl font-semibold text-neutral-900 dark:text-neutral-100">{{ t('invoices.title') }}</h1>
-    <PageInsights screen-key="invoices" :widgets="['invoicing_trend','ar_aging','top_customers']" :follow="arap.invoices" />
-
-    <form class="mt-4 max-w-2xl space-y-3 rounded border border-neutral-200 p-4 dark:border-neutral-800" @submit.prevent="submit">
-      <div class="flex flex-wrap gap-3">
-        <select v-model.number="form.party" class="rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800">
-          <option :value="null" disabled>{{ t('common.selectCustomer') }}</option>
-          <option v-for="p in arap.parties" :key="p.id" :value="p.id">{{ p.name }}</option>
-        </select>
-        <input v-model="form.issue_date" type="date" class="rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-        <input v-model="form.due_date" type="date" class="rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-        <input v-model="form.memo" :placeholder="t('common.description')" class="flex-1 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-      </div>
-
-      <div v-for="(line, i) in form.lines" :key="i" class="flex items-center gap-2">
-        <input v-model="line.description" :placeholder="t('common.lineDescription')" class="flex-1 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-        <input v-model="line.quantity" type="number" step="0.01" :placeholder="t('common.quantity')" class="w-24 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-        <input v-model="line.unit_price" type="number" step="0.01" :placeholder="t('common.unitPrice')" class="w-28 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-      </div>
-      <button type="button" class="block text-sm text-blue-600 hover:underline" @click="addLine">{{ t('common.addLine') }}</button>
-
-      <p v-if="error" class="text-sm text-red-600">{{ error }}</p>
-
-      <button type="submit" class="rounded bg-blue-600 px-3 py-2 text-sm font-medium text-white hover:bg-blue-700">
-        {{ t('common.createDraft') }}
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <h1 class="text-xl font-semibold text-neutral-900 dark:text-neutral-100">{{ t('invoices.title') }}</h1>
+      <button
+        type="button"
+        class="rounded-lg bg-blue-600 px-3.5 py-2 text-sm font-medium text-white hover:bg-blue-700"
+        @click="openCreate"
+      >
+        + {{ t('common.addNew') }}
       </button>
-    </form>
+    </div>
+
+    <PageInsights screen-key="invoices" :widgets="['invoicing_trend','ar_aging','top_customers']" :follow="arap.invoices" />
+    <p v-if="actionError" class="mt-3 text-sm text-red-600">{{ actionError }}</p>
 
     <div class="mt-6">
-      <DataTable screen-key="invoices" :columns="columns" :rows="arap.invoices">
+      <DataTable screen-key="invoices" :columns="columns" :rows="arap.invoices" show-edit @edit-row="openEdit">
         <template #due_date="{ row }">
           <span :class="{ 'text-red-600': row.is_overdue }">{{ row.due_date }}</span>
         </template>
@@ -126,15 +160,84 @@ const columns = computed<ColumnDef[]>(() => [
           {{ statusLabels[row.status] }}
         </template>
         <template #actions="{ row }">
-          <button v-if="row.status === 'draft'" class="text-sm text-blue-600 hover:underline" @click="arap.sendInvoice(row.id)">
+          <button v-if="row.status === 'draft'" class="text-sm text-blue-600 hover:underline" @click="sendDoc(row.id)">
             {{ t('common.send') }}
           </button>
-          <div v-else-if="row.status !== 'paid' && row.status !== 'cancelled'" class="flex items-center gap-1">
-            <input v-model="draftFor(row.id).amount" type="number" step="0.01" class="w-20 rounded border border-neutral-300 px-1 py-0.5 text-xs dark:border-neutral-700 dark:bg-neutral-800" />
-            <button class="text-xs text-blue-600 hover:underline" @click="pay(row.id)">{{ t('invoices.recordPayment') }}</button>
-          </div>
+          <button
+            v-else-if="row.status !== 'paid' && row.status !== 'cancelled'"
+            type="button"
+            class="text-xs font-medium text-blue-600 hover:underline"
+            @click="openPay(row)"
+          >
+            {{ t('invoices.recordPayment') }}
+          </button>
         </template>
       </DataTable>
     </div>
+
+    <!-- Create Invoice Modal -->
+    <AppModal v-if="showCreateModal" :title="t('common.createDraft')" @close="showCreateModal = false">
+      <form class="space-y-3" @submit.prevent="submit">
+        <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          <select v-model.number="form.party" class="rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800">
+            <option :value="null" disabled>{{ t('common.selectCustomer') }}</option>
+            <option v-for="p in arap.parties" :key="p.id" :value="p.id">{{ p.name }}</option>
+          </select>
+          <input v-model="form.memo" :placeholder="t('common.description')" class="rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          <input v-model="form.issue_date" type="date" class="rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          <input v-model="form.due_date" type="date" class="rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <div v-for="(line, i) in form.lines" :key="i" class="flex items-center gap-2">
+          <input v-model="line.description" :placeholder="t('common.lineDescription')" class="flex-1 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          <input v-model="line.quantity" type="number" step="0.01" :placeholder="t('common.quantity')" class="w-20 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          <input v-model="line.unit_price" type="number" step="0.01" :placeholder="t('common.unitPrice')" class="w-24 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <button type="button" class="block text-sm text-blue-600 hover:underline" @click="addLine">{{ t('common.addLine') }}</button>
+        <p v-if="error" class="text-sm text-red-600">{{ error }}</p>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" class="rounded border border-neutral-300 px-3 py-1.5 text-sm dark:border-neutral-700" @click="showCreateModal = false">{{ t('common.cancel') }}</button>
+          <button type="submit" class="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">{{ t('common.createDraft') }}</button>
+        </div>
+      </form>
+    </AppModal>
+
+    <!-- Edit Invoice Modal -->
+    <AppModal v-if="editingRow" :title="t('common.edit')" @close="editingRow = null">
+      <form class="space-y-3" @submit.prevent="submitEdit">
+        <div>
+          <label class="mb-1 block text-xs text-neutral-500">{{ t('common.dueDate') }}</label>
+          <input v-model="editForm.due_date" type="date" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <div>
+          <label class="mb-1 block text-xs text-neutral-500">{{ t('common.description') }}</label>
+          <input v-model="editForm.memo" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <p v-if="editError" class="text-sm text-red-600">{{ editError }}</p>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" class="rounded border border-neutral-300 px-3 py-1.5 text-sm dark:border-neutral-700" @click="editingRow = null">{{ t('common.cancel') }}</button>
+          <button type="submit" class="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">{{ t('common.save') }}</button>
+        </div>
+      </form>
+    </AppModal>
+
+    <!-- Record Payment Modal -->
+    <AppModal v-if="payingRow" :title="t('invoices.recordPayment')" @close="payingRow = null">
+      <form class="space-y-3" @submit.prevent="submitPay">
+        <p class="text-xs text-neutral-500">{{ payingRow.party_name }} — {{ t('common.balance') }}: {{ payingRow.balance_due }}</p>
+        <div>
+          <label class="mb-1 block text-xs text-neutral-500">{{ t('common.amount') }}</label>
+          <input v-model="payForm.amount" type="number" step="0.01" required class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <div>
+          <label class="mb-1 block text-xs text-neutral-500">{{ t('common.date') }}</label>
+          <input v-model="payForm.date" type="date" required class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <p v-if="payError" class="text-sm text-red-600">{{ payError }}</p>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" class="rounded border border-neutral-300 px-3 py-1.5 text-sm dark:border-neutral-700" @click="payingRow = null">{{ t('common.cancel') }}</button>
+          <button type="submit" class="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">{{ t('invoices.recordPayment') }}</button>
+        </div>
+      </form>
+    </AppModal>
   </section>
 </template>

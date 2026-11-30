@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Mælaborð",
+    "plugins": "Viðbætur",
+    "settings": "Stillingar",
+    "entities": "Einingar",
+    "accounts": "Reikningsyfirlit",
+    "journalEntries": "Dagbókarfærslur",
+    "trialBalance": "Prufujafnvægi",
+    "parties": "Viðskiptavinir/birgjar",
+    "invoices": "Reikningar",
+    "bills": "Reikningar",
+    "aging": "Öldrun",
+    "items": "Vöruskrá",
+    "warehouses": "Vöruhús",
+    "stockLevels": "Birgðastig",
+    "purchaseOrders": "Innkaupapantanir",
+    "leads": "Aðalhlutverk",
+    "salesOrders": "Sölupantanir",
+    "boms": "Efnislistar",
+    "workOrders": "Verkbeiðnir",
+    "employees": "Starfsmenn",
+    "leaveRequests": "Beiðnir um leyfi",
+    "payrollRuns": "Launaútsendingar",
+    "posCheckout": "Útlán",
+    "posShifts": "Vaktir",
+    "posSetup": "Uppsetning geymslu/kassa",
+    "ecommerceAccounts": "Tengingar við markaðinn",
+    "ecommerceOrders": "Markaðspantanir",
+    "biReports": "Skýrslur",
+    "biDashboards": "Mælaborð",
+    "groups": {
+      "finance": "Fjármál",
+      "inventory": "Birgðir og innkaup",
+      "sales": "Sala & CRM",
+      "manufacturing": "Framleiðsla",
+      "hr": "Mannauðs- og launakerfi",
+      "pos": "Smásala (POS)",
+      "ecommerce": "Netviðskipti",
+      "bi": "Háþróað BI"
+    },
+    "assistant": "AI aðstoðarmaður",
+    "auditLog": "Endurskoðunarskrá",
+    "users": "Notendur & Hlutverk"
+  },
+  "dashboard": {
+    "welcome": "Velkomin, {name}",
+    "refresh": "Endurnýjaðu",
+    "customize": "Sérsníða",
+    "emptyTitle": "Mælaborðið þitt hefur engar græjur",
+    "emptyBody": "Veldu hvað þú vilt sjá þegar þú skráir þig inn.",
+    "addWidgets": "Bæta við græjum"
+  },
+  "header": {
+    "newEntity": "Bæta við fyrirtæki",
+    "entityCode": "Kóði (t.d. B)",
+    "entityName": "Nafn fyrirtækis"
+  },
+  "common": {
+    "create": "Búa til",
+    "close": "Loka",
+    "noData": "Engin gögn.",
+    "label": "Merki",
+    "value": "Virði",
+    "noRecords": "Engar skrár.",
+    "save": "Vista",
+    "no": "Nei",
+    "yes": "Já",
+    "delete": "Eyða",
+    "balance": "Jafnvægi",
+    "dueDate": "Skiladagur",
+    "lineDescription": "Lýsing á línunni",
+    "selectVendor": "Veldu birgja",
+    "createDraft": "Búa til drög",
+    "addLine": "+ Bæta við línu",
+    "unitPrice": "Einingarverð",
+    "vendor": "Söluaðili",
+    "description": "Lýsing",
+    "send": "Senda",
+    "quantity": "Magn",
+    "total": "Samtals",
+    "status": "Staða",
+    "selectCustomer": "Veldu viðskiptavin",
+    "customer": "Viðskiptavinur",
+    "accountName": "Nafn reiknings",
+    "code": "Kóði",
+    "type": "Tegund",
+    "currency": "Gjaldmiðill",
+    "active": "Virkt",
+    "add": "Bæta við",
+    "unit": "Eining",
+    "sku": "SKU",
+    "name": "Nafn",
+    "selectAccount": "Veldu reikning",
+    "credit": "Kredit",
+    "date": "Dagsetning",
+    "debit": "Debet",
+    "email": "Tölvupóstur",
+    "loading": "Hlaða...",
+    "select": "Veldu",
+    "platform": "Vettvangur",
+    "company": "Fyrirtæki",
+    "warehouse": "Vöruhús",
+    "item": "Hlutur",
+    "createdAt": "Skapað",
+    "error": "Villa",
+    "selectEmployee": "Veldu starfsmann",
+    "start": "Byrjaðu",
+    "employee": "Starfsmaður",
+    "approve": "Samþykkja",
+    "reject": "Hafna",
+    "end": "Endir",
+    "days": "Dagar",
+    "selectWarehouse": "Veldu vöruhús",
+    "selectItem": "Veldu hlut",
+    "store": "Verslun",
+    "till": "Till",
+    "selectTill": "Veldu kassa",
+    "ordered": "Pantað",
+    "remaining": "Eftirstandandi",
+    "confirm": "Staðfesta",
+    "edit": "Breyta",
+    "addNew": "Bæta við nýju",
+    "cancel": "Hætta við",
+    "amount": "Upphæð"
+  },
+  "login": {
+    "invalid": "Rangt notandanafn/netfang eða lykilorð.",
+    "username": "Notandanafn eða netfang",
+    "submit": "Skráðu þig inn",
+    "password": "Lykilorð",
+    "forgotLink": "Gleymdirðu lykilorðinu?",
+    "forgotTitle": "Endurstilltu lykilorðið þitt",
+    "forgotSubtitle": "Sláðu inn notandanafn eða netfang og við sendum þér tengil til endurstillingar lykilorðs.",
+    "forgotSubmit": "Senda endurstillingartengil",
+    "forgotSent": "Ef virkur aðgangur með netfang passar hefur hlekkur til endurstillingar lykilorðs verið sendur.",
+    "backToLogin": "Til baka í Innskráningu",
+    "resetTitle": "Stilltu nýtt lykilorð",
+    "resetNewPassword": "Nýtt lykilorð",
+    "resetConfirmPassword": "Staðfesta nýtt lykilorð",
+    "resetSubmit": "Uppfæra lykilorð",
+    "resetMismatch": "Lykilorð passa ekki saman.",
+    "resetTooShort": "Lykilorðið verður að vera að minnsta kosti 6 stafir.",
+    "resetSuccess": "Lykilorðið þitt hefur verið uppfært. Þú getur nú skráð þig inn.",
+    "resetInvalid": "Þessi endurstillingartengill er ógildur eða útrunninn."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Einingar",
+      "assistant": "Gervigreindaraðstoðarmaður",
+      "control": "Stjórnun",
+      "plans": "Áætlanir",
+      "roadmap": "Vegakort",
+      "faq": "Algengar spurningar",
+      "signIn": "Skráðu þig inn",
+      "signUp": "Skráðu þig"
+    },
+    "hero": {
+      "eyebrow": "ERP fyrir lítil og meðalstór fyrirtæki",
+      "title": "Stjórnaðu öllu fyrirtækinu frá einum stað og spurðu bara um það sem þú þarft.",
+      "body": "ERPIntel sameinar fjármál, birgðir, innkaup, sölu, framleiðslu, mannjör og smásölu í eitt kerfi. Gervigreindaraðstoðarmaður er innbyggður í allt þetta: hann leitar að hlutum, teiknar línuritið og undirbýr verkið fyrir þig til að samþykkja.",
+      "primary": "Byrjaðu 1 mánaðar ókeypis prufutímabil",
+      "secondary": "Sjá áætlanir",
+      "imageAlt": "ERPIntel mælaborðið: reiðufé, tekjur, kröfur og skuldir sem tölur, tekju- og útgjaldatafla og listi yfir atriði sem þarfnast athygli.",
+      "imageNote": "Skjár á þessari síðu sýna sýnishorn af gögnum."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "viðbætur sem þú getur bætt við eða fjarlægt"
+      },
+      {
+        "value": "130+",
+        "label": "aðgerðir, hver og ein nothæf af aðstoðarmanni"
+      },
+      {
+        "value": "47",
+        "label": "Mælaborðsviðmót til að velja úr"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Tyrknesk og ensk, alls staðar"
+      }
+    ],
+    "modules": {
+      "title": "Allt sem vaxandi fyrirtæki byggir á",
+      "body": "Hvert svæði er viðbót. Settu upp þá sem þú notar, fjarlægðu þá sem þú notar ekki og bættu við fleiri þegar fyrirtækið vex. Þau deila öll einu bókhaldi og einni skráasafni.",
+      "items": {
+        "ledger": {
+          "title": "Almennur aðalbók",
+          "body": "Reikningsyfirlit byggt á Tekdüzen Hesap Planı, dagbókarfærslur, prófbalance og samþættingu margra fyrirtækja."
+        },
+        "receivables": {
+          "title": "Krafur og skuldir",
+          "body": "Viðskiptavinir og birgjar, reikningar og gjöld, hlutagreiðslur og aldur eftir dögum umfram viðeigandi tímamörk."
+        },
+        "inventory": {
+          "title": "Birgðir",
+          "body": "Mörg vöruhús, birgðastig sem fylgja hverri móttöku, val og flutning, og viðvaranir um lágt birgðastig."
+        },
+        "purchasing": {
+          "title": "Innkaup",
+          "body": "Innkaupapantanir með samþykktarmörkum, móttaka vöru inn á lager og birgjarreikningur búinn til fyrir þig."
+        },
+        "sales": {
+          "title": "Sölur og CRM",
+          "body": "Leiðir frá fyrstu snertingu til sigurs, og sölupantanir frá staðfestingu til sendingar."
+        },
+        "manufacturing": {
+          "title": "Framleiðsla",
+          "body": "Efnislýsingar og vinnupantanir sem nota íhluti og setja fullbúnar vörur á lager."
+        },
+        "hr": {
+          "title": "Mannauðsmál og launakerfi",
+          "body": "Starfsmannaskrár, orlofsbeiðnir og mánaðarleg laun með SGK-iðgjöldum, tekjuskatti og stimpilgjöldum reiknaðum."
+        },
+        "pos": {
+          "title": "Smásala (POS)",
+          "body": "Afgreiðslu með skiptum greiðslum, vaktum og lokaskýrslum, skilum og sölu í gegnum glataða tengingu."
+        },
+        "ecommerce": {
+          "title": "Netviðskipti",
+          "body": "Tengdu markaðstorg til að koma inn pöntunum sem sölupantanir og senda birgðastig út."
+        },
+        "bi": {
+          "title": "Skýrslur og BI",
+          "body": "Búðu til eigin töflur og mælaborð úr sömu tölum og restin af kerfinu notar."
+        },
+        "companies": {
+          "title": "Fyrirtæki",
+          "body": "Keyrðu nokkrar lögaðilar undir einum reikningi, hver með sína bókhald, og skiptu á milli þeirra með einum smelli."
+        },
+        "catalog": {
+          "title": "Vöruskrá",
+          "body": "Einn listi yfir vörur og þjónustu sem þú kaupir, birgir, framleiðir og selur, deilt af öllum öðrum sviðum."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "Gervigreindaraðstoðarmaður",
+      "title": "Biðja um það í stað þess að smella eftir því",
+      "body": "Aðstoðarmaðurinn getur gert það sem þú getur gert á skjám, lýst á einföldu máli, á tyrknesku eða ensku.",
+      "points": [
+        {
+          "title": "Svör sem þú getur skoðað",
+          "body": "Tölurnar koma úr færslum þínum og eru sýndar sem tafla eða tafla við hlið svarsins, með hlekk á skjáinn sem þær komu frá."
+        },
+        {
+          "title": "Verkið, undirbúið fyrir þig",
+          "body": "Biddu hana um að búa til reikning, samþykkja leyfi eða leiðrétta færslu. Hún undirbýr breytinguna og sýnir þér nákvæmlega hvað hún mun gera."
+        },
+        {
+          "title": "Ekkert gerist án þín",
+          "body": "Hver breyting bíður eftir samþykki þínu. Síðan keyrir hún undir nafni þínu og heimildum þínum og birtist í endurskoðunarskránni."
+        }
+      ],
+      "examplesTitle": "Hluti sem fólk spyr",
+      "examples": [
+        "Hvaða reikningar viðskiptavina eru komnir á gjalddaga?",
+        "Sýndu tekjur eftir mánuði fyrir þetta ár sem línurit",
+        "Búðu til reikning fyrir Anadolu Yapı fyrir 12 palla",
+        "Hvaða vörur munu klárast í þessari viku?"
+      ],
+      "imageAlt": "Samtal við aðstoðarmanninn: spurning um vanskil á reikningum svarað með töflu, tekjuskýringu, og tillögu að reikningi sem bíður samþykkis."
+    },
+    "control": {
+      "eyebrow": "Stjórnun",
+      "title": "Þú ákveður hver má gera hvað, og þú getur séð hvað var gert",
+      "permissions": {
+        "title": "Leyfi sem passa við hvernig þú vinnur",
+        "body": "Hver aðgerð í kerfinu, allt frá því að skoða skýrslu til að skrá dagbókarfærslu, getur verið veitt eða neitað. Sameinaðu aðgerðir í leyfi, leyfi í hlutverk, og gefðu hlutverk til fólks. Aðstoðarmaðurinn fylgir sömu reglum."
+      },
+      "audit": {
+        "title": "Fullur endurskoðunarskrá, með afturköllun",
+        "body": "Allar breytingar eru skráðar: hver gerði þær, hvenær, handvirkt eða í gegnum aðstoðarmanninn, og hvernig skráin leit út fyrir og eftir. Mistök má afturkalla úr skrá, og afturköllun er einnig skráð.",
+        "imageAlt": "Endurskoðunarskráin: listi yfir aðgerðir með einstaklingnum, rásinni (handvirkri eða gervigreindaraðstoð), færslunni og afturkallahnappi."
+      },
+      "plugins": {
+        "title": "Aðeins skjáina sem þú þarft",
+        "body": "Bættu við eða fjarlægðu viðbót og síður hennar, mælaborðsviðmót og aðstoðarhæfileikar birtast eða hverfa samhliða. Gögnin þín haldast á sama stað.",
+        "imageAlt": "Viðbótasíðan: kort fyrir hvert viðbót með síðum sínum og hnappur til að bæta við eða fjarlægja."
+      }
+    },
+    "safety": {
+      "title": "Hvernig beiðni til aðstoðarmannsins verður að breytingu",
+      "steps": [
+        {
+          "title": "Þú spyrð",
+          "body": "Með þínum eigin orðum, á tungumálinu sem þú vinnur á."
+        },
+        {
+          "title": "Það athugar",
+          "body": "Það finnur raunverulegar skrár og staðfestir breytinguna samkvæmt sömu reglum og skjárnir."
+        },
+        {
+          "title": "Þú samþykkir",
+          "body": "Þú sérð aðgerðina, færsluna og öll gildi sem munu breytast, og velur Samþykkja eða hafna."
+        },
+        {
+          "title": "Það er á skrá",
+          "body": "Breytingin er gerð undir þínu nafni og skráð, og hægt er að afturkalla hana."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Áætlanir og innifalin viðbætur",
+      "title": "Gegnsæjar áætlanir með innbyggðum viðbótum",
+      "body": "Hver áætlun inniheldur Core Accounting, Turkish GİB samræmi, Base AI Assistant og 1 dags gagnaflutning. Byrjaðu með 1 mánaðar ókeypis prufuáskrift.",
+      "perUser": "á mánuði (+ virðisaukaskattur) • 1 mánaðar ókeypis prufuáskrift",
+      "indicative": "TRY-tölur eru dæmigerðar: 1 USD = 38,00 TRY; árleg fyrirframgreiðsla gefur 12 mánuði fyrir verðið 10.",
+      "addOn": "Vantar þig auka einingu (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Bættu því við á föstu verði á hvern notanda.",
+      "popular": "Vinsælasti",
+      "cta": "Byrjaðu 1 mánaðar ókeypis prufutímabil",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Starter: Micro Workshop",
+          "audience": "1–5 notendur • CNC, leysir og verkstæði",
+          "price": "$250 / mánaður",
+          "features": [
+            "Core Finance & Turkish GİB pakki",
+            "Grunngervigreindaraðstoðarmaður",
+            "1 viðbót að eigin vali (birgðayfirlit eða vinnupantanir)",
+            "1-dags gagnaflutningur"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Flokkur 1: KOBİ / Verkstæði",
+          "audience": "5–15 notendur • Pöntunarmiðuð framleiðsla",
+          "price": "$490 / mánaða",
+          "features": [
+            "Allt í Starter",
+            "Innifalið: Framleiðsla (BOM & Úrgangskostnaður)",
+            "Innifalið: Innkaup / Innkaup",
+            "Innifalið: Grunn-WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Flokkur 2: OSB miðstór",
+          "audience": "15–40 notendur • Raðframleiðslustöðvar",
+          "price": "$1.250 / mánað",
+          "features": [
+            "Allt í flokki 1",
+            "Innifalið: Multi-Line MRP & Full Barcode WMS",
+            "Innifalið: Sala & CRM + mannauðsmál & launakerfi (SGK)",
+            "Innifalið: 2.500 mánaðarlegar AI-aðgerðaeiningar",
+            "KOSGEB Digital Transformation gjaldgeng"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Flokkur 3: Fyrirtæki",
+          "audience": "40+ notendur • Fjölverksmiðju- og lotufylgni",
+          "price": "$2,600 / mánaða",
+          "features": [
+            "Öll viðbætur innifalin (verkefni og háþróað BI)",
+            "Innifalið: Ótakmarkaðar gervigreindarfulltrúar",
+            "Innifalið: Lot/Expiry & Multi-Plant Sync",
+            "Sérsniðin EDI/API & On-Premise GPU valkostur"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Vegakort",
+      "title": "Hvað er hér í dag, og hvað kemur næst",
+      "body": "Við viljum frekar segja þér það beint en að þú komist að því síðar.",
+      "today": {
+        "title": "Fáanlegt í dag",
+        "items": [
+          "Almenn bókhald, kröfur og skuldir, fjölfyrirtækjafyrirtæki",
+          "Birgðir, innkaup, sala og CRM, framleiðsla",
+          "Mannauðs- og launaþjónusta, smásölukassar, samstilling markaðstorgs",
+          "AI-aðstoðarmaður með töflum, töflum og samþykktum",
+          "Hlutverk og heimildir, endurskoðunarskrá með afturkalli",
+          "Stillanlegt mælaborð og viðbætur"
+        ]
+      },
+      "next": {
+        "title": "Næst",
+        "items": [
+          "Tyrknesk rafræn skjöl: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge og KDV yfirlýsingar",
+          "Flutningur frá Logo og Mikro",
+          "Skipulagðir gervigreindarfulltrúar sem vinna sjálfir",
+          "Verkefnastjórnun",
+          "Einstök innskráning"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Spurningar sem fólk spyr fyrst",
+      "items": [
+        {
+          "q": "Getur gervigreindin breytt gögnunum mínum sjálf?",
+          "a": "Nei. Það getur lesið það sem þér er leyft að lesa og undirbúið breytingar sem þér er heimilt að gera, en hver breyting bíður eftir samþykki einhvers. Samþykktar breytingar keyra undir nafni þess einstaklings og eru skrifaðar í endurskoðunarskrána."
+        },
+        {
+          "q": "Býr gervigreindin til tölur?",
+          "a": "Tölur og töflur eru reiknaðar af kerfinu út frá færslum þínum, ekki skrifaðar af gervigreindinni, og hvert svar sýnir töfluna eða töfluna sem það byggir á. Þú ættir samt að meðhöndla það sem aðstoð: athugaðu töfluna við hliðina á svari áður en þú bregst við því."
+        },
+        {
+          "q": "Þarf ég að nota allar einingar?",
+          "a": "Nei. Hvert svið er viðbót. Byrjaðu á fjármálum og bættu við birgðum, sölu eða launagreiðslum þegar þú þarft á þeim að halda. Að fjarlægja viðbót felur skjáina án þess að eyða neinum gögnum."
+        },
+        {
+          "q": "Er það tilbúið fyrir tyrkneska e-Fatura og e-Defter?",
+          "a": "Ekki enn. Bókhaldið fylgir Tekdüzen Hesap áætluninni og launakerfi fylgir tyrkneskum reglum, en bein rafræn skjölaskráning hjá GİB er enn í vinnslu. Þetta er fyrsta liðurinn á vegakortinu."
+        },
+        {
+          "q": "Get ég lagað mistök?",
+          "a": "Venjulega já. Hægt er að afturkalla skráningu, breytingu og eyðingu gagna úr endurskoðunarskránni, eins og skref eins og að senda reikning eða samþykkja beiðni. Aðgerðir sem færa birgðir eða peninga, eins og að taka við vörum eða sölu á POS, eru leiðréttar með endurgreiðslu eða leiðréttingarfærslu í staðinn."
+        },
+        {
+          "q": "Hver getur séð hvað?",
+          "a": "Þú ákveður, aðgerð fyrir aðgerð. Einhver án leyfis til að skoða reikninga getur ekki séð þá á skjám, á mælaborðinu, í endurskoðunarskránni eða í gegnum aðstoðarmanninn."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Sjáðu það með þínu eigin fyrirtæki í",
+      "body": "Skráðu þig inn til að skoða kerfið.",
+      "primary": "Skráðu þig inn"
+    },
+    "footer": {
+      "tagline": "Eitt kerfi fyrir allt fyrirtækið, með aðstoðarmanni innbyggðum.",
+      "rights": "Öll réttindi áskilin."
+    },
+    "signup": {
+      "title": "Búðu til 1 mánaðar ókeypis prufureikning",
+      "subtitle": "Öll viðbætur eru opin í 30 daga. Engin kreditkort krafist.",
+      "companyName": "Nafn fyrirtækis",
+      "username": "Notandanafn",
+      "email": "Tölvupóstur",
+      "password": "Lykilorð (að mín. 6 stafur)",
+      "plan": "Valin áætlun",
+      "submit": "Stofna aðgang & Byrja",
+      "submitting": "Að undirbúa einangrað vinnurými (15–30s)...",
+      "error": "Gat ekki stofnað aðgang.",
+      "passwordConfirm": "Staðfesta lykilorð",
+      "passwordMismatch": "Lykilorð passa ekki saman.",
+      "createdTitle": "Reikningurinn þinn hefur verið stofnaður!",
+      "emailSentNotice": "Staðfestingarpóstur hefur verið sendur til {email}.",
+      "linkNotice": "Þú getur smellt á staðfestingartengilinn hér að neðan til að staðfesta netfangið þitt.",
+      "confirmationLinkLabel": "Staðfestingarhlekkur:",
+      "continueSetup": "Haltu áfram að setja upp →"
+    },
+    "migration": {
+      "eyebrow": "1-dags gagnaflutningur",
+      "title": "Færðu gögnin þín auðveldlega úr núverandi hugbúnaði",
+      "body": "Flytjaðu inn viðskiptavini, birgja, vöruskrár og reikningsyfirlit frá Logo, Netsis, Mikro, SAP Business One eða Excel/CSV á örfáum mínútum—án mánaða ráðgjafar.",
+      "sources": [
+        "Lógó (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Hlaup / Hopp / Fljúg)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Hlaða upp eða líma inn listann þinn",
+          "body": "Settu inn Excel-, CSV- eða JSON-útflutning beint úr núverandi ERP eða töflureikni þínu."
+        },
+        {
+          "title": "2. Sjálfvirk sviðakortlagning",
+          "body": "ERPIntel þekkir sjálfkrafa dálka Logo, Netsis, Mikro og SAP B1 og staðfestir skattaauðkenni, SKU-númer og einingar."
+        },
+        {
+          "title": "3. Lifðu á einum degi",
+          "body": "Sögulegir viðskiptavinir, birgjar, vörur og reikningar eru fluttir inn á hreinan hátt svo teymið þitt byrjar sama dag."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Skref {current} í {total}",
+    "nextStep": "Næsta skref",
+    "back": "Til baka",
+    "finishSetup": "Klára uppsetningu og ræsingu",
+    "errorSaving": "Tókst ekki að vista innleiðingaruppsetningu.",
+    "step1": {
+      "eyebrow": "Upphafsuppsetning • Val á viðbótum",
+      "title": "Hvaða viðbætur ættum við að virkja fyrir fyrirtækið þitt?",
+      "description": "Kjarnabókhald, tyrknesk GİB-samræming og AI Assistant eru alltaf innifalin. Veldu einingarnar sem þú þarft hér að neðan og smelltu á örina til að halda áfram.",
+      "inputPlaceholder": "Leitar- eða síunarviðbætur (t.d. framleiðsla, birgðir, mannauður)..."
+    },
+    "step2": {
+      "eyebrow": "Upphafsuppsetning • Gagnaflutningur",
+      "title": "Flytja inn gögn úr núverandi hugbúnaði þínum",
+      "description": "Límdu inn raðir eða hlaðaðu inn útflutningi úr Logo, Netsis, Mikro, SAP Business One eða Excel/CSV. Þú getur líka sleppt og flutt inn síðar."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Birgðir & WMS",
+        "desc": "Birgðir með mörgum vöruhúsum, strikamerki og flutningar"
+      },
+      "purchasing": {
+        "title": "Innkaup",
+        "desc": "Birgjar, innkaupapantanir og samþykktir"
+      },
+      "sales_crm": {
+        "title": "Sala & CRM",
+        "desc": "Fyrirspurnir, tilboð og sölupantanir"
+      },
+      "manufacturing": {
+        "title": "Framleiðsla (MRP)",
+        "desc": "Efnislistar, verkbeiðnir og úrgangsefni"
+      },
+      "hr_payroll": {
+        "title": "Mannauðs- og launakerfi",
+        "desc": "Starfsmenn, orlofsbeiðnir og launaskrá SGK"
+      },
+      "pos": {
+        "title": "POS / Smásala",
+        "desc": "Afgreiðslu, vaktir og þolgæði utan nets"
+      },
+      "ecommerce": {
+        "title": "Netviðskipti",
+        "desc": "Samstilling markaðs- og verslunarpantana"
+      },
+      "bi_analytics": {
+        "title": "Háþróuð BI & Greining",
+        "desc": "Sérsniðnar skýrslur, mælaborð og spár"
+      }
+    },
+    "trialBanner": "1 mánaðar ókeypis prufuáskrift • Allar viðbætur opnaðar",
+    "trialHeaderBadge": "Trial (Endir: {date})"
+  },
+  "settings": {
+    "title": "Stillingar",
+    "subtitle": "Stjórnaðu upplýsingum um prófílinn þinn, lykilorði og innflutningi fyrirtækjagagna.",
+    "tabs": {
+      "profile": "Upplýsingar um prófíl",
+      "billing": "Áskrift og greiðslur",
+      "dataImport": "Gagnaflutningur"
+    },
+    "profile": {
+      "heading": "Upplýsingar um prófíl",
+      "subheading": "Uppfærðu nafn þitt, netfang og tungumál viðmótsins.",
+      "username": "Notandanafn",
+      "email": "Tölvupóstur",
+      "firstName": "Fornafn",
+      "lastName": "Eftirnafn",
+      "language": "Æskilegt tungumál",
+      "trialUntil": "Prufutímabil þar til {date}",
+      "saveBtn": "Vista prófíl",
+      "saved": "Prófíllinn uppfærður.",
+      "saveError": "Gat ekki uppfært prófílinn."
+    },
+    "password": {
+      "heading": "Breyta lykilorði",
+      "subheading": "Láttu tómt eftir ef þú vilt ekki breyta lykilorðinu þínu.",
+      "current": "Núverandi lykilorð",
+      "new": "Nýtt lykilorð",
+      "confirm": "Staðfesta nýtt lykilorð",
+      "required": "Vinsamlegast sláðu inn núverandi og nýtt lykilorð.",
+      "mismatch": "Ný lykilorð passa ekki.",
+      "tooShort": "Nýtt lykilorð verður að vera að minnsta kosti 6 stafir.",
+      "saveBtn": "Uppfæra lykilorð",
+      "saved": "Lykilorð uppfært.",
+      "saveError": "Gat ekki uppfært lykilorðið."
+    },
+    "billing": {
+      "currentHeading": "Núverandi áskrift",
+      "activePlanLabel": "Virk áætlun",
+      "renewsOn": "Tímabil endar: {date}",
+      "cancelBtn": "Hætta við áskrift",
+      "cancelSuccess": "Áskrift aflýst.",
+      "checkoutHeading": "Veldu Plan & Pay with Paddle",
+      "checkoutSubheading": "Veldu mánaðarlega eða árlega greiðslu (20% afsláttur af árlegum áætlunum).",
+      "monthly": "Mánaðarlega",
+      "annualDiscount": "Árleg (20% afsláttur)",
+      "perMonth": "/ mánuður",
+      "perYear": "/ ár",
+      "paddleTitle": "Paddle Secure Checkout",
+      "paddleDesc": "Kort, Apple Pay, Google Pay og sjálfvirk skattareikningur eru meðhöndlaðir á öruggan hátt af Paddle.",
+      "totalLabel": "Samtals",
+      "payBtn": "Borgaðu með Paddle & Virkja",
+      "alreadyActiveBtn": "Núverandi virk áætlun",
+      "processing": "Vinna...",
+      "paymentSuccess": "Greiðsla tókst og áskriftin þín er nú virk.",
+      "paymentError": "Ekki tókst að ljúka greiðslu.",
+      "historyHeading": "Greiðslusaga",
+      "noHistory": "Engar greiðslur skráðar ennþá.",
+      "colDate": "Dagsetning",
+      "colPlan": "Áætlun",
+      "colAmount": "Upphæð",
+      "colCard": "Kort",
+      "colRef": "Heimild",
+      "colStatus": "Staða"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Gagnaflutningur (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Flytdu inn núverandi ERP- eða Excel/CSV-skrár (viðskiptavinir/birgjar, atriði, reikningskort) inn í ERPIntel á einum degi.",
+    "dataTypeLabel": "Gagnategund:",
+    "types": {
+      "auto": "Sjálfvirk uppgötvun",
+      "parties": "Viðskiptavinir / birgjar (aðilar)",
+      "items": "Vörur / Vörur",
+      "accounts": "Reikningsyfirlit"
+    },
+    "loadSample": "Reyndu með sýnisgögnum",
+    "pastePlaceholder": "Límdu út útfluttar CSV-raðir með hálfpunktum, taklappaðskildum eða JSON-röðum hér (með dálkafyrirsögnum í fyrstu röð). \nDæmi: \nNafn, skattanúmer, sími, netfang\nBull Metal A.Ş., 1234567890, 0533 709 8954, upplýsingar{'@'}bullmetal.net",
+    "modes": {
+      "file": "Skrá / líma texta",
+      "database": "Bein gagnagrunnstenging"
+    },
+    "db": {
+      "urlLabel": "Tengingarslóð gagnagrunns (valfrjálst ef hýsing/notandi er fyllt út hér að neðan)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Tegund gagnagrunns",
+      "hostLabel": "Gestgjafi",
+      "portLabel": "Höfn",
+      "nameLabel": "Nafn gagnagrunns",
+      "userLabel": "Notandanafn",
+      "passwordLabel": "Lykilorð",
+      "tableLabel": "Töflunafn (t.d. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Eða Read-Only SELECT fyrirspurn (valfrjálst)",
+      "queryPlaceholder": "VELDU CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR FRÁ LG_001_CLCARD",
+      "fetchImportBtn": "Tengja og flytja inn allan gagnagrunninn",
+      "wholeDbHint": "Allar töflur í tengda gagnagrunninum (viðskiptavinir, hlutir, reikningar) verða uppgötvaðar og fluttar inn sjálfkrafa.",
+      "missingTarget": "Vinsamlegast gefðu upp gagnagrunnsslóð eða upplýsingar um tengingu hýsilsins."
+    },
+    "uploadFile": "2. Veldu Excel / CSV / JSON skrá úr tölvunni þinni",
+    "importBtn": "Flytja inn gögn",
+    "importing": "Innflutningur...",
+    "successSummary": "{type} innflutningur lokið: {created} búinn til, {updated} uppfærður, {skipped} sleppt.",
+    "errors": {
+      "emptyInput": "Vinsamlegast límdu inn gögn eða veldu skrá til að flytja inn.",
+      "failed": "Gagnaflutningur mistókst."
+    },
+    "sourceQuestion": "1. Í hvaða hugbúnaði eru skrárnar þínar núna?",
+    "loadSampleHint": "Fyllir út tilbúið sýnishorn af útflutningi fyrir valinn hugbúnað svo þú getir prófað innflutning",
+    "orPasteHint": "— eða límdu viðskiptavina-/vörulista beint í reitinn hér fyrir neðan —",
+    "expectedFieldsLabel": "Studdir reitir (dálkar):",
+    "fields": {
+      "partyName": "Nafn fyrirtækis / flokks",
+      "partyType": "Tegund (Viðskiptavinur / Söluaðili)",
+      "taxId": "Skattanúmer (VKN / TCKN)",
+      "phone": "Sími",
+      "email": "Tölvupóstur",
+      "sku": "SKU / Vörukóði",
+      "itemName": "Heiti hlutar",
+      "unit": "Eining (stykki, kg...)",
+      "accountCode": "Reikningskóði",
+      "accountName": "Nafn reiknings",
+      "accountType": "Tegund reiknings"
+    }
+  },
+  "legal": {
+    "backHome": "Aftur heim",
+    "lastUpdated": "Síðast uppfært: 30. nóvember 2026",
+    "footer": {
+      "product": "Vara",
+      "legal": "Lögfræði og reikningagerð",
+      "contact": "Hafðu samband",
+      "privacy": "Persónuverndarstefna & KVKK",
+      "terms": "Notkunarskilmálar",
+      "payment": "Greiðslu- og reikningsskilmálar"
+    },
+    "privacy": {
+      "title": "Persónuverndarstefna & KVKK tilkynning",
+      "sections": [
+        {
+          "heading": "1. Gagnaeinangrun og stjórnandi",
+          "body": "ERPIntel (https://erpintel.net) einangrar fjárhags-, birgða-, framleiðslu- og mannauðsgögn hvers viðskiptavinar í sérstöku PostgreSQL-skema (skema-per-tenant), í samræmi við tyrknesk KVKK-lög nr. 6698."
+        },
+        {
+          "heading": "2. Gervigreind og persónuvernd viðskiptaleyndarmála",
+          "body": "Gervigreindaraðstoðarmaðurinn virðir rað- og hlutverkastigsheimildir og krefst staðfestingar fyrir breytingar á aðgerðum. Fyrirtækjaviðskiptavinir í flokki 3 mega setja upp á einangruðum VPC eða staðbundnum GPU-þjóni þannig að sértækar BOM-útgáfur og verðlagning yfirgefa aldrei netið þeirra."
+        },
+        {
+          "heading": "3. Varðveisla og réttindi þín",
+          "body": "Gögnin þín eru dulkóðuð allan áskriftartímann þinn. Fyrir beiðnir um aðgang, útflutning eða eyðingu samkvæmt grein 11 í KVKK, hafðu samband við þjónustuver{'@'}erpintel.net eða +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Notkunarskilmálar",
+      "sections": [
+        {
+          "heading": "1. Þjónustuumfang og 30 daga ókeypis prufuáskrift",
+          "body": "ERPIntel býður upp á skýja-SaaS og fyrirtækja-ERP-þjónustu. Hvert nýskráð vinnurými fær 30 daga ókeypis prufuáskrift þar sem öll viðbætur eru opnaðar."
+        },
+        {
+          "heading": "2. Reikningsöryggi og samræmi",
+          "body": "Viðskiptavinir bera ábyrgð á öryggi notendaskilríkjanna og nákvæmni lagalegra skráninga (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel heldur utan um óumbreytanlega endurskoðunarskrá yfir aðgerðir kerfis og gervigreindar."
+        },
+        {
+          "heading": "3. Eignarhald og stjórnarlög",
+          "body": "ERPIntel heldur hugverkarétti í hugbúnaði vettvangsins; þú heldur 100% eignarhaldi á öllum viðskiptagögnum sem þú hleður upp eða flytur inn. Þessir skilmálar lúta lögum Lýðveldisins Tyrklands."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Skilmálar greiðslu, áskriftar og endurgreiðslu",
+      "sections": [
+        {
+          "heading": "1. Verðlagning, gjaldmiðill og reikningsgerð",
+          "body": "ERPIntel áætlanir eru festar í USD og reiknaðar í tyrkneskum lírum (TRY) á TCMB söluverði á reikningsdegi (verð án virðisaukaskatts/KDV). Starter ($250/mánuður) og flokkur 1 ($490/mánuður) innihalda 0 TL sjálfsafgreiðslukerfi."
+        },
+        {
+          "heading": "2. Árleg fyrirframgreiðsla og viðbætur",
+          "body": "Árleg fyrirframgreiðslutilboð í 12 mánuði fyrir verðið 10 (16,7% sparnaður). Valfrjálsar viðbætur (CRM, HR/SGK, POS, E-Commerce, Advanced BI) má bæta við gegn föstu mánaðargjaldi á hvern notanda."
+        },
+        {
+          "heading": "3. Afpöntun og endurgreiðslur",
+          "body": "Mánaðaráskriftir geta verið aflýstar hvenær sem er fyrir næsta gjaldtökutímabil. Engin gjöld eru á meðan á 30 daga ókeypis prufutímabilinu stendur. Gjöld fyrir aðstoðaða innleiðingu eða uppsetningu GPU fyrir fyrirtæki eru samþykkt fyrirfram."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Tengiliður & Lifandi kynning",
+      "subtitle": "Hafðu samband beint við okkur ef þú hefur spurningar um ERPIntel, 1-dags gagnaflutning eða KOSGEB-hæfar framleiðsluinnleiðingar.",
+      "ownerLabel": "Hafðu samband",
+      "phoneLabel": "Sími",
+      "emailLabel": "Tölvupóstur",
+      "form": {
+        "name": "Fullt nafn",
+        "company": "Nafn fyrirtækis",
+        "phone": "Sími",
+        "email": "Tölvupóstur",
+        "message": "Skilaboð þín / kröfur",
+        "submit": "Senda skilaboð",
+        "sent": "Takk! Skilaboðin þín hafa borist og við munum hafa samband við þig fljótlega."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Staðfestingartákn vantar.",
+      "invalid": "Staðfestingartengillinn er ógildur eða útrunninn.",
+      "successTitle": "Tölvupóstur staðfestur",
+      "successBody": "{company} ({username}) reikningurinn þinn er staðfestur. 1 mánaðar ókeypis prufutímabilið þitt er virkt.",
+      "continueSetup": "Haltu áfram að setja upp →",
+      "errorTitle": "Staðfesting mistókst"
+    }
+  },
+  "table": {
+    "noViews": "Engar vistaðar skoðanir ennþá.",
+    "updateView": "Uppfæra núverandi sýn",
+    "shared": "Opinbert (deilt)",
+    "newView": "+ Vista sem nýtt útsýni",
+    "viewName": "Skoða nafn",
+    "filter": "Filter...",
+    "columns": "Dálkar",
+    "views": "Skoðanir",
+    "sharedTag": "(deilt)",
+    "personalTag": "(persónulegt)",
+    "allColumns": "Allir dálkar"
+  },
+  "plugins": {
+    "title": "Viðbætur",
+    "subtitle": "Hver síða í vinstri valmyndinni kemur frá viðbót. Bættu við þeim sem fyrirtækið þitt notar, fjarlægðu þær sem það notar ekki, og veldu hvaða græjur birtast á mælaborðinu þínu.",
+    "system": "Kerfi",
+    "tabs": {
+      "plugins": "Viðbætur",
+      "widgets": "Mælaborðsviðmót"
+    },
+    "readOnly": "Aðeins stjórnandi getur bætt við eða fjarlægt viðbætur. Þú getur samt sett upp eigin mælaborðsviðmót.",
+    "search": "Leitarviðbætur",
+    "filters": {
+      "all": "Allir",
+      "installed": "Uppsett",
+      "available": "Ekki sett upp"
+    },
+    "noMatches": "Ekkert passar við leitina þína.",
+    "sections": {
+      "core": "Kjarna",
+      "packages": "Pakkar"
+    },
+    "status": {
+      "installed": "Uppsett",
+      "notInstalled": "Ekki sett upp",
+      "notLicensed": "Ekki í áskriftinni þinni"
+    },
+    "widgetCount": "Engin mælaborðsviðskipti | {count} mælaborðsviðmót | {count} mælaborðsviðmót",
+    "actions": {
+      "add": "Bæta við",
+      "remove": "Fjarlægja"
+    },
+    "removeNote": "Að fjarlægja viðbót felur síður hennar og mælaborðsviðmót fyrir alla í fyrirtækinu þínu. Engin gögn eru eytt og að bæta þeim aftur við endurheimtir allt eins og það var.",
+    "errors": {
+      "toggle": "Ekki var hægt að breyta viðbótinni. Reyndu aftur.",
+      "layout": "Ekki tókst að vista uppsetningu mælaborðsins þíns. Reyndu aftur."
+    },
+    "widgets": {
+      "intro": "Þessar stillingar eru eingöngu þínar. Dragðu til að endurraða eða notaðu örvarnar. Græjur eru aðeins í boði fyrir viðbætur sem eru uppsettar.",
+      "saving": "Að spara...",
+      "saved": "Allar breytingar vistaðar",
+      "reset": "Endurstilla í sjálfgefnar stillingar",
+      "viewPanel": "Skoða mælaborð",
+      "onPanel": "Á mælaborðinu þínu",
+      "panelEmpty": "Ekkert á mælaborðinu þínu ennþá. Bættu við viðmótum úr listanum hér að neðan.",
+      "size": "Breidd græju",
+      "sizes": {
+        "sm": "Lítið: fjórðungur röðarinnar",
+        "md": "Miðlungs: helmingur röðarinnar",
+        "lg": "Stór: full röð"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Færðu þig upp",
+      "moveDown": "Færðu þig niður",
+      "remove": "Fjarlægja af mælaborði",
+      "available": "Hægt að bæta við",
+      "search": "Leitargræjur",
+      "allAdded": "Öll græjur eru þegar á mælaborðinu þínu.",
+      "pluginRemoved": "Viðbót ekki uppsett"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Fyrirtæki",
+        "description": "Stjórnaðu löglegum aðilum sem halda eigin bókhaldi undir reikningnum þínum."
+      },
+      "general_ledger": {
+        "name": "Almenn bókhald",
+        "description": "Reikningsyfirlit, bókhaldsfærslur og prufujafnvægi."
+      },
+      "receivables_payables": {
+        "name": "Kröfur og greiðslur",
+        "description": "Viðskiptavinir og birgjar, sölureikningar, birgjareikningar, greiðslur og öldrun."
+      },
+      "item_catalog": {
+        "name": "Vöruskrá",
+        "description": "Vörurnar og þjónustan sem þú kaupir, birgir, framleiðir og selur."
+      },
+      "inventory": {
+        "name": "Birgðayfirlit",
+        "description": "Vöruhús og birgðastig, uppfærð með hverri kvittun, upptöku og millifærslu."
+      },
+      "purchasing": {
+        "name": "Innkaup",
+        "description": "Kaupapantanir með samþykki og móttöku vöru á lager."
+      },
+      "sales_crm": {
+        "name": "Sala & CRM",
+        "description": "Leiðir frá fyrsta tengilið til unns, og sölupantanir í gegnum afhendingu."
+      },
+      "manufacturing": {
+        "name": "Framleiðsla",
+        "description": "Bókhaldsefni og vinnupantanir sem nota íhluti og framleiða birgðir."
+      },
+      "hr_payroll": {
+        "name": "Mannauður & Laun",
+        "description": "Starfsmannaskrár, leyfisbeiðnir og mánaðarleg launavinnsla."
+      },
+      "pos": {
+        "name": "Smásala (POS)",
+        "description": "Útsala, vaktir með dagslokaskýrslum, endurkomur, og útbúnaður verslana og kassakerfa."
+      },
+      "ecommerce": {
+        "name": "Netverslun",
+        "description": "Tengdu markaðsvettvang til að draga inn pantanir og senda út birgðastöðul."
+      },
+      "bi_analytics": {
+        "name": "Háþróað BI",
+        "description": "Búðu til eigin skýrslur og mælaborð úr sömu tölum og restin af forritinu notar."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI Aðstoðarmaður",
+    "intro": "Spurðu um hvað sem er sem þú myndir annars fletta upp eða smella í gegn. Ég get sýnt skrár sem töflur, teiknað gröf og undirbúið breytingar fyrir þig til að samþykkja. Ég get gert nákvæmlega það sem þú hefur leyfi til að gera.",
+    "newChat": "Nýtt samtal",
+    "noConversations": "Engin samtöl enn.",
+    "delete": "Eyða samtali",
+    "confirmDelete": "Smelltu aftur til að eyða",
+    "placeholder": "Spyrðu spurningu eða lýstu því sem þú vilt að gert...",
+    "send": "Senda",
+    "thinking": "Er að vinna að því...",
+    "sources": "Heimildir:",
+    "footnote": "Ekkert breytist fyrr en þú samþykkir það. Allt sem þú samþykkir er skráð í endurskoðunarskrána.",
+    "errors": {
+      "send": "Eitthvað fór úrskeiðis og skilaboðin þín voru ekki svarað. Vinsamlegast reyndu aftur.",
+      "resolve": "Þetta tókst ekki að klára. Vinsamlegast reyndu aftur."
+    },
+    "values": {
+      "yes": "Já",
+      "no": "Nei",
+      "items": "Engir hlutir | {count} hlutur | {count} hlutir",
+      "count": "Count"
+    },
+    "series": {
+      "monthly_revenue": "Mánaðarlegar tekjur",
+      "revenue_by_customer": "Tekjur eftir viðskiptavini",
+      "spend_by_vendor": "Útgjöld eftir birgja"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Bíð eftir samþykki þínu",
+        "executed": "Búið",
+        "failed": "Samþykkt, en ekki tókst að framkvæma það",
+        "rejected": "Hafnað"
+      },
+      "approve": "Samþykkja",
+      "reject": "Hafna",
+      "nothingYet": "Ekkert hefur enn breyst.",
+      "noPermission": "Þú hefur ekki leyfi til að samþykkja þetta. Sá sem gerir það getur samþykkt það.",
+      "failedBecause": "Ekkert breyttist. Ástæða:",
+      "doneBy": "Framkvæmd af {user}.",
+      "seeAudit": "Sjáðu það í endurskoðunarskránni"
+    },
+    "examples": {
+      "overdue": "Hvaða reikningar viðskiptavina eru komnir á gjalddaga?",
+      "cash": "Hver er reiðufé og bankajafnvægi okkar?",
+      "topCustomers": "Sýndu helstu viðskiptavini okkar eftir reikningsupphæð sem línurit",
+      "accounts": "Hversu marga reikninga eigum við af hverri tegund? Teiknaðu töflu",
+      "newItem": "Bættu nýrri vöru við katalóginn",
+      "newInvoice": "Búðu til reikning fyrir viðskiptavin",
+      "lowStock": "Hvaða vörur eru að klárast á lager?",
+      "leave": "Sýndu orlofsbeiðnir og bíða eftir ákvörðun"
+    },
+    "progress": {
+      "describe": "Athuga hvernig {resource} eru uppbyggð",
+      "query": "Að leita að {resource}",
+      "record": "Opnun færslu í {resource}",
+      "summarize": "Samantekt á {resource}",
+      "propose": "Undirbúningur tillögu: {action}",
+      "metric": "Útreikningur á {name}",
+      "series": "Að búa til töflu: {name}",
+      "reading": "Að lesa niðurstöðurnar"
+    }
+  }
+}

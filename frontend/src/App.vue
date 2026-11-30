@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue'
+import { onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute, useRouter } from 'vue-router'
 
 import AppSidebar from '@/shared/components/AppSidebar.vue'
-import { setLocale } from '@/shared/i18n'
+import { initGeoLocale, setLocale, SUPPORTED_LOCALES } from '@/shared/i18n'
 import { useAuthStore } from '@/shared/stores/auth'
 import { useEntityStore } from '@/shared/stores/entity'
 
@@ -42,6 +42,10 @@ async function createEntity() {
   showNewEntityForm.value = false
 }
 
+onMounted(() => {
+  void initGeoLocale()
+})
+
 async function logout() {
   await auth.logout()
   router.push({ name: 'home' })
@@ -55,10 +59,10 @@ async function logout() {
     <RouterView />
   </div>
 
-  <div v-else class="flex h-full bg-white dark:bg-neutral-950">
+  <div v-else class="flex h-screen overflow-hidden bg-white dark:bg-neutral-950">
     <AppSidebar v-if="auth.isAuthenticated" />
 
-    <div class="flex flex-1 flex-col overflow-hidden">
+    <div class="flex min-h-0 flex-1 flex-col overflow-hidden">
       <header
         class="flex items-center justify-end gap-3 border-b border-neutral-200 bg-white px-4 py-3 dark:border-neutral-800 dark:bg-neutral-900"
       >
@@ -100,13 +104,22 @@ async function logout() {
           </div>
         </div>
 
+        <span
+          v-if="auth.isAuthenticated && auth.user?.tenant?.is_in_trial"
+          class="rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300"
+        >
+          {{ t('setup.trialHeaderBadge', { date: auth.user.tenant.trial_ends_on }) }}
+        </span>
+
         <select
+          aria-label="Language"
           class="rounded border border-neutral-300 bg-transparent px-2 py-1 text-sm dark:border-neutral-700"
           :value="locale"
-          @change="setLocale(($event.target as HTMLSelectElement).value as 'tr' | 'en')"
+          @change="setLocale(($event.target as HTMLSelectElement).value)"
         >
-          <option value="tr">TR</option>
-          <option value="en">EN</option>
+          <option v-for="opt in SUPPORTED_LOCALES" :key="opt.code" :value="opt.code">
+            {{ opt.code.toUpperCase() }}
+          </option>
         </select>
 
         <button
@@ -118,7 +131,10 @@ async function logout() {
         </button>
       </header>
 
-      <main class="flex-1 overflow-y-auto bg-neutral-50 dark:bg-neutral-950">
+      <main
+        class="min-h-0 flex-1 bg-neutral-50 dark:bg-neutral-950"
+        :class="route.name === 'assistant' ? 'overflow-hidden' : 'overflow-y-auto'"
+      >
         <RouterView />
       </main>
     </div>

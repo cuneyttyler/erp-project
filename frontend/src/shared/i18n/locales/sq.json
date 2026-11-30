@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Paneli i kontrollit",
+    "plugins": "Plugin-et",
+    "settings": "Vendndodhjet",
+    "entities": "Entitete",
+    "accounts": "Tabela e llogarive",
+    "journalEntries": "Shënime Ditari",
+    "trialBalance": "Balanca Provë",
+    "parties": "Klientët/Shitësit",
+    "invoices": "Faturat",
+    "bills": "Faturat",
+    "aging": "Plakja",
+    "items": "Katalogu i Artikujve",
+    "warehouses": "Magazinat",
+    "stockLevels": "Nivelet e Stokut",
+    "purchaseOrders": "Porositë e Blerjes",
+    "leads": "Gjurmët",
+    "salesOrders": "Porositë e Shitjes",
+    "boms": "Faturat e Materialeve",
+    "workOrders": "Urdhërat e Punës",
+    "employees": "Punonjësit",
+    "leaveRequests": "Kërkesat për Leje",
+    "payrollRuns": "Vrapimet e Pagave",
+    "posCheckout": "Pagesa",
+    "posShifts": "Ndërrimet",
+    "posSetup": "Vendosja e Magazinës/Arkës",
+    "ecommerceAccounts": "Lidhjet me Tregun",
+    "ecommerceOrders": "Porositë në Marketplace",
+    "biReports": "Raportet",
+    "biDashboards": "Panele kontrolli",
+    "groups": {
+      "finance": "Financat",
+      "inventory": "Inventari & Blerja",
+      "sales": "Shitjet & CRM",
+      "manufacturing": "Prodhimi",
+      "hr": "HR & Pagat",
+      "pos": "Shitje me pakicë (POS)",
+      "ecommerce": "E-Commerce",
+      "bi": "Advanced BI"
+    },
+    "assistant": "Asistent AI",
+    "auditLog": "Regjistri i Auditimit",
+    "users": "Përdoruesit & Roli"
+  },
+  "dashboard": {
+    "welcome": "Mirësevini, {name}",
+    "refresh": "Rifresko",
+    "customize": "Personalizo",
+    "emptyTitle": "Paneli juaj nuk ka widget-e",
+    "emptyBody": "Zgjidhni atë që dëshironi të shihni kur hyni.",
+    "addWidgets": "Shto widget-e"
+  },
+  "header": {
+    "newEntity": "Shto një kompani",
+    "entityCode": "Kodi (p.sh. B)",
+    "entityName": "Emri i kompanisë"
+  },
+  "common": {
+    "create": "Krijo",
+    "close": "Mbyll",
+    "noData": "Asnjë të dhënë.",
+    "label": "Etiketa",
+    "value": "Vlera",
+    "noRecords": "Asnjë regjistër.",
+    "save": "Ruaj",
+    "no": "Jo",
+    "yes": "Po",
+    "delete": "Fshi",
+    "balance": "Balanca",
+    "dueDate": "Data e lindjes",
+    "lineDescription": "Përshkrimi i linjës",
+    "selectVendor": "Zgjidhni një furnizues",
+    "createDraft": "Krijo draft",
+    "addLine": "+ Shto vijën",
+    "unitPrice": "Çmimi për njësi",
+    "vendor": "Shitësi",
+    "description": "Përshkrimi",
+    "send": "Dërgo",
+    "quantity": "Sasia",
+    "total": "Total",
+    "status": "Statusi",
+    "selectCustomer": "Zgjidhni një klient",
+    "customer": "Klienti",
+    "accountName": "Emri i llogarisë",
+    "code": "Kodi",
+    "type": "Lloji",
+    "currency": "Monedha",
+    "active": "Aktive",
+    "add": "Shto",
+    "unit": "Njësia",
+    "sku": "SKU",
+    "name": "Emri",
+    "selectAccount": "Zgjidh një llogari",
+    "credit": "Kredite",
+    "date": "Data",
+    "debit": "Debit",
+    "email": "Email",
+    "loading": "Duke ngarkuar...",
+    "select": "Select",
+    "platform": "Platforma",
+    "company": "Kompania",
+    "warehouse": "Magazina",
+    "item": "Artikulli",
+    "createdAt": "Krijuar",
+    "error": "Gabim",
+    "selectEmployee": "Zgjidhni një punonjës",
+    "start": "Nisja",
+    "employee": "Punonjës",
+    "approve": "Mirato",
+    "reject": "Refuzo",
+    "end": "Fundi",
+    "days": "Ditët",
+    "selectWarehouse": "Zgjidhni një depo",
+    "selectItem": "Zgjidhni një artikull",
+    "store": "Dyqani",
+    "till": "Till",
+    "selectTill": "Zgjidh një till",
+    "ordered": "E porositur",
+    "remaining": "Të mbeturit",
+    "confirm": "Konfirmo",
+    "edit": "Redaktim",
+    "addNew": "Shto të Re",
+    "cancel": "Anulo",
+    "amount": "Shuma"
+  },
+  "login": {
+    "invalid": "Emër përdoruesi/email ose fjalëkalim i gabuar.",
+    "username": "Emri i përdoruesit ose emaili",
+    "submit": "Hyr",
+    "password": "Fjalëkalimi",
+    "forgotLink": "Harrove fjalëkalimin?",
+    "forgotTitle": "Rivendos fjalëkalimin",
+    "forgotSubtitle": "Shkruani emrin tuaj të përdoruesit ose adresën e emailit dhe ne do t'ju dërgojmë një link për rivendosjen e fjalëkalimit.",
+    "forgotSubmit": "Dërgo Lidhjen e Rivendosjes",
+    "forgotSent": "Nëse një llogari aktive me email përputhet, është dërguar një lidhje për rivendosjen e fjalëkalimit.",
+    "backToLogin": "Kthehu te Hyrja",
+    "resetTitle": "Vendos një fjalëkalim të ri",
+    "resetNewPassword": "Fjalëkalimi i Ri",
+    "resetConfirmPassword": "Konfirmo Fjalëkalimin e Ri",
+    "resetSubmit": "Përditëso Fjalëkalimin",
+    "resetMismatch": "Fjalëkalimet nuk përputhen.",
+    "resetTooShort": "Fjalëkalimi duhet të jetë të paktën 6 karaktere.",
+    "resetSuccess": "Fjalëkalimi juaj është përditësuar. Tani mund të identifikoheni.",
+    "resetInvalid": "Kjo lidhje rivendosjeje është e pavlefshme ose e skaduar."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Modulet",
+      "assistant": "Asistent AI",
+      "control": "Kontrolli",
+      "plans": "Planet",
+      "roadmap": "Plani i veprimit",
+      "faq": "Pyetjet më të shpeshta",
+      "signIn": "Hyr",
+      "signUp": "Regjistrohu"
+    },
+    "hero": {
+      "eyebrow": "ERP për kompani të vogla dhe të mesme",
+      "title": "Drejto të gjithë kompaninë nga një vend dhe thjesht kërko atë që të duhet.",
+      "body": "ERPIntel bashkon financat, stokun, blerjet, shitjet, prodhimin, HR dhe shitjen me pakicë në një sistem të vetëm. Një asistent AI është i integruar në të gjitha këto: ai kërkon gjërat, vizaton grafikun dhe përgatit punën për ju që ta miratoni.",
+      "primary": "Filloni Provën Falas 1-Mujore",
+      "secondary": "Shih planet",
+      "imageAlt": "Paneli ERPIntel: para, të ardhura, të ardhura dhe të pagueshme si shifra, një grafik të të ardhurave dhe shpenzimeve, dhe një listë artikujsh që kërkojnë vëmendje.",
+      "imageNote": "Ekranet në këtë faqe tregojnë të dhëna shembull."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "Plugin-e që mund t'i shtosh ose heqësh"
+      },
+      {
+        "value": "130+",
+        "label": "veprime, secila e përdorshme nga asistenti"
+      },
+      {
+        "value": "47",
+        "label": "Widget-et e panelit për të zgjedhur"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turqishtja dhe Anglishtja, gjatë gjithë kohës"
+      }
+    ],
+    "modules": {
+      "title": "Gjithçka mbi të cilën funksionon një kompani në rritje",
+      "body": "Çdo zonë është një plugin. Instalo ato që përdor, hiq ato që nuk i përdor, dhe shto të tjera ndërsa kompania rritet. Të gjitha ndajnë një set librash dhe një grup regjistrimesh.",
+      "items": {
+        "ledger": {
+          "title": "Libri i përgjithshëm",
+          "body": "Grafik llogarish bazuar në Planin Hesap të Tekdüzenit, shënime në ditar, balancë provë dhe konsolidim shumë-kompanish."
+        },
+        "receivables": {
+          "title": "Të ardhurat dhe detyrimet",
+          "body": "Klientët dhe furnitorët, faturat dhe faturat, pagesat pjesore dhe plakja me ditë të vonuara."
+        },
+        "inventory": {
+          "title": "Inventari",
+          "body": "Magazina të shumta, nivele stoku që ndjekin çdo marrje, marrje dhe transferim, dhe paralajmërime për stok të ulët."
+        },
+        "purchasing": {
+          "title": "Blerja",
+          "body": "Bli porosi me prag miratimi, pranimin e mallrave në stok dhe faturën e shitësit të krijuar për ty."
+        },
+        "sales": {
+          "title": "Shitjet dhe CRM",
+          "body": "Kontaktet nga kontakti i parë te won, dhe porositë e shitjes nga konfirmimi deri te dërgesa."
+        },
+        "manufacturing": {
+          "title": "Prodhimi",
+          "body": "Faturat e materialeve dhe urdhrat e punës që konsumojnë komponentë dhe vendosin mallrat e përfunduara në stok."
+        },
+        "hr": {
+          "title": "Burimet Njerëzore dhe pagat",
+          "body": "Regjistrat e punonjësve, kërkesat për leje dhe pagat mujore me primet SGK, taksën mbi të ardhurat dhe taksën e vulës të llogaritura."
+        },
+        "pos": {
+          "title": "Shitje me pakicë (POS)",
+          "body": "Pagesa me pagesa të ndara, turne dhe raporte në fund të ditës, kthime dhe shitje përmes një lidhjeje të humbur."
+        },
+        "ecommerce": {
+          "title": "E-commerce",
+          "body": "Lidh një treg për të sjellë porosi si porosi shitjeje dhe për të dërguar nivelet e stokut jashtë."
+        },
+        "bi": {
+          "title": "Raportet dhe BI",
+          "body": "Ndërto grafikët dhe panelet e tua nga të njëjtat shifra që përdor pjesa tjetër e sistemit."
+        },
+        "companies": {
+          "title": "Kompanitë",
+          "body": "Drejto disa entitete ligjore nën një llogari të vetme, secila me librat e veta, dhe ndërro mes tyre me një klikim."
+        },
+        "catalog": {
+          "title": "Katalogu i artikujve",
+          "body": "Një listë e produkteve dhe shërbimeve që blen, ruan, prodhon dhe shet, të ndara nga çdo zonë tjetër."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "Asistent AI",
+      "title": "Kërkoje në vend që ta klikosh",
+      "body": "Asistenti mund të bëjë atë që mund të bëni ju në ekranet, të përshkruara në gjuhë të thjeshtë, në turqisht ose anglisht.",
+      "points": [
+        {
+          "title": "Përgjigjet që mund t'i kontrolloni",
+          "body": "Shifrat vijnë nga regjistrat tuaj dhe shfaqen si një tabelë ose grafik pranë përgjigjes, me një lidhje për ekranin nga i cili kanë ardhur."
+        },
+        {
+          "title": "Punë, e përgatitur për ty",
+          "body": "Kërkojini të krijojë një faturë, të miratojë, të lërë ose të korrigjojë një regjistër. Ai përgatit ndryshimin dhe ju tregon saktësisht se çfarë do të bëjë."
+        },
+        {
+          "title": "Asgjë nuk ndodh pa ty",
+          "body": "Çdo ndryshim pret miratimin tuaj. Më pas ekzekutohet nën emrin tuaj dhe lejet tuaja, dhe shfaqet në regjistrin e auditimit."
+        }
+      ],
+      "examplesTitle": "Gjërat që njerëzit pyesin",
+      "examples": [
+        "Cilat fatura të klientëve janë të vonuara?",
+        "Trego të ardhurat sipas muajit për këtë vit si grafik",
+        "Krijoni një faturë për Anadolu Yapı për 12 paleta",
+        "Cilat artikuj do të mbarojnë këtë javë?"
+      ],
+      "imageAlt": "Një bisedë me asistentin: një pyetje mbi faturat e papaguara e përgjigjur me një tabelë, një grafik të të ardhurave dhe një faturë të propozuar që pret miratim."
+    },
+    "control": {
+      "eyebrow": "Kontrolli",
+      "title": "Ju vendosni kush mund të bëjë çfarë, dhe mund të shihni çfarë është bërë",
+      "permissions": {
+        "title": "Lejet që përputhen me mënyrën tuaj të punës",
+        "body": "Çdo veprim në sistem, nga shikimi i një raporti deri te postimi i një hyrje të ditarit, mund të jepet ose të mbahet. Veprimet mund të grupohen në leje, lejet në role, dhe rolet iu japin njerëzve. Asistenti rregullohet nga të njëjtat rregulla."
+      },
+      "audit": {
+        "title": "Një regjistër i plotë auditimi, me rifutje",
+        "body": "Çdo ndryshim regjistrohet: kush e bëri atë, kur, me dorë apo përmes asistentit, dhe si dukej regjistri përpara dhe pas. Gabimet mund të rikuperohen nga regjistri, dhe rifutja gjithashtu regjistrohet.",
+        "imageAlt": "Regjistri i auditimit: një listë veprimesh me personin, kanalin (manual ose asistent AI), regjistrin dhe një buton Anulo."
+      },
+      "plugins": {
+        "title": "Vetëm ekranet që të duhen",
+        "body": "Shtoni ose hiqni një plugin dhe faqet e tij, widget-et e panelit dhe aftësitë e asistentit shfaqen ose zhduken së bashku. Të dhënat tuaja mbeten të pandryshuara në çdo rast.",
+        "imageAlt": "Faqja e plugin-eve: një kartë për secilin plugin me faqet e saj dhe një buton Add ose Heq."
+      }
+    },
+    "safety": {
+      "title": "Si një kërkesë për asistentin bëhet ndryshim",
+      "steps": [
+        {
+          "title": "Pyet ti",
+          "body": "Me fjalët e tua, me gjuhën në të cilën punon."
+        },
+        {
+          "title": "E kontrollon",
+          "body": "Gjen të dhënat reale dhe verifikon ndryshimin sipas të njëjtave rregulla si ekranet."
+        },
+        {
+          "title": "Ti miraton",
+          "body": "Shikon veprimin, regjistrin dhe çdo vlerë që do të ndryshojë, dhe zgjedh Mirato ose Refuzo."
+        },
+        {
+          "title": "Është në regjistër",
+          "body": "Ndryshimi bëhet në emrin tënd dhe regjistrohet, dhe mund të zhbëhet."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Planet & Plugin-et e Përfshira",
+      "title": "Planet transparente me plugin-e të përfshira",
+      "body": "Çdo plan përfshin Kontabilitetin Bazë, përputhshmërinë turke me GİB, Asistentin Bazë AI dhe Importimin e të Dhënave 1-Ditore. Filloni me një provë falas 1-mujore.",
+      "perUser": "për muaj (+ TVSH) • provë falas 1-mujore",
+      "indicative": "Shifrat TRY janë ilustruese me 1 USD = 38.00 TRY; parapagimi vjetor jep 12 muaj për çmimin 10.",
+      "addOn": "Keni nevojë për një modul shtesë (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Shtojeni me një tarifë fikse për përdorues.",
+      "popular": "Më të njohurat",
+      "cta": "Filloni Provën Falas 1-Mujore",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Fillestar: Micro Workshop",
+          "audience": "1–5 përdorues • CNC, lazer dhe punëtori pune",
+          "price": "$250 / muaj",
+          "features": [
+            "Financat Bazë & Paketa GİB Turke",
+            "Asistenti Bazë AI",
+            "1 Plugin i Zgjedhur (Inventar ose Urdhra Pune)",
+            "Importi i të Dhënave 1-Ditore"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Kategoria 1: KOBİ / Punëtori",
+          "audience": "5–15 përdorues • Prodhimi me porosi",
+          "price": "$490 / muaj",
+          "features": [
+            "Gjithçka në Starter",
+            "Përfshirë: Prodhimi (BOM & Kostoja e Skrapit)",
+            "Përfshirë: Blerje / Prokurim",
+            "Përfshirë: WMS bazë"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Kategoria 2: OSB Madhësi e Mesme",
+          "audience": "15–40 përdorues • Fabrika prodhimi serik",
+          "price": "$1,250 / muaj",
+          "features": [
+            "Gjithçka në Kategorinë 1",
+            "Përfshirë: MRP me shumë linja dhe WMS me barkod të plotë",
+            "Përfshirë: Shitje & CRM + HR & Paga (SGK)",
+            "Përfshirë: 2,500 kredite mujore të Aksionit me AI",
+            "I pranueshëm për Transformimin Digjital KOSGEB"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Kategoria 3: Ndërmarrje",
+          "audience": "40+ përdorues • Ndjekja e multicentraleve dhe parcelave",
+          "price": "$2,600 / muaj",
+          "features": [
+            "Të gjitha plugin-et e përfshira (Projekte & BI të avancuar)",
+            "Përfshirë: Agjentë AI të pakufizuar",
+            "Përfshirë: Lot/Skadim dhe Sinkronizim Multi-Plant",
+            "EDI/API i personalizuar dhe opsion GPU në ambient"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Plani i veprimit",
+      "title": "Çfarë është këtu sot, dhe çfarë vjen më pas",
+      "body": "Më mirë t'ju themi hapur sesa ta zbuloni më vonë.",
+      "today": {
+        "title": "Në dispozicion sot",
+        "items": [
+          "Libri i përgjithshëm, detyrimet dhe detyrimet për t'u paguar, shumë-kompani",
+          "Inventari, blerjet, shitjet dhe CRM, prodhimi",
+          "HR dhe paga, POS për shitje me pakicë, sinkronizim në treg",
+          "Asistent AI me tabela, grafikë dhe miratime",
+          "Roli dhe lejet, regjistri i auditimit me anulim",
+          "Paneli i konfigurimit dhe plugin-et"
+        ]
+      },
+      "next": {
+        "title": "Në vijim",
+        "items": [
+          "Dokumentet elektronike turke: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "Deklaratat SGK e-Bildirge dhe KDV",
+          "Migrimi nga Logo dhe Mikro",
+          "Agjentë të planifikuar AI që punojnë vetë",
+          "Menaxhimi i projekteve",
+          "Hyrje e vetme"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Pyetjet që njerëzit bëjnë së pari",
+      "items": [
+        {
+          "q": "A mundet AI-ja të ndryshojë të dhënat e mia vetë?",
+          "a": "Jo. Mund të lexojë atë që ju lejohet të lexoni dhe të përgatisë ndryshimet që ju lejohet të bëni, por çdo ndryshim pret që një person ta aprovojë. Ndryshimet e miratuara ekzekutohen nën emrin e atij personi dhe shkruhen në regjistrin e auditimit."
+        },
+        {
+          "q": "A shpik AI numra?",
+          "a": "Figurat dhe grafikët llogariten nga sistemi nga regjistrat e tu, jo të shkruara nga AI, dhe çdo përgjigje tregon tabelën ose grafikun mbi të cilin bazohet. Duhet ta trajtosh gjithsesi si një asistent: kontrollo tabelën pranë një përgjigjeje para se të veprosh mbi të."
+        },
+        {
+          "q": "A duhet të përdor çdo modul?",
+          "a": "Jo. Çdo zonë është një plugin. Filloni me financat dhe shtoni inventarin, shitjet ose pagat kur ju nevojiten. Heqja e një plugin-i fsheh ekranet pa fshirë asnjë të dhënë."
+        },
+        {
+          "q": "A është gati për e-Fatura dhe e-Defter turke?",
+          "a": "Akoma jo. Kontabiliteti ndjek Tekdüzen Hesap Planı dhe pagat sipas rregullave turke, por dorëzimi i drejtpërdrejtë i dokumenteve elektronike me GİB është ende në ndërtim. Është pika e parë në planin e veprimit."
+        },
+        {
+          "q": "A mund të korrigjoj një gabim?",
+          "a": "Zakonisht, po. Krijimi, redaktimi dhe fshirja e regjistrave mund të zhbëhen nga regjistri i auditimit, ashtu si edhe hapa si dërgimi i një fature ose miratimi i një kërkese. Veprimet që lëvizin stok ose para, si marrja e mallrave ose shitja POS, korrigjohen me një deklaratë ose një hyrje korrigjuese në vend të kësaj."
+        },
+        {
+          "q": "Kush mund të shohë çfarë?",
+          "a": "Ju vendosni, veprim pas veprimi. Dikush pa leje për të parë faturat nuk mund t'i shohë ato në ekran, në panelin e kontrollit, në regjistrin e auditimit apo përmes asistentit."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Shikoje me kompaninë tënde brenda saj",
+      "body": "Identifikohuni për të eksploruar sistemin.",
+      "primary": "Hyr"
+    },
+    "footer": {
+      "tagline": "Një sistem për të gjithë kompaninë, me një asistent të integruar.",
+      "rights": "Të gjitha të drejtat e rezervuara."
+    },
+    "signup": {
+      "title": "Krijoni Llogarinë Tuaj Falas Provë 1-Mujore",
+      "subtitle": "Të gjitha plugin-et janë të zhbllokuara për 30 ditë. Nuk kërkohet kartë krediti.",
+      "companyName": "Emri i Kompanisë",
+      "username": "Emri i përdoruesit",
+      "email": "Email",
+      "password": "Fjalëkalimi (min 6 karaktere)",
+      "plan": "Plani i Përzgjedhur",
+      "submit": "Krijo Llogari & Fillo",
+      "submitting": "Përgatitja e hapësirës tënde të izoluar të punës (15–30 vjeç)...",
+      "error": "Nuk arrita të krijoj llogari.",
+      "passwordConfirm": "Konfirmo Fjalëkalimin",
+      "passwordMismatch": "Fjalëkalimet nuk përputhen.",
+      "createdTitle": "Llogaria juaj është krijuar!",
+      "emailSentNotice": "Një email konfirmimi është dërguar në {email}.",
+      "linkNotice": "Mund të klikoni lidhjen e konfirmimit më poshtë për të verifikuar emailin tuaj.",
+      "confirmationLinkLabel": "Lidhja e konfirmimit:",
+      "continueSetup": "Vazhdo të vendosësh →"
+    },
+    "migration": {
+      "eyebrow": "Importi i të Dhënave 1-Ditore",
+      "title": "Merrni lehtësisht të dhënat tuaja nga softueri ekzistues",
+      "body": "Importoni klientë, furnizues, katalogë artikujsh dhe diagramin e llogarive nga Logo, Netsis, Mikro, SAP Business One, ose Excel/CSV brenda pak minutash—pa muaj konsulence.",
+      "sources": [
+        "Logoja (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Vrapim / Kërcim / Fluturim)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Ngarko ose ngjit listën tënde",
+          "body": "Lësho një eksport Excel, CSV, ose JSON direkt nga ERP-ja ose spreadsheet-i yt aktual."
+        },
+        {
+          "title": "2. Hartëzimi Automatik i Fushës",
+          "body": "ERPIntel njeh automatikisht kolonat Logo, Netsis, Mikro dhe SAP B1 dhe verifikon ID-të tatimore, SKU dhe njësitë."
+        },
+        {
+          "title": "3. Të Jetosh në Një Ditë",
+          "body": "Klientët, furnizuesit, produktet dhe llogaritë tuaja historike importohen pastër, kështu që ekipi juaj fillon të njëjtën ditë."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Hapi {current} i {total}",
+    "nextStep": "Hapi tjetër",
+    "back": "Mbrapa",
+    "finishSetup": "Përfundimi, Vendosja dhe Lançimi",
+    "errorSaving": "Nuk arrita të ruaj konfigurimin e onboarding-ut.",
+    "step1": {
+      "eyebrow": "Konfigurimi Fillestar • Zgjedhja e Plugin-it",
+      "title": "Cilat plugin-e duhet të aktivizojmë për biznesin tuaj?",
+      "description": "Kontabiliteti bazë, përputhshmëria me GİB turke dhe Asistenti AI janë gjithmonë të përfshira. Zgjidhni modulet që ju nevojiten më poshtë dhe klikoni shigjetën për të vazhduar.",
+      "inputPlaceholder": "Kërko ose filtro plugin-et (p.sh. Prodhimi, Inventari, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Konfigurimi fillestar • Importi i të dhënave",
+      "title": "Importoni të dhëna nga softueri juaj ekzistues",
+      "description": "Ngjit rreshta ose ngarko një eksport nga Logo, Netsis, Mikro, SAP Business One, ose Excel/CSV. Gjithashtu mund ta anashkalosh dhe importosh më vonë."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventari & WMS",
+        "desc": "Stoku me shumë depo, barkodi dhe lëvizjet"
+      },
+      "purchasing": {
+        "title": "Blerja",
+        "desc": "Shitësit, porositë e blerjes dhe miratimet"
+      },
+      "sales_crm": {
+        "title": "Shitjet & CRM",
+        "desc": "Kontaktet, kuotat dhe porositë e shitjeve"
+      },
+      "manufacturing": {
+        "title": "Prodhimi (MRP)",
+        "desc": "Faturat e materialeve, urdhrat e punës dhe skrapi"
+      },
+      "hr_payroll": {
+        "title": "HR & Pagat",
+        "desc": "Punonjësit, kërkesat për leje dhe pagat e SGK"
+      },
+      "pos": {
+        "title": "POS / Shitje me pakicë",
+        "desc": "Pagesa, turnet dhe rezistenca offline"
+      },
+      "ecommerce": {
+        "title": "E-Commerce",
+        "desc": "Sinkronizimi i porosive të tregut dhe dyqanit"
+      },
+      "bi_analytics": {
+        "title": "BI & Analitikë e Avancuar",
+        "desc": "Raporte të personalizuara, panele kontrolli dhe parashikime"
+      }
+    },
+    "trialBanner": "Provë Falas 1-Mujore • Të gjitha Plugin-et Të Zhbllokuara",
+    "trialHeaderBadge": "Gjyqi (Mbaron: {date})"
+  },
+  "settings": {
+    "title": "Vendndodhjet",
+    "subtitle": "Menaxhoni informacionin e profilit, fjalëkalimin dhe importin e të dhënave të kompanisë.",
+    "tabs": {
+      "profile": "Informacion mbi profilin",
+      "billing": "Abonimi & Pagesat",
+      "dataImport": "Importi i të Dhënave"
+    },
+    "profile": {
+      "heading": "Informacion mbi profilin",
+      "subheading": "Përditëso emrin, adresën e emailit dhe gjuhën e ndërfaqes.",
+      "username": "Emri i përdoruesit",
+      "email": "Email",
+      "firstName": "Emri i parë",
+      "lastName": "Mbiemri",
+      "language": "Gjuha e Preferuar",
+      "trialUntil": "Provë deri në {date}",
+      "saveBtn": "Ruaj profilin",
+      "saved": "Profili u përditësua.",
+      "saveError": "Nuk arrita të përditësoj profilin."
+    },
+    "password": {
+      "heading": "Ndrysho Fjalëkalimin",
+      "subheading": "Lëre bosh nëse nuk dëshiron të ndryshosh fjalëkalimin.",
+      "current": "Fjalëkalimi Aktual",
+      "new": "Fjalëkalimi i Ri",
+      "confirm": "Konfirmo Fjalëkalimin e Ri",
+      "required": "Ju lutemi futni fjalëkalimin tuaj aktual dhe të ri.",
+      "mismatch": "Fjalëkalimet e reja nuk përputhen.",
+      "tooShort": "Fjalëkalimi i ri duhet të jetë të paktën 6 karaktere.",
+      "saveBtn": "Përditëso Fjalëkalimin",
+      "saved": "Fjalëkalimi u përditësua.",
+      "saveError": "Nuk arrita të përditësoj fjalëkalimin."
+    },
+    "billing": {
+      "currentHeading": "Abonimi Aktual",
+      "activePlanLabel": "Plani Aktiv",
+      "renewsOn": "Menstruacioni mbaron: {date}",
+      "cancelBtn": "Anulo Abonimin",
+      "cancelSuccess": "Abonimi u anulua.",
+      "checkoutHeading": "Zgjidh Planin dhe Paguaj me Paddle",
+      "checkoutSubheading": "Zgjidhni faturimin mujor ose vjetor (20% zbritje në planet vjetore).",
+      "monthly": "Mujore",
+      "annualDiscount": "Vjetore (20% zbritje)",
+      "perMonth": "/ muaj",
+      "perYear": "/ viti",
+      "paddleTitle": "Kontrolli i Sigurt me Paddle",
+      "paddleDesc": "Karta, Apple Pay, Google Pay dhe faturat automatike të taksave menaxhohen në mënyrë të sigurt nga Paddle.",
+      "totalLabel": "Total",
+      "payBtn": "Paguaj me Paddle & Aktivizo",
+      "alreadyActiveBtn": "Plani Aktual Aktiv",
+      "processing": "Përpunim...",
+      "paymentSuccess": "Pagesa u krye dhe abonimi juaj tani është aktiv.",
+      "paymentError": "Pagesa nuk mund të përfundohej.",
+      "historyHeading": "Historia e Pagesave",
+      "noHistory": "Ende nuk janë regjistruar pagesat.",
+      "colDate": "Data",
+      "colPlan": "Plani",
+      "colAmount": "Shuma",
+      "colCard": "Karta",
+      "colRef": "Referenca",
+      "colStatus": "Statusi"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Importi i të Dhënave (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importoni regjistrat ekzistues ERP ose Excel/CSV (Klientët/Furnizuesit, Artikujt, Plani i llogarive) në ERPIntel brenda një dite.",
+    "dataTypeLabel": "Lloji i të Dhënave:",
+    "types": {
+      "auto": "Zbulimi automatik",
+      "parties": "Klientët / Furnizuesit (Partitë)",
+      "items": "Artikuj / Produkte",
+      "accounts": "Tabela e llogarive"
+    },
+    "loadSample": "Provo me të dhëna shembull",
+    "pastePlaceholder": "Paste eksportoi CSV, rreshta të ndarë me pikëpresje, të ndarë me tab, ose JSON këtu (me tituj kolonash në rreshtin e parë). \nShembull: \nEmri, ID tatimore, telefoni, emaili\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "File / Paste Tekst",
+      "database": "Lidhja e Drejtpërdrejtë me Bazën e të Dhënave"
+    },
+    "db": {
+      "urlLabel": "URL e lidhjes së bazës së të dhënave (opsionale nëse Host/User plotësohet më poshtë)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Lloji i bazës së të dhënave",
+      "hostLabel": "Prezantuesi",
+      "portLabel": "Porti",
+      "nameLabel": "Emri i bazës së të dhënave",
+      "userLabel": "Emri i përdoruesit",
+      "passwordLabel": "Fjalëkalimi",
+      "tableLabel": "Emri i tabelës (p.sh. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Ose Pyetje SELECT Vetëm për Lexim (opsionale)",
+      "queryPlaceholder": "ZGJIDHNI KODIN, DEFINITION_, TAXNR, TELNRS1, EMAILADDR NGA LG_001_CLCARD",
+      "fetchImportBtn": "Lidhu dhe Importo të Gjithë Bazën e të Dhënave",
+      "wholeDbHint": "Të gjitha tabelat në bazën e të dhënave të lidhur (klientët, artikujt, llogaritë) do të zbulohen dhe importohen automatikisht.",
+      "missingTarget": "Ju lutemi jepni një URL të bazës së të dhënave ose detajet e lidhjes së hostit."
+    },
+    "uploadFile": "2. Zgjidhni një skedar Excel / CSV / JSON nga kompjuteri juaj",
+    "importBtn": "Të dhënat e importit",
+    "importing": "Importoj...",
+    "successSummary": "{type} import përfunduar: {created} krijuar, {updated} përditësuar, {skipped} anashkaluar.",
+    "errors": {
+      "emptyInput": "Ju lutemi ngjisni të dhëna ose zgjidhni një skedar për import.",
+      "failed": "Importimi i të dhënave dështoi."
+    },
+    "sourceQuestion": "1. Në cilin softuer janë aktualisht regjistrat tuaj?",
+    "loadSampleHint": "Plotëson një eksport mostër të gatshëm për softuerin e zgjedhur që të mund të testosh importimin",
+    "orPasteHint": "— ose ngjisni listën tuaj të klientëve/artikujve direkt në kutinë më poshtë —",
+    "expectedFieldsLabel": "Fushat e mbështetura (kolonat):",
+    "fields": {
+      "partyName": "Emri i kompanisë / partisë",
+      "partyType": "Lloji (Klienti / Furnizuesi)",
+      "taxId": "ID tatimore (VKN / TCKN)",
+      "phone": "Telefoni",
+      "email": "Email",
+      "sku": "SKU / Kodi i Artikullit",
+      "itemName": "Emri i Artikullit",
+      "unit": "Njësia (pcs, kg...)",
+      "accountCode": "Kodi i llogarisë",
+      "accountName": "Emri i llogarisë",
+      "accountType": "Lloji i llogarisë"
+    }
+  },
+  "legal": {
+    "backHome": "Kthimi në Shtëpi",
+    "lastUpdated": "Përditësuar së fundmi: 30 nëntor 2026",
+    "footer": {
+      "product": "Produkti",
+      "legal": "Ligjore & Faturimi",
+      "contact": "Kontakt",
+      "privacy": "Politika e Privatësisë & KVKK",
+      "terms": "Kushtet e Përdorimit",
+      "payment": "Kushtet e Pagesës & Faturimit"
+    },
+    "privacy": {
+      "title": "Politika e Privatësisë & Njoftimi KVKK",
+      "sections": [
+        {
+          "heading": "1. Izolimi i të dhënave & kontrolluesi",
+          "body": "ERPIntel (https://erpintel.net) izolon regjistrat financiarë, të inventarit, prodhimit dhe burimeve njerëzore të çdo klienti në një skemë të dedikuar PostgreSQL (skemë për përdorues), në përputhje me Ligjin turk KVKK Nr. 6698."
+        },
+        {
+          "heading": "2. AI & Privatësia e Sekreteve Tregtare",
+          "body": "Asistenti AI respekton lejet në nivel rreshti dhe roli dhe kërkon konfirmim për veprimet që ndryshojnë. Kategoria 3 Klientët e ndërmarrjes mund të vendosin në një VPC të izoluar me një përdorues të vetëm ose server GPU në vend, kështu që BOM-të dhe çmimet pronësore nuk dalin kurrë jashtë rrjetit të tyre."
+        },
+        {
+          "heading": "3. Mbajtja dhe të drejtat tuaja",
+          "body": "Të dhënat tuaja mbeten të enkriptuara gjatë gjithë abonimit tuaj. Për kërkesa për akses, eksport ose fshirje sipas Nenit 11 të KVKK, kontaktoni mbështetjen{'@'}erpintel.net ose +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Kushtet e Përdorimit",
+      "sections": [
+        {
+          "heading": "1. Fusha e Shërbimit & Provë Falas 30-Ditore",
+          "body": "ERPIntel ofron shërbime cloud SaaS dhe ERP për ndërmarrje. Çdo hapësirë pune e regjistruar rishtazi merr një provë falas 30-ditore me të gjitha plugin-et të zhbllokuara."
+        },
+        {
+          "heading": "2. Siguria dhe Përputhshmëria e Llogarisë",
+          "body": "Klientët janë përgjegjës për sigurinë e kredencialeve të përdoruesve dhe saktësinë e dokumenteve ligjore (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel mban një regjistër auditimi të pandryshueshëm të veprimeve të sistemit dhe IA-së."
+        },
+        {
+          "heading": "3. Pronësia dhe Ligji Qeverisës",
+          "body": "ERPIntel ruan pronësinë intelektuale në softuerin e platformës; ju mbani pronësinë 100% të të gjitha të dhënave të biznesit që ngarkoni ose importoni. Këto kushte rregullohen nga ligjet e Republikës së Turqisë."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Kushtet e pagesës, abonimit dhe rimbursimit",
+      "sections": [
+        {
+          "heading": "1. Çmimi, Monedha dhe Faturimi",
+          "body": "Planet ERPIntel janë të ankoruara në USD dhe faturohen në Lira Turke (TRY) me normën e shitjes TCMB në datën e faturës (çmimet përjashtojnë TVSH/KDV). Starter ($250/muaj) dhe Kategoria 1 ($490/muaj) përfshijnë një konfigurim vetë-shërbimi 0 TL."
+        },
+        {
+          "heading": "2. Parapagimi Vjetor & Plugin-et Shtesë",
+          "body": "Parapagimi vjetor ofron 12 muaj për çmimin 10 (kursim 16.7%). Shtojca opsionale (CRM, HR/SGK, POS, E-Commerce, Advanced BI) mund të shtohen me një tarifë fikse mujore për përdoruesin."
+        },
+        {
+          "heading": "3. Anulimi & Rimbursimet",
+          "body": "Planet mujore mund të anulohen në çdo kohë para ciklit të ardhshëm të faturimit. Nuk aplikohen tarifa gjatë provës falas 30-ditore. Tarifat për integrimin e asistuar ose konfigurimin e GPU-së për ndërmarrje bien dakord që në fillim."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Contact & Live Demo",
+      "subtitle": "Kontaktoni drejtpërdrejt për pyetje rreth ERPIntel, migrimit të të dhënave 1-ditore, ose implementimeve të prodhimit të kualifikuara për KOSGEB.",
+      "ownerLabel": "Kontakt",
+      "phoneLabel": "Telefoni",
+      "emailLabel": "Email",
+      "form": {
+        "name": "Emri i plotë",
+        "company": "Emri i Kompanisë",
+        "phone": "Telefoni",
+        "email": "Email",
+        "message": "Mesazhi / Kërkesat Tuaja",
+        "submit": "Dërgo Mesazh",
+        "sent": "Faleminderit! Mesazhi juaj është marrë dhe do t'ju kontaktojmë së shpejti."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Tokeni konfirmimi mungon.",
+      "invalid": "Lidhja e konfirmimit është e pavlefshme ose e skaduar.",
+      "successTitle": "Email i konfirmuar",
+      "successBody": "Llogaria juaj {company} ({username}) është verifikuar. Prova juaj falas 1-mujore është aktive.",
+      "continueSetup": "Vazhdo të vendosësh →",
+      "errorTitle": "Konfirmimi Dështoi"
+    }
+  },
+  "table": {
+    "noViews": "Ende nuk kam ruajtur shikimet.",
+    "updateView": "Përditëso pamjen aktuale",
+    "shared": "Publike (e ndarë)",
+    "newView": "+ Ruaj si pamje të re",
+    "viewName": "Shiko emrin",
+    "filter": "Filtër...",
+    "columns": "Kolonat",
+    "views": "Shikimet",
+    "sharedTag": "(ndarë)",
+    "personalTag": "(personale)",
+    "allColumns": "Të gjitha kolonat"
+  },
+  "plugins": {
+    "title": "Plugin-et",
+    "subtitle": "Çdo faqe në menunë e majtë vjen nga një plugin. Shto ato që përdor kompania jote, hiq ato që nuk përdor, dhe zgjidh cilat widget-e shfaqen në panelin tënd.",
+    "system": "Sistemi",
+    "tabs": {
+      "plugins": "Plugin-et",
+      "widgets": "Widget-et e panelit"
+    },
+    "readOnly": "Vetëm një administrator mund të shtojë ose heqë plugin-e. Mund të organizosh ende widget-et e tua të panelit.",
+    "search": "Plugin-et e kërkimit",
+    "filters": {
+      "all": "Të gjitha",
+      "installed": "Instaluar",
+      "available": "Nuk është instaluar"
+    },
+    "noMatches": "Asgjë nuk përputhet me kërkimin tënd.",
+    "sections": {
+      "core": "Bërthama",
+      "packages": "Paketat"
+    },
+    "status": {
+      "installed": "Instaluar",
+      "notInstalled": "Nuk është instaluar",
+      "notLicensed": "Jo në abonimin tënd"
+    },
+    "widgetCount": "Pa widget-e dashboard-i | {count} widget dashboard | {count} widget-e dashboard-i",
+    "actions": {
+      "add": "Shto",
+      "remove": "Hiq"
+    },
+    "removeNote": "Heqja e një plugin-i fsheh faqet dhe widget-et e dashboard-it për të gjithë në kompaninë tuaj. Asnjë të dhënë nuk fshihet, dhe shtimi i tyre rikthen gjithçka siç ishte.",
+    "errors": {
+      "toggle": "Plugin-i nuk mund të ndryshohej. Provo përsëri.",
+      "layout": "Dizajni i panelit tuaj nuk mund të ruhej. Provo përsëri."
+    },
+    "widgets": {
+      "intro": "Këto cilësime janë vetëm të tuat. Tërhiq për të riorganizuar, ose përdor shigjetat. Widget-et ofrohen vetëm për plugin-et që janë të instaluara.",
+      "saving": "Duke kursyer...",
+      "saved": "Të gjitha ndryshimet u ruajtën",
+      "reset": "Rivendosja në cilësimet e paracaktuara",
+      "viewPanel": "Shiko panelin",
+      "onPanel": "Në panelin tuaj",
+      "panelEmpty": "Ende asgjë në panelin tënd. Shto widget-e nga lista më poshtë.",
+      "size": "Gjerësia e widget-it",
+      "sizes": {
+        "sm": "E vogël: një e katërta e rreshtit",
+        "md": "Mesatarja: gjysma e rreshtit",
+        "lg": "E madhe: rreshti i plotë"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Lëvizni përpara",
+      "moveDown": "Lëviz poshtë",
+      "remove": "Hiqe nga paneli i instrumenteve",
+      "available": "Në dispozicion për t'u shtuar",
+      "search": "Widget-et e kërkimit",
+      "allAdded": "Çdo widget është tashmë në panelin tënd të kontrollit.",
+      "pluginRemoved": "Plugin i painstaluar"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Kompanitë",
+        "description": "Menaxhoni entitetet ligjore që mbajnë librat e tyre nën llogarinë tuaj."
+      },
+      "general_ledger": {
+        "name": "Gjenerali Ledger",
+        "description": "Grafiku i llogarive, shënimet në ditar dhe bilanci i provës."
+      },
+      "receivables_payables": {
+        "name": "Detyrimet dhe Detyrimet",
+        "description": "Klientët dhe furnitorët, faturat e shitjeve, faturat e shitësve, pagesat dhe plakja."
+      },
+      "item_catalog": {
+        "name": "Katalogu i Artikujve",
+        "description": "Produktet dhe shërbimet që blini, ruani, prodhoni dhe shisni."
+      },
+      "inventory": {
+        "name": "Inventari",
+        "description": "Magazinat dhe nivelet e stokut, të përditësuara me çdo faturë, marrje dhe transferim."
+      },
+      "purchasing": {
+        "name": "Blerja",
+        "description": "Bli porositë me miratim dhe pranimin e mallrave në stok."
+      },
+      "sales_crm": {
+        "name": "Shitjet & CRM",
+        "description": "Udhëheqje nga kontakti i parë deri te fitimi, dhe porositë e shitjeve deri te përmbushja."
+      },
+      "manufacturing": {
+        "name": "Prodhimi",
+        "description": "Faturat e materialeve dhe urdhrat e punës që konsumojnë komponentë dhe prodhojnë stok."
+      },
+      "hr_payroll": {
+        "name": "HR & Pagat",
+        "description": "Regjistrat e punonjësve, kërkesat për leje dhe pagesat mujore të pagave."
+      },
+      "pos": {
+        "name": "Shitje me pakicë (POS)",
+        "description": "Arkë, turne me raporte në fund të ditës, kthime dhe vendosje për ruajtjen dhe kasën."
+      },
+      "ecommerce": {
+        "name": "E-Commerce",
+        "description": "Lidh tregjet për të tërhequr urdhra dhe për të rritur nivelet e aksioneve."
+      },
+      "bi_analytics": {
+        "name": "Advanced BI",
+        "description": "Ndërtoni raportet dhe panelet tuaja nga të njëjtat shifra që përdor pjesa tjetër e aplikacionit."
+      }
+    }
+  },
+  "assistant": {
+    "title": "Asistent AI",
+    "intro": "Kërko çdo gjë që ndryshe do të kërkoje ose do të klikoje mbi të. Mund të tregoj regjistrat si tabela, të vizatoj grafikë dhe të përgatis ndryshime për ty që t'i aprovosh. Mund të bëj saktësisht atë që të lejohet.",
+    "newChat": "Bisedë e re",
+    "noConversations": "Ende pa biseda.",
+    "delete": "Fshi bisedën",
+    "confirmDelete": "Kliko përsëri për të fshirë",
+    "placeholder": "Bëj një pyetje ose përshkruaj çfarë dëshiron të bëhet...",
+    "send": "Dërgo",
+    "thinking": "Po punoj për këtë...",
+    "sources": "Burimet:",
+    "footnote": "Asgjë nuk ndryshon derisa ta miratosh. Çdo gjë që miraton regjistrohet në regjistrin e auditimit.",
+    "errors": {
+      "send": "Diçka shkoi keq dhe mesazhi yt nuk u përgjigj. Të lutem provo përsëri.",
+      "resolve": "Kjo nuk mund të përfundohej. Ju lutemi provoni përsëri."
+    },
+    "values": {
+      "yes": "Po",
+      "no": "Jo",
+      "items": "Pa artikuj | {count} artikull | {count} artikuj",
+      "count": "Konti"
+    },
+    "series": {
+      "monthly_revenue": "Të ardhurat mujore",
+      "revenue_by_customer": "Të ardhurat sipas klientit",
+      "spend_by_vendor": "Shpenzimi sipas furnizuesit"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Duke pritur miratimin tënd",
+        "executed": "U krye",
+        "failed": "U miratua, por nuk mund të realizohej",
+        "rejected": "Refuzuar"
+      },
+      "approve": "Mirato",
+      "reject": "Refuzo",
+      "nothingYet": "Asgjë nuk është ndryshuar ende.",
+      "noPermission": "Nuk ke leje për ta miratuar këtë. Kushdo që e ka, mund ta aprovojë.",
+      "failedBecause": "Asgjë nuk u ndryshua. Arsyeja:",
+      "doneBy": "Kryer nga {user}.",
+      "seeAudit": "Shikoje në regjistrin e auditimit"
+    },
+    "examples": {
+      "overdue": "Cilat fatura të klientëve janë të vonuara?",
+      "cash": "Sa është paraja jonë dhe bilanci bankar?",
+      "topCustomers": "Tregoni klientët tanë kryesorë sipas shumës së faturuar si një grafik",
+      "accounts": "Sa llogari kemi për secilin lloj? Vizato një tabelë",
+      "newItem": "Shto një artikull të ri në katalog",
+      "newInvoice": "Krijoni një faturë për një klient",
+      "lowStock": "Cilat artikuj po mbarojnë stokun?",
+      "leave": "Trego kërkesat për leje që presin një vendim"
+    },
+    "progress": {
+      "describe": "Kontrollimi i mënyrës se si janë strukturuar {resource}",
+      "query": "Duke kërkuar në {resource}",
+      "record": "Hapja e një disku në {resource}",
+      "summarize": "Përmbledhje {resource}",
+      "propose": "Përgatitja e një propozimi: {action}",
+      "metric": "Llogaritja {name}",
+      "series": "Ndërtimi i një grafiku: {name}",
+      "reading": "Leximi i rezultateve"
+    }
+  }
+}

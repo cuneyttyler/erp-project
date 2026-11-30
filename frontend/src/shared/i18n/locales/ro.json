@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "plugins": "Plugin-uri",
+    "settings": "Setări",
+    "entities": "Entități",
+    "accounts": "Planul Contabil",
+    "journalEntries": "Înregistrări din jurnal",
+    "trialBalance": "Balanță de probă",
+    "parties": "Clienți/Furnizori",
+    "invoices": "Facturi",
+    "bills": "Facturi",
+    "aging": "Îmbătrânirea",
+    "items": "Catalog de articole",
+    "warehouses": "Depozite",
+    "stockLevels": "Niveluri de stoc",
+    "purchaseOrders": "Comenzi de achiziție",
+    "leads": "Lead-uri",
+    "salesOrders": "Comenzi de vânzare",
+    "boms": "Facture de materiale",
+    "workOrders": "Ordine de lucru",
+    "employees": "Angajați",
+    "leaveRequests": "Cereri de concediu",
+    "payrollRuns": "Numerele de salarizare",
+    "posCheckout": "Checkout",
+    "posShifts": "Schimburi",
+    "posSetup": "Configurarea magazinului/Casei",
+    "ecommerceAccounts": "Conexiuni cu piața",
+    "ecommerceOrders": "Comenzi Marketplace",
+    "biReports": "Rapoarte",
+    "biDashboards": "Dashboard-uri",
+    "groups": {
+      "finance": "Finanțe",
+      "inventory": "Inventar și achiziții",
+      "sales": "Vânzări & CRM",
+      "manufacturing": "Producție",
+      "hr": "HR & Salarizare",
+      "pos": "Retail (POS)",
+      "ecommerce": "Comerț electronic",
+      "bi": "BI avansat"
+    },
+    "assistant": "AI Assistant",
+    "auditLog": "Jurnal de audit",
+    "users": "Utilizatori și roluri"
+  },
+  "dashboard": {
+    "welcome": "Bun venit, {name}",
+    "refresh": "Reîmprospătează",
+    "customize": "Personalizare",
+    "emptyTitle": "Dashboard-ul tău nu are widget-uri",
+    "emptyBody": "Alege ce vrei să vezi când te autentifici.",
+    "addWidgets": "Adaugă widget-uri"
+  },
+  "header": {
+    "newEntity": "Adaugă o companie",
+    "entityCode": "Cod (de ex. B)",
+    "entityName": "Denumirea companiei"
+  },
+  "common": {
+    "create": "Creează",
+    "close": "Închide",
+    "noData": "Fără date.",
+    "label": "Etichetă",
+    "value": "Valoare",
+    "noRecords": "Fără înregistrări.",
+    "save": "Salvează",
+    "no": "Nu",
+    "yes": "Da",
+    "delete": "Șterge",
+    "balance": "Echilibru",
+    "dueDate": "Data termenului",
+    "lineDescription": "Descrierea liniei",
+    "selectVendor": "Selectați un furnizor",
+    "createDraft": "Creează schița",
+    "addLine": "+ Adaugă linie",
+    "unitPrice": "Preț unitar",
+    "vendor": "Furnizor",
+    "description": "Descriere",
+    "send": "Trimite",
+    "quantity": "Cantitate",
+    "total": "Total",
+    "status": "Statut",
+    "selectCustomer": "Selectați un client",
+    "customer": "Client",
+    "accountName": "Numele contului",
+    "code": "Cod",
+    "type": "Tip",
+    "currency": "Moneda",
+    "active": "Activ",
+    "add": "Adaugă",
+    "unit": "Unitatea",
+    "sku": "SKU",
+    "name": "Nume",
+    "selectAccount": "Selectați un cont",
+    "credit": "Credit",
+    "date": "Date",
+    "debit": "Debit",
+    "email": "Email",
+    "loading": "Se încarcă...",
+    "select": "Selectează",
+    "platform": "Platformă",
+    "company": "Compania",
+    "warehouse": "Depozit",
+    "item": "Articol",
+    "createdAt": "Creat",
+    "error": "Eroare",
+    "selectEmployee": "Selectați un angajat",
+    "start": "Începe",
+    "employee": "Angajat",
+    "approve": "Aprobă",
+    "reject": "Respinge",
+    "end": "Sfârșit",
+    "days": "Zile",
+    "selectWarehouse": "Selectați un depozit",
+    "selectItem": "Selectați un element",
+    "store": "Magazin",
+    "till": "Till",
+    "selectTill": "Selectați o casă",
+    "ordered": "Comandat",
+    "remaining": "Rămași",
+    "confirm": "Confirmă",
+    "edit": "Editare",
+    "addNew": "Adaugă nou",
+    "cancel": "Anulează",
+    "amount": "Sumă"
+  },
+  "login": {
+    "invalid": "Nume de utilizator/email sau parolă incorectă.",
+    "username": "Nume de utilizator sau email",
+    "submit": "Autentifică-te",
+    "password": "Parolă",
+    "forgotLink": "Ai uitat parola?",
+    "forgotTitle": "Resetează parola",
+    "forgotSubtitle": "Introduceți numele de utilizator sau adresa de email și vă vom trimite un link de resetare a parolei.",
+    "forgotSubmit": "Trimite link de resetare",
+    "forgotSent": "Dacă un cont activ cu un email corespunde, a fost trimis un link de resetare a parolei.",
+    "backToLogin": "Înapoi la autentificare",
+    "resetTitle": "Setați o parolă nouă",
+    "resetNewPassword": "Parolă nouă",
+    "resetConfirmPassword": "Confirmă parola nouă",
+    "resetSubmit": "Actualizează parola",
+    "resetMismatch": "Parolele nu se potrivesc.",
+    "resetTooShort": "Parola trebuie să aibă cel puțin 6 caractere.",
+    "resetSuccess": "Parola dvs. a fost actualizată. Acum vă puteți autentifica.",
+    "resetInvalid": "Acest link de resetare este invalid sau expirat."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Module",
+      "assistant": "Asistent AI",
+      "control": "Control",
+      "plans": "Planuri",
+      "roadmap": "Foaie de parcurs",
+      "faq": "Întrebări frecvente",
+      "signIn": "Autentifică-te",
+      "signUp": "Înscrie-te"
+    },
+    "hero": {
+      "eyebrow": "ERP pentru companii mici și mijlocii",
+      "title": "Conduce întreaga companie dintr-un singur loc și cere pur și simplu ce ai nevoie.",
+      "body": "ERPIntel reunește finanțele, stocurile, achizițiile, vânzările, producția, HR și retailul într-un singur sistem. Un asistent AI este integrat în toate acestea: caută informații, desenează graficul și pregătește lucrările pentru ca tu să le aprobi.",
+      "primary": "Începe perioada de probă gratuită de 1 lună",
+      "secondary": "Vezi planurile",
+      "imageAlt": "Tabloul de bord ERPIntel: numerar, venituri, creanțe și plăți ca cifre, un grafic de venituri și cheltuieli și o listă cu elementele care necesită atenție.",
+      "imageNote": "Ecranele de pe această pagină arată date de probă."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "pluginuri pe care le poți adăuga sau elimina"
+      },
+      {
+        "value": "130+",
+        "label": "acțiuni, fiecare utilizabilă de asistent"
+      },
+      {
+        "value": "47",
+        "label": "Widget-uri de tablă de bord din care poți alege"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turcă și engleză, peste tot"
+      }
+    ],
+    "modules": {
+      "title": "Tot ceea ce se bazează pe o companie în creștere",
+      "body": "Fiecare zonă este un plugin. Instalați pe cele pe care le folosiți, eliminați pe cele pe care nu le folosiți și adăugați mai multe pe măsură ce compania crește. Toate împărtășesc un singur set de registre contabile și un singur set de evidențe.",
+      "items": {
+        "ledger": {
+          "title": "Registrul general",
+          "body": "Planul de conturi bazat pe Tekdüzen Hesap Planı, înregistrările în jurnal, balanța de verificare și consolidarea pentru mai multe companii."
+        },
+        "receivables": {
+          "title": "Creanțe și datorii",
+          "body": "Clienți și furnizori, facturi și bilete, plăți parțiale și vechimea după zilele de întârziere."
+        },
+        "inventory": {
+          "title": "Inventar",
+          "body": "Mai multe depozite, niveluri de stoc care urmează fiecare recepție, preluare și transfer, și avertizări pentru stocuri scăzute."
+        },
+        "purchasing": {
+          "title": "Achiziții",
+          "body": "Comenzi de achiziție cu prag de aprobare, recepția mărfurilor în stoc și factura furnizorului creată pentru tine."
+        },
+        "sales": {
+          "title": "Vânzări și CRM",
+          "body": "Prospecte de la primul contact până la câștig, și comenzi de vânzare de la confirmare până la livrare."
+        },
+        "manufacturing": {
+          "title": "Producție",
+          "body": "Liste de materiale și ordine de lucru care consumă componente și pun produsele finite în stoc."
+        },
+        "hr": {
+          "title": "HR și salarizare",
+          "body": "Evidențele angajaților, cererile de concediu și salariile lunare, cu primele SGK, impozitul pe venit și taxa de timbru calculate."
+        },
+        "pos": {
+          "title": "Retail (POS)",
+          "body": "Finalizează cu plăți împărțite, ture și rapoarte de sfârșit de zi, retururi și vânzări prin conexiune pierdută."
+        },
+        "ecommerce": {
+          "title": "Comerț electronic",
+          "body": "Conectați o piață pentru a aduce comenzile ca ordine de vânzare și pentru a trimite nivelurile de stoc în exterior."
+        },
+        "bi": {
+          "title": "Rapoarte și BI",
+          "body": "Construiește-ți propriile grafice și dashboard-uri din aceleași cifre pe care le folosește restul sistemului."
+        },
+        "companies": {
+          "title": "Companii",
+          "body": "Administrează mai multe entități juridice sub un singur cont, fiecare cu propriile cărți, și comută între ele într-un singur click."
+        },
+        "catalog": {
+          "title": "Catalog de articole",
+          "body": "O listă cu produsele și serviciile pe care le cumperi, stochezi, fabrici și vinzi, împărtășite de toate celelalte zone."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "Asistent AI",
+      "title": "Cere-l în loc să dai click pentru el",
+      "body": "Asistentul poate face ceea ce poți face tu pe ecrane, descris în limbaj simplu, în turcă sau engleză.",
+      "points": [
+        {
+          "title": "Răspunsuri pe care le poți verifica",
+          "body": "Cifrele provin din înregistrările tale și sunt afișate ca un tabel sau un grafic lângă răspuns, cu un link către ecranul de unde provin."
+        },
+        {
+          "title": "Muncă, pregătită pentru tine",
+          "body": "Cere-i să creeze o factură, să aprobe, să permită sau să corecteze o înregistrare. Pregătește schimbarea și îți arată exact ce va face."
+        },
+        {
+          "title": "Nimic nu se întâmplă fără tine",
+          "body": "Fiecare modificare așteaptă aprobarea ta. Apoi rulează sub numele tău și permisiunile tale și apare în jurnalul de audit."
+        }
+      ],
+      "examplesTitle": "Lucruri pe care oamenii le întreabă",
+      "examples": [
+        "Ce facturi de clienți sunt în restanță?",
+        "Afișați veniturile pe lună pentru acest an sub formă de grafic",
+        "Creați o factură pentru Anadolu Yapı pentru 12 palete",
+        "Care articole se vor epuiza săptămâna aceasta?"
+      ],
+      "imageAlt": "O conversație cu asistentul: o întrebare despre facturile restante răspunsă cu un tabel, un grafic al veniturilor și o factură propusă în așteptarea aprobării."
+    },
+    "control": {
+      "eyebrow": "Control",
+      "title": "Tu decizi cine poate face ce și poți vedea ce s-a făcut",
+      "permissions": {
+        "title": "Permisiuni care corespund modului tău de lucru",
+        "body": "Fiecare acțiune din sistem, de la vizualizarea unui raport până la postarea unei înregistrări în jurnal, poate fi acordată sau refuzată. Grupează acțiunile în permisiuni, permisiunile în roluri și acordă rolurile oamenilor. Asistentul este supus acelorași reguli."
+      },
+      "audit": {
+        "title": "Un jurnal complet de audit, cu posibilitatea de a desfășura acțiunile",
+        "body": "Fiecare modificare este înregistrată: cine a făcut-o, când, manual sau prin asistent, și cum arăta înregistrarea înainte și după. Greșelile pot fi desfăcute din jurnal, iar desfăcerea este și ea înregistrată.",
+        "imageAlt": "Jurnalul de audit: o listă a acțiunilor cu persoana, canalul (manual sau asistent AI), înregistrarea și un buton Undo."
+      },
+      "plugins": {
+        "title": "Doar ecranele de care ai nevoie",
+        "body": "Dacă adaugi sau elimini un plugin, paginile, widget-urile de pe tabloul de bord și abilitățile asistentelor apar sau dispar împreună. Datele tale rămân acolo oricum.",
+        "imageAlt": "Pagina de pluginuri: un card pentru fiecare plugin cu paginile sale și un buton Adaugă sau Elimină."
+      }
+    },
+    "safety": {
+      "title": "Cum o solicitare adresată asistentului devine o schimbare",
+      "steps": [
+        {
+          "title": "Întrebi tu",
+          "body": "În propriile tale cuvinte, în limba în care lucrezi."
+        },
+        {
+          "title": "Verifică",
+          "body": "Găsește înregistrările reale și validează schimbarea în conformitate cu aceleași reguli ca și ecranele."
+        },
+        {
+          "title": "Tu aprobi",
+          "body": "Vedeți acțiunea, înregistrarea și fiecare valoare care se va schimba și alegeți Aprobă sau Respinge."
+        },
+        {
+          "title": "E înregistrat",
+          "body": "Schimbarea se face pe numele tău și este înregistrată, și poate fi anulată."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Planuri și pluginuri incluse",
+      "title": "Planuri transparente cu plugin-uri incluse",
+      "body": "Fiecare plan include Core Accounting, Turkish GİB compliance, Base AI Assistant și import de date în 1 zi. Începeți cu o perioadă de probă gratuită de 1 lună.",
+      "perUser": "pe lună (+ TVA) • 1 lună de probă gratuită",
+      "indicative": "Cifrele TRY sunt ilustrative la 1 USD = 38,00 TRY; rambursarea anticipată anuală oferă 12 luni pentru prețul de 10.",
+      "addOn": "Ai nevoie de un modul suplimentar (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Adaugă-l la un tarif fix per utilizator.",
+      "popular": "Cel mai popular",
+      "cta": "Începe perioada de probă gratuită de 1 lună",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Startter: Micro Workshop",
+          "audience": "1–5 utilizatori • CNC, laser și ateliere de reparații",
+          "price": "250 $ / lună",
+          "features": [
+            "Core Finance & Turkish GİB Pack",
+            "Asistent AI de bază",
+            "1 plugin la alegere (stoc sau ordine de lucru)",
+            "Import de date în 1 zi"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Categoria 1: KOBİ / Job Shop",
+          "audience": "5–15 utilizatori • Producție bazată pe comandă",
+          "price": "490 $ / lună",
+          "features": [
+            "Totul în Starter",
+            "Inclus: Producție (BOM și calcularea costurilor de fier vechi)",
+            "Inclus: Achiziții / Achiziții",
+            "Inclus: WMS de bază"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Categoria 2: OSB de dimensiuni medii",
+          "audience": "15–40 utilizatori • Instalații de producție în serie",
+          "price": "1.250 $ / lună",
+          "features": [
+            "Totul în Categoria 1",
+            "Inclus: MRP multi-linie și WMS cu cod de bare complet",
+            "Inclus: Vânzări & CRM + HR & Salarizare (SGK)",
+            "Inclus: 2.500 lunar de credite de acțiune AI",
+            "Eligibil pentru Transformarea Digitală KOSGEB"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Categoria 3: Întreprindere",
+          "audience": "40+ utilizatori • Urmărire multi-instalație și loturi",
+          "price": "2.600 $ / lună",
+          "features": [
+            "Toate pluginurile incluse (Proiecte și BI avansat)",
+            "Inclus: Agenți AI nelimitati",
+            "Inclus: Lot/Expiry și Multi-Plant Sync",
+            "Opțiune personalizată EDI/API & GPU On-Premise"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Foaie de parcurs",
+      "title": "Ce e aici astăzi și ce urmează",
+      "body": "Am prefera să-ți spunem direct decât să afli mai târziu.",
+      "today": {
+        "title": "Disponibil astăzi",
+        "items": [
+          "Registrul general, creanțe și datorii, multi-companie",
+          "Stocuri, achiziții, vânzări și CRM, producție",
+          "HR și salarizare, POS în retail, sincronizarea pieței",
+          "Asistent AI cu tabele, grafice și aprobări",
+          "Roluri și permisiuni, jurnal de audit cu anulare",
+          "Dashboard și pluginuri configurabile"
+        ]
+      },
+      "next": {
+        "title": "Urmează",
+        "items": [
+          "E-documente turcești: e-Fatura, e-Arșiv, e-Defter, e-İrsaliye",
+          "Declarațiile SGK e-Bildirge și KDV",
+          "Migrarea de la Logo și Mikro",
+          "Agenți AI programați care lucrează pe cont propriu",
+          "Management de proiect",
+          "Autentificare unică"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Întrebările pe care oamenii le pun mai întâi",
+      "items": [
+        {
+          "q": "Poate AI-ul să-mi schimbe datele de la sine?",
+          "a": "Nu. Poate citi ceea ce ți se permite să citești și poate pregăti modificările pe care ți se permite să le faci, dar fiecare modificare așteaptă aprobarea unei persoane. Modificările aprobate rulează sub numele acelei persoane și sunt înregistrate în jurnalul de audit."
+        },
+        {
+          "q": "AI-ul inventează numere?",
+          "a": "Figurile și graficele sunt calculate de sistem din înregistrările tale, nu sunt scrise de AI, iar fiecare răspuns arată tabelul sau graficul pe care se bazează. Ar trebui să îl tratezi tot ca pe un asistent: verifică tabelul de lângă un răspuns înainte de a acționa în baza lui."
+        },
+        {
+          "q": "Trebuie să folosesc fiecare modul?",
+          "a": "Nu. Fiecare domeniu este un plugin. Începe cu finanțele și adaugă inventarul, vânzările sau salariile când ai nevoie de ele. Eliminarea unui plugin ascunde ecranele sale fără a șterge datele."
+        },
+        {
+          "q": "Este pregătit pentru e-Fatura și e-Defter turcește?",
+          "a": "Încă nu. Contabilitatea urmează Tekdüzen Hesap Planı, iar salarizarea urmează regulile turcești, dar depunerea directă a documentelor electronice la GİB este încă în curs de elaborare. Este primul element din foaia de parcurs."
+        },
+        {
+          "q": "Pot să repar o greșeală?",
+          "a": "De obicei, da. Crearea, editarea și ștergerea înregistrărilor pot fi anulate din jurnalul de audit, la fel ca și pași precum trimiterea unei facturi sau aprobarea unei cereri. Acțiunile care mută stocuri sau bani, cum ar fi primirea bunurilor sau o vânzare POS, sunt corectate printr-o declarație sau o înregistrare corectoare."
+        },
+        {
+          "q": "Cine poate vedea ce?",
+          "a": "Tu decizi, acțiune cu acțiune. Cineva fără permisiunea de a vizualiza facturile nu le poate vedea pe ecrane, în tabloul de control, în jurnalul de audit sau prin asistent."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Vezi asta cu propria ta companie în ea",
+      "body": "Autentificați-vă pentru a explora sistemul.",
+      "primary": "Autentifică-te"
+    },
+    "footer": {
+      "tagline": "Un singur sistem pentru întreaga companie, cu un asistent integrat.",
+      "rights": "Toate drepturile rezervate."
+    },
+    "signup": {
+      "title": "Creează-ți contul de încercare gratuită de 1 lună",
+      "subtitle": "Toate pluginurile sunt deblocate timp de 30 de zile. Nu este necesar cardul de credit.",
+      "companyName": "Numele companiei",
+      "username": "Nume de utilizator",
+      "email": "Email",
+      "password": "Parola (minim 6 caractere)",
+      "plan": "Plan selectat",
+      "submit": "Creează cont și începe",
+      "submitting": "Pregătirea spațiului tău de lucru izolat (15–30s)...",
+      "error": "Nu s-a putut crea un cont.",
+      "passwordConfirm": "Confirmă parola",
+      "passwordMismatch": "Parolele nu se potrivesc.",
+      "createdTitle": "Contul tău a fost creat!",
+      "emailSentNotice": "Un email de confirmare a fost trimis către {email}.",
+      "linkNotice": "Poți da click pe linkul de confirmare de mai jos pentru a-ți verifica emailul.",
+      "confirmationLinkLabel": "Link de confirmare:",
+      "continueSetup": "Continuați la Configurarea →"
+    },
+    "migration": {
+      "eyebrow": "Import de date în 1 zi",
+      "title": "Aduceți cu ușurință datele din software-ul existent",
+      "body": "Importați clienți, furnizori, cataloage de articole și planul contabil din Logo, Netsis, Mikro, SAP Business One sau Excel/CSV în câteva minute—fără luni întregi de consultanță.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Alergat / Sări / Zbor)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Încărcați sau lipiți lista dvs.",
+          "body": "Trimite un export prin Excel, CSV sau JSON direct din ERP-ul sau foaia ta de calcul actuală."
+        },
+        {
+          "title": "2. Cartografiere automată a câmpurilor",
+          "body": "ERPIntel recunoaște automat coloanele Logo, Netsis, Mikro și SAP B1 și validează ID-urile fiscale, SKU-urile și unitățile."
+        },
+        {
+          "title": "3. Trăiește într-o singură zi",
+          "body": "Clienții istorici, furnizorii, produsele și conturile tale sunt importate curat, astfel încât echipa ta începe în aceeași zi."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Pasul {current} din {total}",
+    "nextStep": "Pasul următor",
+    "back": "Înapoi",
+    "finishSetup": "Finalizarea configurării și lansării",
+    "errorSaving": "Nu s-a putut salva setarea de onboarding.",
+    "step1": {
+      "eyebrow": "Configurare inițială • Selecția plugin-urilor",
+      "title": "Ce pluginuri ar trebui să activăm pentru afacerea ta?",
+      "description": "Contabilitatea de bază, conformitatea Turkish GİB și AI Assistant sunt întotdeauna incluse. Selectați modulele de care aveți nevoie mai jos și faceți clic pe săgeată pentru a continua.",
+      "inputPlaceholder": "Pluginuri de căutare sau filtrare (de ex. Producție, Inventar, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Configurare inițială • Import de date",
+      "title": "Importați date din software-ul dvs. existent",
+      "description": "Lipiți rânduri sau încărcați un export din Logo, Netsis, Mikro, SAP Business One sau Excel/CSV. De asemenea, puteți sări peste și importa ulterior."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventar & WMS",
+        "desc": "Stoc multi-depozit, coduri de bare și mutări"
+      },
+      "purchasing": {
+        "title": "Achiziții",
+        "desc": "Vânzători, ordine de achiziție și aprobări"
+      },
+      "sales_crm": {
+        "title": "Vânzări & CRM",
+        "desc": "Lead-uri, oferte și comenzi de vânzare"
+      },
+      "manufacturing": {
+        "title": "Producție (MRP)",
+        "desc": "Facture de materiale, ordine de lucru și fier vechi"
+      },
+      "hr_payroll": {
+        "title": "HR & Salarizare",
+        "desc": "Angajați, cereri de concediu și salarizare SGK"
+      },
+      "pos": {
+        "title": "POS / Retail",
+        "desc": "Checkout, schimburi și reziliență offline"
+      },
+      "ecommerce": {
+        "title": "Comerț electronic",
+        "desc": "Sincronizarea comenzilor dintre marketplace și magazin"
+      },
+      "bi_analytics": {
+        "title": "BI și analiză avansată",
+        "desc": "Rapoarte personalizate, dashboard-uri și prognoze"
+      }
+    },
+    "trialBanner": "Perioadă de probă gratuită de 1 lună • Toate pluginurile deblocate",
+    "trialHeaderBadge": "Trial (Se încheie: {date})"
+  },
+  "settings": {
+    "title": "Setări",
+    "subtitle": "Gestionați informațiile profilului, parola și importul datelor companiei.",
+    "tabs": {
+      "profile": "Informații despre profil",
+      "billing": "Abonament și plăți",
+      "dataImport": "Import de date"
+    },
+    "profile": {
+      "heading": "Informații despre profil",
+      "subheading": "Actualizează-ți numele, adresa de email și limba interfeței.",
+      "username": "Nume de utilizator",
+      "email": "Email",
+      "firstName": "Prenume",
+      "lastName": "Nume de familie",
+      "language": "Limba preferată",
+      "trialUntil": "Trial până la {date}",
+      "saveBtn": "Salvează profilul",
+      "saved": "Profil actualizat.",
+      "saveError": "Nu s-a putut actualiza profilul."
+    },
+    "password": {
+      "heading": "Schimbă parola",
+      "subheading": "Lasă gol dacă nu doriți să vă schimbați parola.",
+      "current": "Parola curentă",
+      "new": "Parolă nouă",
+      "confirm": "Confirmă parola nouă",
+      "required": "Vă rugăm să introduceți parola curentă și noua parolă.",
+      "mismatch": "Parolele noi nu se potrivesc.",
+      "tooShort": "Noua parolă trebuie să aibă cel puțin 6 caractere.",
+      "saveBtn": "Actualizează parola",
+      "saved": "Parola actualizată.",
+      "saveError": "Nu s-a putut actualiza parola."
+    },
+    "billing": {
+      "currentHeading": "Abonament curent",
+      "activePlanLabel": "Plan Activ",
+      "renewsOn": "Sfârșitul perioadei: {date}",
+      "cancelBtn": "Anulează abonamentul",
+      "cancelSuccess": "Abonament anulat.",
+      "checkoutHeading": "Alege Planul și Plătește cu Paddle",
+      "checkoutSubheading": "Selectați facturarea lunară sau anuală (reducere de 20% la planurile anuale).",
+      "monthly": "Lunar",
+      "annualDiscount": "Anual (20% reducere)",
+      "perMonth": "/ lună",
+      "perYear": "/ an",
+      "paddleTitle": "Paddle Secure Checkout",
+      "paddleDesc": "Card, Apple Pay, Google Pay și factură fiscală automată gestionate în siguranță de Paddle.",
+      "totalLabel": "Total",
+      "payBtn": "Plătește cu Paddle & Activează",
+      "alreadyActiveBtn": "Planul Activ Curent",
+      "processing": "Procesare...",
+      "paymentSuccess": "Plata a fost acceptată și abonamentul dvs. este acum activ.",
+      "paymentError": "Plata nu a putut fi finalizată.",
+      "historyHeading": "Istoricul plăților",
+      "noHistory": "Încă nu au fost înregistrate plăți.",
+      "colDate": "Date",
+      "colPlan": "Plan",
+      "colAmount": "Sumă",
+      "colCard": "Card",
+      "colRef": "Referință",
+      "colStatus": "Statut"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Import de date (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importați înregistrările ERP sau Excel/CSV existente (Clienți/Furnizori, Articole, Plan Contabil) în ERPIntel într-o singură zi.",
+    "dataTypeLabel": "Tip de date:",
+    "types": {
+      "auto": "Detectare automată",
+      "parties": "Clienți / Furnizori (Părți)",
+      "items": "Articole / Produse",
+      "accounts": "Planul Contabil"
+    },
+    "loadSample": "Încearcă cu date de probă",
+    "pastePlaceholder": "Lipiți aici rândurile CSV, separate prin punct și virgulă, separate prin tab sau JSON (cu antete de coloană în primul rând). \nExemplu: \nNume, ID fiscal, Telefon, Email\nBull Metal A.Ș., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Fișier / Lipiți text",
+      "database": "Conexiune directă la baza de date"
+    },
+    "db": {
+      "urlLabel": "URL-ul conexiunii bazei de date (opțional dacă Gazda/Utilizator este completat mai jos)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Tip de bază de date",
+      "hostLabel": "Gazdă",
+      "portLabel": "Port",
+      "nameLabel": "Numele bazei de date",
+      "userLabel": "Nume de utilizator",
+      "passwordLabel": "Parolă",
+      "tableLabel": "Numele tabelului (de ex. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Sau interogare SELECT doar pentru citire (opțional)",
+      "queryPlaceholder": "SELECTAȚI CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR DIN LG_001_CLCARD",
+      "fetchImportBtn": "Conectați și importați întreaga bază de date",
+      "wholeDbHint": "Toate tabelele din baza de date conectată (clienți, articole, conturi) vor fi descoperite și importate automat.",
+      "missingTarget": "Vă rugăm să furnizați un URL al bazei de date sau detalii despre conexiunea gazdei."
+    },
+    "uploadFile": "2. Alege un fișier Excel / CSV / JSON de pe calculatorul tău",
+    "importBtn": "Importă date",
+    "importing": "Import...",
+    "successSummary": "{type} import finalizat: {created} creat, {updated} actualizat, {skipped} sărit.",
+    "errors": {
+      "emptyInput": "Vă rugăm să lipiți datele sau să selectați un fișier pentru import.",
+      "failed": "Importul datelor a eșuat."
+    },
+    "sourceQuestion": "1. În ce software se află în prezent înregistrările tale?",
+    "loadSampleHint": "Completează un export de probă gata făcut pentru software-ul selectat, astfel încât să puteți testa importul",
+    "orPasteHint": "— sau lipiți lista de clienți/articole direct în caseta de mai jos —",
+    "expectedFieldsLabel": "Câmpuri suportate (coloane):",
+    "fields": {
+      "partyName": "Numele companiei / partidului",
+      "partyType": "Tip (Client / Furnizor)",
+      "taxId": "ID fiscal (VKN / TCKN)",
+      "phone": "Telefon",
+      "email": "Email",
+      "sku": "SKU / Cod articol",
+      "itemName": "Numele articolului",
+      "unit": "Unitate (buc, kg...)",
+      "accountCode": "Cod de cont",
+      "accountName": "Numele contului",
+      "accountType": "Tipul contului"
+    }
+  },
+  "legal": {
+    "backHome": "Înapoi acasă",
+    "lastUpdated": "Ultima actualizare: 30 noiembrie 2026",
+    "footer": {
+      "product": "Produs",
+      "legal": "Juridic și Facturare",
+      "contact": "Contact",
+      "privacy": "Politica de confidențialitate & KVKK",
+      "terms": "Termeni de utilizare",
+      "payment": "Termeni de plată și facturare"
+    },
+    "privacy": {
+      "title": "Politica de confidențialitate & Notificarea KVKK",
+      "sections": [
+        {
+          "heading": "1. Izolarea datelor și controlul",
+          "body": "ERPIntel (https://erpintel.net) izolează înregistrările financiare, de inventar, de producție și de HR ale fiecărui client într-o schemă PostgreSQL dedicată (schema-per-tenant), conform Legii KVKK turce nr. 6698."
+        },
+        {
+          "heading": "2. Inteligență artificială și secrete comerciale",
+          "body": "Asistentul AI respectă permisiunile la nivel de rând și rol și necesită confirmare pentru acțiunile modificate. Clienții Enterprise din categoria 3 pot implementa pe un VPC single-tenant izolat sau pe un server GPU on-premise, astfel încât BOM-urile și prețurile proprietare să nu părăsească niciodată rețeaua lor."
+        },
+        {
+          "heading": "3. Retenție și drepturile dumneavoastră",
+          "body": "Datele dvs. rămân criptate pe tot parcursul abonamentului. Pentru cereri de acces, export sau ștergere conform articolului 11 KVKK, contactați suport{'@'}erpintel.net sau +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termeni de utilizare",
+      "sections": [
+        {
+          "heading": "1. Sfera de aplicare a serviciului și perioadă de probă gratuită de 30 de zile",
+          "body": "ERPIntel oferă servicii Cloud SaaS și ERP pentru întreprinderi. Fiecare spațiu de lucru nou înregistrat primește o perioadă de probă gratuită de 30 de zile, cu toate pluginurile deblocate."
+        },
+        {
+          "heading": "2. Securitatea și conformitatea contului",
+          "body": "Clienții sunt responsabili pentru securitatea credențialelor utilizatorilor și acuratețea depunerii statutare (GİB e-Fatura, e-Arșiv, e-Defter, SGK). ERPIntel menține un jurnal de audit imuabil al acțiunilor sistemului și AI."
+        },
+        {
+          "heading": "3. Dreptul de proprietate și legislația aplicabilă",
+          "body": "ERPIntel păstrează proprietatea intelectuală în software-ul platformei; păstrați proprietatea 100% asupra tuturor datelor de afaceri pe care le încărcați sau le importați. Acești termeni sunt reglementați de legile Republicii Turcia."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Termeni de plată, abonament și rambursare",
+      "sections": [
+        {
+          "heading": "1. Prețuri, valută și facturare",
+          "body": "Planurile ERPIntel sunt ancorate în USD și facturate în lira turcă (TRY) la tariful de vânzare TCMB la data facturii (prețurile exclud TVA/KDV). Starter (250 $/lună) și Categoria 1 (490 $/lună) includ o configurație self-service 0 TL."
+        },
+        {
+          "heading": "2. Preplată anuală și pluginuri suplimentare",
+          "body": "Plata anticipată anuală oferă 12 luni pentru prețul de 10 luni (reducere de 16,7%). Plugin-uri opționale (CRM, HR/SGK, POS, E-Commerce, Advanced BI) pot fi adăugate contra unei taxe lunare fixe per utilizator."
+        },
+        {
+          "heading": "3. Anulare și rambursări",
+          "body": "Planurile lunare pot fi anulate oricând înainte de următorul ciclu de facturare. Nu se aplică taxe pe durata perioadei de probă gratuită de 30 de zile. Taxele de onboarding asistat sau de configurare GPU enterprise sunt convenite în avans."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Contact & Demonstrație live",
+      "subtitle": "Contactați-ne direct pentru întrebări despre ERPIntel, migrarea datelor în 1 zi sau implementările de producție eligibile pentru KOSGEB.",
+      "ownerLabel": "Contact",
+      "phoneLabel": "Telefon",
+      "emailLabel": "Email",
+      "form": {
+        "name": "Nume complet",
+        "company": "Numele companiei",
+        "phone": "Telefon",
+        "email": "Email",
+        "message": "Mesajul tău / Cerințe",
+        "submit": "Trimite mesaj",
+        "sent": "Mulțumesc! Mesajul dumneavoastră a fost primit și vă vom contacta în curând."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Tokenul de confirmare lipsește.",
+      "invalid": "Linkul de confirmare este invalid sau expirat.",
+      "successTitle": "Email confirmat",
+      "successBody": "Contul tău {company} ({username}) este verificat. Perioada ta de probă gratuită de 1 lună este activă.",
+      "continueSetup": "Continuați la Configurarea →",
+      "errorTitle": "Confirmarea a eșuat"
+    }
+  },
+  "table": {
+    "noViews": "Încă nu am avut vizualizări salvate.",
+    "updateView": "Actualizează vizualizarea curentă",
+    "shared": "Public (partajat)",
+    "newView": "+ Salvează ca vizualizare nouă",
+    "viewName": "Vezi numele",
+    "filter": "Filtru...",
+    "columns": "Coloane",
+    "views": "Opinii",
+    "sharedTag": "(împărtășit)",
+    "personalTag": "(personal)",
+    "allColumns": "Toate coloanele"
+  },
+  "plugins": {
+    "title": "Plugin-uri",
+    "subtitle": "Fiecare pagină din meniul din stânga provine dintr-un plugin. Adaugă pe cele pe care le folosește compania ta, elimină pe cele pe care nu le folosește și alege ce widget-uri apar pe dashboard-ul tău.",
+    "system": "Sistem",
+    "tabs": {
+      "plugins": "Plugin-uri",
+      "widgets": "Widget-uri pentru dashboard"
+    },
+    "readOnly": "Doar un administrator poate adăuga sau elimina plugin-uri. Poți totuși să-ți aranjezi propriile widget-uri de dashboard.",
+    "search": "Pluginuri de căutare",
+    "filters": {
+      "all": "Toate",
+      "installed": "Instalat",
+      "available": "Neinstalat"
+    },
+    "noMatches": "Nimic nu corespunde căutării tale.",
+    "sections": {
+      "core": "Nucleu",
+      "packages": "Pachete"
+    },
+    "status": {
+      "installed": "Instalat",
+      "notInstalled": "Neinstalat",
+      "notLicensed": "Nu este în abonamentul tău"
+    },
+    "widgetCount": "Fără widget-uri pentru tabloul de bord | widget pentru tabloul de bord {count} | widget-uri pentru tabloul de bord {count}",
+    "actions": {
+      "add": "Adaugă",
+      "remove": "Elimină"
+    },
+    "removeNote": "Eliminarea unui plugin ascunde paginile și widget-urile din dashboard-ul pentru toată lumea din compania ta. Nicio dată nu este ștearsă, iar adăugarea lor readuce totul la cum era.",
+    "errors": {
+      "toggle": "Pluginul nu a putut fi modificat. Încearcă din nou.",
+      "layout": "Layout-ul bordului dvs. nu a putut fi salvat. Încercați din nou."
+    },
+    "widgets": {
+      "intro": "Aceste setări îți aparțin exclusiv. Trage pentru a reordona sau folosește săgețile. Widget-urile sunt oferite doar pentru pluginurile instalate.",
+      "saving": "Salvarea...",
+      "saved": "Toate modificările sunt salvate",
+      "reset": "Resetează la valorile implicite",
+      "viewPanel": "Vizualizează tabloul de bord",
+      "onPanel": "Pe tabloul tău de bord",
+      "panelEmpty": "Nimic încă pe tabloul tău de control. Adaugă widget-uri din lista de mai jos.",
+      "size": "Lățimea widget-ului",
+      "sizes": {
+        "sm": "Mică: un sfert din rândul",
+        "md": "Mediu: jumătate din rând",
+        "lg": "Mare: rândul întreg"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Avansați",
+      "moveDown": "Mutați-vă în jos",
+      "remove": "Eliminare din tabloul de bord",
+      "available": "Disponibil pentru adăugare",
+      "search": "Widget-uri de căutare",
+      "allAdded": "Fiecare widget este deja pe dashboard-ul tău.",
+      "pluginRemoved": "Plugin neinstalat"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Companii",
+        "description": "Gestionează entitățile juridice care își țin propriile cărți contabile sub contul tău."
+      },
+      "general_ledger": {
+        "name": "Registru general",
+        "description": "Planul contabil, înregistrările jurnalistice și balanța de verificare."
+      },
+      "receivables_payables": {
+        "name": "Creanțe și Plăți",
+        "description": "Clienți și furnizori, facturi de vânzări, facturi ale furnizorilor, plăți și îmbătrânire."
+      },
+      "item_catalog": {
+        "name": "Catalog de articole",
+        "description": "Produsele și serviciile pe care le cumperi, le stochezi, le fabrici și le vinzi."
+      },
+      "inventory": {
+        "name": "Inventar",
+        "description": "Depozite și niveluri de stoc, actualizate cu fiecare primire, preluare și transfer."
+      },
+      "purchasing": {
+        "name": "Achiziții",
+        "description": "Comenzi de achiziție cu aprobare și primirea bunurilor în stoc."
+      },
+      "sales_crm": {
+        "name": "Vânzări & CRM",
+        "description": "Lead-uri de la primul contact până la Won, și comenzile de vânzare până la îndeplinirea comenzilor."
+      },
+      "manufacturing": {
+        "name": "Producție",
+        "description": "Liste de materiale și ordine de lucru care consumă componente și produc stocuri."
+      },
+      "hr_payroll": {
+        "name": "HR & Salarizare",
+        "description": "Înregistrări ale angajaților, cereri de concediu și procese lunare de salarizare."
+      },
+      "pos": {
+        "name": "Retail (POS)",
+        "description": "Checkout, ture cu rapoarte de sfârșit de zi, retururi și configurarea magazinului și a casei."
+      },
+      "ecommerce": {
+        "name": "Comerț electronic",
+        "description": "Conectează piețele pentru a atrage comenzi și a promova nivelurile de stoc."
+      },
+      "bi_analytics": {
+        "name": "BI avansat",
+        "description": "Construiește-ți propriile rapoarte și dashboard-uri din aceleași cifre pe care le folosește restul aplicației."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI Assistant",
+    "intro": "Cere orice altfel ai căuta sau ai fi răsfoit. Pot să arăt înregistrările sub formă de tabele, să desenez grafice și să pregătesc modificări pentru aprobare. Pot face exact ceea ce ți se permite să faci.",
+    "newChat": "Conversație nouă",
+    "noConversations": "Nicio conversație încă.",
+    "delete": "Șterge conversația",
+    "confirmDelete": "Faceți clic din nou pentru a șterge",
+    "placeholder": "Pune o întrebare sau descrie ce vrei să se facă...",
+    "send": "Trimite",
+    "thinking": "Lucrez la asta...",
+    "sources": "Surse:",
+    "footnote": "Nimic nu se schimbă până nu îl aprobați. Tot ceea ce aprobați este înregistrat în jurnalul de audit.",
+    "errors": {
+      "send": "Ceva a mers prost și mesajul tău nu a primit răspuns. Te rog, încearcă din nou.",
+      "resolve": "Acest lucru nu a putut fi finalizat. Vă rugăm să încercați din nou."
+    },
+    "values": {
+      "yes": "Da",
+      "no": "Nu",
+      "items": "Fără obiecte | {count} articol | {count} articole",
+      "count": "Count"
+    },
+    "series": {
+      "monthly_revenue": "Venituri lunare",
+      "revenue_by_customer": "Venituri pe client",
+      "spend_by_vendor": "Cheltuiește pe vânzător"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Așteptând aprobarea ta",
+        "executed": "Gata",
+        "failed": "Aprobat, dar nu a putut fi pus în aplicare",
+        "rejected": "Respins"
+      },
+      "approve": "Aprobă",
+      "reject": "Respinge",
+      "nothingYet": "Nimic nu s-a schimbat încă.",
+      "noPermission": "Nu ai permisiunea să aprobi asta. Cineva care are o poate aproba.",
+      "failedBecause": "Nimic nu s-a schimbat. Motiv:",
+      "doneBy": "Realizat de {user}.",
+      "seeAudit": "Vezi asta în jurnalul de audit"
+    },
+    "examples": {
+      "overdue": "Ce facturi de clienți sunt în restanță?",
+      "cash": "Care este soldul nostru de numerar și bancar?",
+      "topCustomers": "Arată-ne principalii clienți după suma facturată sub formă de grafic",
+      "accounts": "Câte conturi avem din fiecare tip? Desenează un grafic",
+      "newItem": "Adăugați un element nou în catalog",
+      "newInvoice": "Creați o factură pentru un client",
+      "lowStock": "Care articole sunt pe terminate de stoc?",
+      "leave": "Arătați cererile de concediu în așteptarea unei decizii"
+    },
+    "progress": {
+      "describe": "Verificarea modului în care sunt structurate {resource}",
+      "query": "Caut {resource}",
+      "record": "Deschiderea unui record în {resource}",
+      "summarize": "Rezumatul {resource}",
+      "propose": "Pregătirea unei propuneri: {action}",
+      "metric": "Calcularea {name}",
+      "series": "Construirea unei diagrame: {name}",
+      "reading": "Citirea rezultatelor"
+    }
+  }
+}

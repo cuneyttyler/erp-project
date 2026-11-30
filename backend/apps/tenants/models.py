@@ -1,4 +1,5 @@
 from django.db import models
+from django.utils import timezone
 from django_tenants.models import DomainMixin, TenantMixin
 
 
@@ -29,9 +30,29 @@ class Client(TenantMixin):
     # The frontend uses this list to decide which package modules to lazy-load
     # (technical.md §10.1) and the backend uses it to gate package API access.
     active_packages = models.JSONField(default=list, blank=True)
+    onboarding_completed = models.BooleanField(default=False)
+    trial_ends_on = models.DateField(null=True, blank=True)
+    billing_status = models.CharField(
+        max_length=20,
+        choices=[
+            ("trialing", "Trialing"),
+            ("active", "Active"),
+            ("past_due", "Past Due"),
+            ("cancelled", "Cancelled"),
+        ],
+        default="trialing",
+    )
+    billing_period_end = models.DateField(null=True, blank=True)
+    iyzico_customer_ref = models.CharField(max_length=120, blank=True)
+    iyzico_subscription_ref = models.CharField(max_length=120, blank=True)
+    billing_history = models.JSONField(default=list, blank=True)
     created_on = models.DateField(auto_now_add=True)
 
     auto_create_schema = True
+
+    @property
+    def is_in_trial(self) -> bool:
+        return bool(self.trial_ends_on and self.trial_ends_on >= timezone.localdate())
 
     def __str__(self) -> str:
         return self.name

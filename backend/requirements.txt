@@ -8,6 +8,7 @@ django-tenants>=3.7
 
 # Database
 psycopg2-binary>=2.9
+openpyxl>=3.1
 
 # Async / background jobs (technical.md §2)
 celery>=5.4

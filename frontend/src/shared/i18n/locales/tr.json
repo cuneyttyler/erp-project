@@ -5,6 +5,7 @@
   "nav": {
     "dashboard": "Panel",
     "plugins": "Eklentiler",
+    "settings": "Ayarlar",
     "entities": "Şirketler",
     "accounts": "Hesap Planı",
     "journalEntries": "Yevmiye Kayıtları",
@@ -1001,13 +1002,14 @@
       "plans": "Paketler",
       "roadmap": "Yol haritası",
       "faq": "SSS",
-      "signIn": "Giriş yap"
+      "signIn": "Giriş yap",
+      "signUp": "Kayıt Ol"
     },
     "hero": {
       "eyebrow": "Küçük ve orta ölçekli şirketler için ERP",
       "title": "Tüm şirketi tek yerden yönetin; ihtiyacınız olanı sormanız yeterli.",
       "body": "ERPIntel finans, stok, satın alma, satış, üretim, İK ve perakendeyi tek sistemde toplar. Hepsinin içinde bir AI asistanı vardır: kayıtları bulur, grafiği çizer ve işi onayınıza hazırlar.",
-      "primary": "Giriş yap",
+      "primary": "1 Ay Ücretsiz Başla",
       "secondary": "Paketleri gör",
       "imageAlt": "ERPIntel paneli: kasa, gelir, alacak ve borç rakamları, gelir ve gider grafiği ve ilgilenilmesi gerekenler listesi.",
       "imageNote": "Bu sayfadaki ekranlar örnek veri gösterir."
@@ -1151,56 +1153,62 @@
       ]
     },
     "plans": {
-      "eyebrow": "Paketler",
-      "title": "Açık fiyatlar, büyüklüğünüzle orantılı",
-      "body": "Her pakette çekirdek sistem ve AI asistanı vardır. Eklentiler kullanıcı başına eklenir; küçük ekip küçük fiyat öder.",
-      "perUser": "kullanıcı başına / ay",
-      "indicative": "Fiyatlar gösterge niteliğindedir ve genel kullanıma açılmadan önce değişebilir.",
-      "addOn": "Paketinizde olmayan bir eklentiye mi ihtiyacınız var? Kullanıcı başına sabit bir ücretle ekleyin.",
+      "eyebrow": "Paketler & Eklentiler",
+      "title": "Şeffaf paketler, her pakette dahil eklentiler",
+      "body": "Tüm planlar Çekirdek Finans, GİB e-Dönüşüm, Temel AI Asistanı ve 1 Günde Veri Aktarımı ile gelir. 1 aylık ücretsiz deneme ile hemen başlayın.",
+      "perUser": "aylık paket (+ KDV) • 1 ay ücretsiz deneme",
+      "indicative": "Fiyatlar 1 USD = 38,00 TL baz alınarak hesaplanmıştır; yıllık peşin ödemede 12 ay yerine 10 ay ödersiniz.",
+      "addOn": "İhtiyacınız olan ek modülleri (CRM, İK/SGK, POS, E-Ticaret, Gelişmiş BI) kullanıcı başına sabit ücretle ekleyebilirsiniz.",
       "popular": "En çok seçilen",
+      "cta": "1 Ay Ücretsiz Dene",
       "tiers": [
         {
-          "name": "Başlangıç",
-          "audience": "1–15 kişi, ilk ERP",
-          "price": "$15–25",
+          "key": "starter",
+          "name": "Starter: Mikro Atölye",
+          "audience": "1–5 kullanıcı • CNC, lazer & atölyeler",
+          "price": "9.500 TL",
           "features": [
-            "Çekirdek finans, alacaklar ve borçlar",
-            "Seçeceğiniz bir eklenti",
-            "Sorular ve raporlar için AI asistanı",
-            "Roller, yetkiler ve denetim kaydı"
+            "Çekirdek Finans & GİB e-Dönüşüm",
+            "Temel Yapay Zekâ Asistanı",
+            "Seçeceğiniz 1 Eklenti (Stok veya İş Emri)",
+            "1 Günde Veri Aktarımı"
           ]
         },
         {
-          "name": "Büyüme",
-          "audience": "15–75 kişi",
-          "price": "$35–50",
+          "key": "growth",
+          "name": "Kategori 1: KOBİ / Atölye",
+          "audience": "5–15 kullanıcı • Sipariş bazlı imalat",
+          "price": "18.620 TL",
           "features": [
-            "Başlangıç'taki her şey",
-            "Dört eklentiye kadar",
-            "Aylık kullanım hakkıyla değişiklik hazırlayan AI asistanı"
+            "Starter’daki tüm eklentiler",
+            "Dahil: Üretim (BOM & Fire/Hurda Maliyeti)",
+            "Dahil: Satın Alma Yönetimi",
+            "Dahil: Temel Depo (WMS)"
           ]
         },
         {
-          "name": "Profesyonel",
-          "audience": "75–250 kişi",
-          "price": "$60–90",
+          "key": "professional",
+          "name": "Kategori 2: OSB Orta Ölçekli",
+          "audience": "15–40 kullanıcı • Seri üretim fabrikaları",
+          "price": "47.500 TL",
           "features": [
-            "Büyüme'deki her şey",
-            "Tüm eklentiler",
-            "Daha yüksek AI kullanım hakkı",
-            "Gelişmiş raporlar ve BI",
-            "Çok şirketli konsolidasyon"
+            "Kategori 1’deki tüm eklentiler",
+            "Dahil: Çok Hatlı MRP & Barkodlu WMS",
+            "Dahil: Satış & CRM + İK & Bordro (SGK)",
+            "Dahil: 2.500 Aylık AI Aksiyon Kredisi",
+            "KOSGEB Dijital Dönüşüm ile uyumlu"
           ]
         },
         {
-          "name": "Kurumsal",
-          "audience": "250+ kişi, birden çok şirket",
-          "price": "Özel teklif",
+          "key": "enterprise",
+          "name": "Kategori 3: Kurumsal",
+          "audience": "40+ kullanıcı • Çoklu tesis & lot takibi",
+          "price": "98.800 TL",
           "features": [
-            "Profesyonel'deki her şey",
-            "Otomatik AI ajanları",
-            "Özel destek",
-            "Özel kurulum seçeneği"
+            "Tüm Eklentiler Dahil (Proje & Gelişmiş BI)",
+            "Dahil: Sınırsız Yapay Zekâ Ajanları",
+            "Dahil: Lot / SKT & Çoklu Fabrika Senkronizasyonu",
+            "Özel EDI/API & On-Premise GPU Seçeneği"
           ]
         }
       ]
@@ -1269,6 +1277,51 @@
     "footer": {
       "tagline": "Tüm şirket için tek sistem, içinde bir asistanla.",
       "rights": "Tüm hakları saklıdır."
+    },
+    "signup": {
+      "title": "1 Aylık Ücretsiz Deneme Hesabı Oluşturun",
+      "subtitle": "Tüm eklentiler 30 gün boyunca açık. Kredi kartı gerekmez.",
+      "companyName": "Firma Adı",
+      "username": "Kullanıcı Adı",
+      "email": "E-posta",
+      "password": "Şifre (en az 6 karakter)",
+      "plan": "Başlangıç Planı",
+      "submit": "Hesabı Oluştur ve Başla",
+      "submitting": "Şirket alanınız hazırlanıyor (15–30 sn)...",
+      "error": "Kayıt işlemi başarısız oldu.",
+      "passwordConfirm": "Şifre (Tekrar)",
+      "passwordMismatch": "Şifreler eşleşmiyor.",
+      "createdTitle": "Hesabınız oluşturuldu!",
+      "emailSentNotice": "Onay bağlantısı {email} adresine gönderildi.",
+      "linkNotice": "Hesabınızı onaylamak için aşağıdaki bağlantıya tıklayabilirsiniz.",
+      "confirmationLinkLabel": "Onay Bağlantısı:",
+      "continueSetup": "Kuruluma Devam Et →"
+    },
+    "migration": {
+      "eyebrow": "1 Günde Veri Aktarımı",
+      "title": "Mevcut yazılımınızdan verilerinizi kolayca taşıyın",
+      "body": "Logo, Netsis, Mikro, SAP Business One veya Excel/CSV dosyalarınızdaki cari hesapları, stok kartlarını ve hesap planını aylarca bekleyip danışmanlık ödemeden dakikalar içinde içeri aktarın.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Run / Jump / Fly)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Dosyanızı Seçin veya Yapıştırın",
+          "body": "Mevcut ERP programınızdan aldığınız Excel, CSV ya da JSON çıktısını doğrudan yükleyin."
+        },
+        {
+          "title": "2. Otomatik Sütun Eşleştirme",
+          "body": "ERPIntel; Logo, Netsis, Mikro ve SAP B1 alan adlarını otomatik tanır, VKN, telefon, stok kodu ve birimleri doğrular."
+        },
+        {
+          "title": "3. Aynı Gün Kullanıma Hazır",
+          "body": "Geçmiş müşteri, tedarikçi, ürün ve hesap planı kayıtlarınız kayıpsız aktarılır; ekibiniz 1 günde çalışmaya başlar."
+        }
+      ]
     }
   },
   "header": {
@@ -1338,13 +1391,31 @@
     "selectTill": "Kasa seçin",
     "ordered": "Sipariş",
     "remaining": "Kalan",
-    "confirm": "Onayla"
+    "confirm": "Onayla",
+    "edit": "Düzenle",
+    "addNew": "Yeni Ekle",
+    "cancel": "İptal",
+    "amount": "Tutar"
   },
   "login": {
-    "invalid": "Kullanıcı adı veya parola hatalı.",
-    "username": "Kullanıcı Adı",
+    "invalid": "Kullanıcı adı/e-posta veya parola hatalı.",
+    "username": "Kullanıcı Adı veya E-posta",
     "submit": "Giriş Yap",
-    "password": "Parola"
+    "password": "Parola",
+    "forgotLink": "Parolamı unuttum?",
+    "forgotTitle": "Parolanızı sıfırlayın",
+    "forgotSubtitle": "Kullanıcı adınızı veya e-posta adresinizi girin, size parola sıfırlama bağlantısı gönderelim.",
+    "forgotSubmit": "Sıfırlama Bağlantısı Gönder",
+    "forgotSent": "Eşleşen aktif bir hesap varsa parola sıfırlama bağlantısı e-posta adresinize gönderildi.",
+    "backToLogin": "Giriş ekranına dön",
+    "resetTitle": "Yeni parola belirleyin",
+    "resetNewPassword": "Yeni Parola",
+    "resetConfirmPassword": "Yeni Parola (Tekrar)",
+    "resetSubmit": "Parolayı Güncelle",
+    "resetMismatch": "Parolalar eşleşmiyor.",
+    "resetTooShort": "Parola en az 6 karakter olmalıdır.",
+    "resetSuccess": "Parolanız güncellendi. Artık giriş yapabilirsiniz.",
+    "resetInvalid": "Bu sıfırlama bağlantısı geçersiz veya süresi dolmuş."
   },
   "table": {
     "noViews": "Henüz kayıtlı görünüm yok.",
@@ -1356,7 +1427,8 @@
     "columns": "Sütunlar",
     "views": "Görünümler",
     "sharedTag": "(paylaşılan)",
-    "personalTag": "(kişisel)"
+    "personalTag": "(kişisel)",
+    "allColumns": "Tüm Sütunlar"
   },
   "aging": {
     "title": "Yaşlandırma Raporu",
@@ -1654,5 +1726,268 @@
     "shipNow": "Şimdi Sevk Et",
     "shipped": "Sevk Edilen",
     "ship": "Sevk Et"
+  },
+  "setup": {
+    "stepCounter": "Adım {current} / {total}",
+    "nextStep": "Sonraki Adım",
+    "back": "Geri",
+    "finishSetup": "Kurulumu Tamamla ve Başla",
+    "errorSaving": "Kurulum kaydedilirken bir hata oluştu.",
+    "step1": {
+      "eyebrow": "İlk Kurulum • Eklenti Seçimi",
+      "title": "İşletmeniz için hangi eklentileri etkinleştirelim?",
+      "description": "Çekirdek muhasebe, GİB e-Dönüşüm ve Yapay Zekâ Asistanı her pakette dahildir. İhtiyacınız olan modülleri aşağıdan seçip ok tuşuna basın.",
+      "inputPlaceholder": "Eklenti ara veya filtrele (ör. Üretim, Stok, İK)..."
+    },
+    "step2": {
+      "eyebrow": "İlk Kurulum • Veri Aktarımı",
+      "title": "Mevcut yazılımınızdan verilerinizi aktarın",
+      "description": "Logo, Netsis, Mikro, SAP Business One veya Excel/CSV verilerinizi yapıştırın ya da dosya yükleyin. İsterseniz doğrudan devam edip daha sonra da aktarabilirsiniz."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Stok & Depo (WMS)",
+        "desc": "Çoklu depo, barkod ve stok hareketleri"
+      },
+      "purchasing": {
+        "title": "Satın Alma",
+        "desc": "Tedarikçi yönetimi, satın alma siparişleri ve onaylar"
+      },
+      "sales_crm": {
+        "title": "Satış & CRM",
+        "desc": "Potansiyel müşteriler, teklifler ve satış siparişleri"
+      },
+      "manufacturing": {
+        "title": "Üretim (MRP)",
+        "desc": "Ürün reçeteleri (BOM), iş emirleri ve fire takibi"
+      },
+      "hr_payroll": {
+        "title": "İK & Bordro (SGK)",
+        "desc": "Çalışan kartları, izinler ve SGK bordro"
+      },
+      "pos": {
+        "title": "POS / Mağaza",
+        "desc": "Hızlı satış kasası, vardiya ve çevrimdışı destek"
+      },
+      "ecommerce": {
+        "title": "E-Ticaret",
+        "desc": "Pazaryeri ve mağaza sipariş senkronizasyonu"
+      },
+      "bi_analytics": {
+        "title": "Gelişmiş BI & Analiz",
+        "desc": "Özel raporlar, yönetici panoları ve tahminleme"
+      }
+    },
+    "trialBanner": "1 Aylık Ücretsiz Deneme • Tüm Eklentiler Açık",
+    "trialHeaderBadge": "Deneme (Bitiş: {date})"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "subtitle": "Profil bilgilerinizi, şifrenizi ve şirket veri aktarımını yönetin.",
+    "tabs": {
+      "profile": "Profil Bilgileri",
+      "billing": "Abonelik ve Ödemeler",
+      "dataImport": "Veri Aktarımı"
+    },
+    "profile": {
+      "heading": "Profil Bilgileri",
+      "subheading": "Adınızı, e-posta adresinizi ve arayüz dilinizi güncelleyin.",
+      "username": "Kullanıcı Adı",
+      "email": "E-posta",
+      "firstName": "Ad",
+      "lastName": "Soyad",
+      "language": "Tercih Edilen Dil",
+      "trialUntil": "Deneme bitiş: {date}",
+      "saveBtn": "Profili Kaydet",
+      "saved": "Profil güncellendi.",
+      "saveError": "Profil güncellenemedi."
+    },
+    "password": {
+      "heading": "Şifre Değiştir",
+      "subheading": "Şifrenizi değiştirmek istemiyorsanız boş bırakın.",
+      "current": "Mevcut Şifre",
+      "new": "Yeni Şifre",
+      "confirm": "Yeni Şifre (Tekrar)",
+      "required": "Lütfen mevcut ve yeni şifrenizi girin.",
+      "mismatch": "Yeni şifreler eşleşmiyor.",
+      "tooShort": "Yeni şifre en az 6 karakter olmalıdır.",
+      "saveBtn": "Şifreyi Güncelle",
+      "saved": "Şifre güncellendi.",
+      "saveError": "Şifre güncellenemedi."
+    },
+    "billing": {
+      "currentHeading": "Mevcut Abonelik",
+      "activePlanLabel": "Aktif Paket",
+      "renewsOn": "Dönem bitişi: {date}",
+      "cancelBtn": "Aboneliği İptal Et",
+      "cancelSuccess": "Abonelik iptal edildi.",
+      "checkoutHeading": "Paket Seçin ve Paddle ile Ödeyin",
+      "checkoutSubheading": "Aylık veya yıllık (%20 indirimli) ödeme seçeneklerinden birini seçin.",
+      "monthly": "Aylık",
+      "annualDiscount": "Yıllık (%20 İndirim)",
+      "perMonth": "/ ay",
+      "perYear": "/ yıl",
+      "paddleTitle": "Paddle Güvenli Ödeme",
+      "paddleDesc": "Kart, Apple Pay, Google Pay ve vergi uyumlu faturalandırma Paddle güvencesiyle işlenir.",
+      "totalLabel": "Toplam Tutar",
+      "payBtn": "Paddle ile Öde ve Aktifleştir",
+      "alreadyActiveBtn": "Mevcut Aktif Paketiniz",
+      "processing": "İşleniyor...",
+      "paymentSuccess": "Ödeme alındı ve aboneliğiniz aktifleştirildi.",
+      "paymentError": "Ödeme tamamlanamadı.",
+      "historyHeading": "Ödeme Geçmişi",
+      "noHistory": "Henüz ödeme kaydı bulunmuyor.",
+      "colDate": "Tarih",
+      "colPlan": "Paket",
+      "colAmount": "Tutar",
+      "colCard": "Kart",
+      "colRef": "Referans",
+      "colStatus": "Durum"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Veri Aktarımı (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Mevcut ERP veya Excel/CSV kayıtlarınızı (Cari Hesaplar, Ürünler, Hesap Planı) 1 günde ERPIntel'e aktarın.",
+    "dataTypeLabel": "Veri Türü:",
+    "types": {
+      "auto": "Otomatik Algıla",
+      "parties": "Cari Hesaplar (Müşteri / Tedarikçi)",
+      "items": "Ürünler / Stok Kartları",
+      "accounts": "Hesap Planı"
+    },
+    "loadSample": "Örnek Liste ile Dene",
+    "pastePlaceholder": "CSV, noktalı virgüllü, sekmeli (Excel'den kopyala-yapıştır) veya JSON verinizi ilk satırda sütun başlıkları olacak şekilde buraya yapıştırın.\nÖrnek:\nAd, VKN, Telefon, E-posta\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Dosya / Metin Yapıştır",
+      "database": "Doğrudan Veritabanı Bağlantısı"
+    },
+    "db": {
+      "urlLabel": "Veritabanı Bağlantı URL'si (veya aşağıdaki alanları doldurun)",
+      "urlPlaceholder": "postgresql://kullanici:sifre{'@'}sunucu:5432/erp_veritabani",
+      "typeLabel": "Veritabanı Türü",
+      "hostLabel": "Sunucu (Host)",
+      "portLabel": "Port",
+      "nameLabel": "Veritabanı Adı",
+      "userLabel": "Kullanıcı Adı",
+      "passwordLabel": "Şifre",
+      "tableLabel": "Tablo Adı (örn. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Veya Salt Okunur SELECT Sorgusu (isteğe bağlı)",
+      "queryPlaceholder": "SELECT CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR FROM LG_001_CLCARD",
+      "fetchImportBtn": "Veritabanına Bağlan ve Tümünü Aktar",
+      "wholeDbHint": "Bağlanan veritabanındaki tüm tablolar (cariler, ürünler, hesap planı) otomatik algılanıp aktarılır.",
+      "missingTarget": "Lütfen bir veritabanı URL'si veya sunucu bağlantı bilgilerini girin."
+    },
+    "uploadFile": "2. Bilgisayarınızdan Excel / CSV / JSON Dosyası Seçin",
+    "importBtn": "Verileri İçeri Aktar",
+    "importing": "Aktarılıyor...",
+    "successSummary": "{type} aktarımı tamamlandı: {created} yeni kayıt eklendi, {updated} güncellendi, {skipped} atlandı.",
+    "errors": {
+      "emptyInput": "Lütfen veri yapıştırın veya bir dosya seçin.",
+      "failed": "Veri aktarımı başarısız oldu."
+    },
+    "sourceQuestion": "1. Verileriniz şu an hangi programda?",
+    "loadSampleHint": "Test etmek için seçili programdan hazır bir örnek liste doldurur",
+    "orPasteHint": "— veya Excel / program listenizi doğrudan aşağıdaki kutuya yapıştırın —",
+    "expectedFieldsLabel": "Aktarılacak Alanlar (Sütunlar):",
+    "fields": {
+      "partyName": "Firma / Cari Adı",
+      "partyType": "Tip (Müşteri / Tedarikçi)",
+      "taxId": "VKN / TCKN",
+      "phone": "Telefon",
+      "email": "E-posta",
+      "sku": "Stok Kodu (SKU)",
+      "itemName": "Ürün / Malzeme Adı",
+      "unit": "Birim (adet, kg...)",
+      "accountCode": "Hesap Kodu",
+      "accountName": "Hesap Adı",
+      "accountType": "Hesap Türü"
+    }
+  },
+  "legal": {
+    "backHome": "Ana Sayfaya Dön",
+    "lastUpdated": "Son güncelleme: 30 Kasım 2026",
+    "footer": {
+      "product": "Ürün",
+      "legal": "Yasal & Ödeme",
+      "contact": "İletişim",
+      "privacy": "Gizlilik Politikası & KVKK",
+      "terms": "Kullanım Koşulları",
+      "payment": "Ödeme ve Abonelik Koşulları"
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası ve KVKK Aydınlatma Metni",
+      "sections": [
+        {
+          "heading": "1. Veri Sorumlusu ve Kapsam",
+          "body": "ERPIntel (https://erpintel.net), 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında müşteri işletmelerin finansal, stok, üretim ve çalışan verilerini izole edilmiş şirket şemalarında (schema-per-tenant) işler. Her işletmenin verisi mantıksal ve veritabanı düzeyinde diğer müşterilerden tamamen ayrılmıştır."
+        },
+        {
+          "heading": "2. Yapay Zekâ ve Veri Mahremiyeti",
+          "body": "Yapay zekâ asistanı yalnızca kullanıcının yetkili olduğu verilere erişir ve tüm mutasyon işlemleri onayınıza sunulur. Kurumsal (Kategori 3) müşteriler için gizli ürün reçeteleri (BOM) ve ticari sırlar izole tek kiracılı sunucularda veya şirket içi (on-premise) GPU altyapısında çalıştırılabilir."
+        },
+        {
+          "heading": "3. Veri Saklama, Aktarım ve Haklarınız",
+          "body": "Verileriniz aboneliğiniz süresince şifreli olarak saklanır; KVKK Madde 11 kapsamındaki erişim, düzeltme, dışa aktarma ve silme talepleriniz için support{'@'}erpintel.net adresinden veya 0533 632 12 54 numaralı telefondan bize ulaşabilirsiniz."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Kullanım Koşulları",
+      "sections": [
+        {
+          "heading": "1. Hizmetin Konusu ve Deneme Süresi",
+          "body": "ERPIntel, işletmelere bulut tabanlı (SaaS) veya kurumsal özel sunucu üzerinde ERP yazılım hizmeti sunar. Yeni kayıt olan her işletme 30 günlük ücretsiz deneme süresinden tüm eklentiler açık şekilde yararlanır."
+        },
+        {
+          "heading": "2. Hesap Güvenliği ve Yasal Uyum",
+          "body": "Müşteri, kullanıcı hesaplarının güvenliğinden ve GİB e-Fatura/e-Arşiv/e-Defter/SGK beyanlarının doğruluğundan sorumludur. ERPIntel, denetim kayıtlarını (audit log) değiştirilemez şekilde tutar."
+        },
+        {
+          "heading": "3. Fikri Mülkiyet ve Uygulanacak Hukuk",
+          "body": "Platformun yazılımı, arayüzü ve yapay zekâ modelleri ERPIntel'e aittir; sisteme yüklediğiniz tüm şirket verilerinin mülkiyeti tamamen size aittir. İşbu koşullar Türkiye Cumhuriyeti kanunlarına tabidir."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Ödeme, Abonelik ve İade Koşulları",
+      "sections": [
+        {
+          "heading": "1. Fiyatlandırma, Döviz Çapası ve Faturalandırma",
+          "body": "ERPIntel paketleri USD bazlı belirlenir ve fatura tarihindeki TCMB efektif satış kuru üzerinden Türk Lirası (TL) olarak e-Fatura şeklinde faturalandırılır (belirtilen TL tutarlarına KDV dahil değildir). Starter (9.500 TL/ay) ve Kategori 1 (18.620 TL/ay) paketlerinde ilk kurulum ücreti 0 TL'dir."
+        },
+        {
+          "heading": "2. Yıllık Peşin Ödeme ve Ek Eklentiler",
+          "body": "12 aylık yıllık peşin ödemelerde 10 ay bedeli üzerinden %16,7 indirim uygulanır. Paket dışı ek modüller (CRM, İK/SGK, POS, E-Ticaret, Gelişmiş BI) kullanıcı başına sabit aylık ücretle eklenebilir."
+        },
+        {
+          "heading": "3. İptal ve İade Politikası",
+          "body": "Aylık abonelikler bir sonraki fatura döneminden önce dilediğiniz zaman iptal edilebilir. 30 günlük ücretsiz deneme süresi içinde herhangi bir ücret tahsil edilmez. Yıllık planlarda kullanılmayan tam aylar için sözleşme şartlarına göre iade veya kredi değerlendirmesi yapılır."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "İletişim & Canlı Demo",
+      "subtitle": "ERPIntel hakkında sorularınız, 1 günde veri aktarımı veya KOSGEB uyumlu kurumsal kurulumlar için bize doğrudan ulaşın.",
+      "ownerLabel": "Yetkili",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-posta",
+      "form": {
+        "name": "Adınız Soyadınız",
+        "company": "Firma Adı",
+        "phone": "Telefon",
+        "email": "E-posta",
+        "message": "Mesajınız / İhtiyacınız",
+        "submit": "Mesaj Gönder",
+        "sent": "Mesajınız alındı! En kısa sürede sizinle iletişime geçeceğiz."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Onay bağlantısı eksik.",
+      "invalid": "Onay bağlantısı geçersiz veya süresi dolmuş.",
+      "successTitle": "E-posta Adresiniz Onaylandı",
+      "successBody": "{company} ({username}) hesabınız doğrulandı. 1 aylık ücretsiz denemeniz aktif.",
+      "continueSetup": "Kuruluma Geç →",
+      "errorTitle": "Onay Başarısız"
+    }
   }
 }

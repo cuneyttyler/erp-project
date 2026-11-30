@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "plugins": "Pluginy",
+    "settings": "Prostredia",
+    "entities": "Subjekty",
+    "accounts": "účtovný rozvrh",
+    "journalEntries": "Zápisky do denníka",
+    "trialBalance": "Skúšobná bilancia",
+    "parties": "Zákazníci/dodávatelia",
+    "invoices": "Faktúry",
+    "bills": "Návrhy zákonov",
+    "aging": "Starnutie",
+    "items": "Katalóg položiek",
+    "warehouses": "Sklady",
+    "stockLevels": "Úrovne zásob",
+    "purchaseOrders": "Objednávky",
+    "leads": "Hlavné postavy",
+    "salesOrders": "Predajné objednávky",
+    "boms": "Materiály",
+    "workOrders": "Pracovné príkazy",
+    "employees": "Zamestnanci",
+    "leaveRequests": "Žiadosti o dovolenku",
+    "payrollRuns": "Mzdové behy",
+    "posCheckout": "Pokladňa",
+    "posShifts": "Zmeny",
+    "posSetup": "Nastavenie obchodu/pokladne",
+    "ecommerceAccounts": "Prepojenia na trhovisko",
+    "ecommerceOrders": "Objednávky na trhu",
+    "biReports": "Správy",
+    "biDashboards": "Dashboardy",
+    "groups": {
+      "finance": "Financie",
+      "inventory": "Inventár a nákup",
+      "sales": "Predaj & CRM",
+      "manufacturing": "Výroba",
+      "hr": "HR a mzdy",
+      "pos": "Maloobchod (POS)",
+      "ecommerce": "E-commerce",
+      "bi": "Pokročilé BI"
+    },
+    "assistant": "AI asistent",
+    "auditLog": "Auditný záznam",
+    "users": "Používatelia a roly"
+  },
+  "dashboard": {
+    "welcome": "Vitajte, {name}",
+    "refresh": "Obnoviť",
+    "customize": "Prispôsobenie",
+    "emptyTitle": "Váš dashboard nemá žiadne widgety",
+    "emptyBody": "Vyberte, čo chcete vidieť pri prihlásení.",
+    "addWidgets": "Pridať widgety"
+  },
+  "header": {
+    "newEntity": "Pridať spoločnosť",
+    "entityCode": "Kód (napr. B)",
+    "entityName": "Názov spoločnosti"
+  },
+  "common": {
+    "create": "Vytvoriť",
+    "close": "Zavrieť",
+    "noData": "Žiadne dáta.",
+    "label": "Vydavateľstvo",
+    "value": "Hodnota",
+    "noRecords": "Žiadne záznamy.",
+    "save": "Uložiť",
+    "no": "Nie",
+    "yes": "Áno",
+    "delete": "Vymazať",
+    "balance": "Rovnováha",
+    "dueDate": "Termín odovzdania",
+    "lineDescription": "Popis trate",
+    "selectVendor": "Vyberte dodávateľa",
+    "createDraft": "Vytvoriť koncept",
+    "addLine": "+ Pridanie čiary",
+    "unitPrice": "Jednotková cena",
+    "vendor": "Dodávateľ",
+    "description": "Popis",
+    "send": "Odoslať",
+    "quantity": "Množstvo",
+    "total": "Celkom",
+    "status": "Stav",
+    "selectCustomer": "Vyberte zákazníka",
+    "customer": "Zákazník",
+    "accountName": "Názov účtu",
+    "code": "Kód",
+    "type": "Typ",
+    "currency": "Mena",
+    "active": "Aktívne",
+    "add": "Pridať",
+    "unit": "Jednotka",
+    "sku": "SKU",
+    "name": "Názov",
+    "selectAccount": "Vyberte účet",
+    "credit": "Kredit",
+    "date": "Dátum",
+    "debit": "Debet",
+    "email": "E-mail",
+    "loading": "Načítavam...",
+    "select": "Vyberte",
+    "platform": "Platforma",
+    "company": "Spoločnosť",
+    "warehouse": "Sklad",
+    "item": "Položka",
+    "createdAt": "Vytvorené",
+    "error": "Chyba",
+    "selectEmployee": "Vyberte zamestnanca",
+    "start": "Začiatok",
+    "employee": "Zamestnanec",
+    "approve": "Schváliť",
+    "reject": "Odmietnuť",
+    "end": "Koniec",
+    "days": "Dni",
+    "selectWarehouse": "Vyberte sklad",
+    "selectItem": "Vyberte položku",
+    "store": "Obchod",
+    "till": "Till",
+    "selectTill": "Vyberte pokladňu",
+    "ordered": "Rozkaz",
+    "remaining": "Zvyšok",
+    "confirm": "Potvrdiť",
+    "edit": "Upraviť",
+    "addNew": "Pridať nový",
+    "cancel": "Zrušiť",
+    "amount": "Výška"
+  },
+  "login": {
+    "invalid": "Nesprávne používateľské meno/e-mail alebo heslo.",
+    "username": "Používateľské meno alebo e-mail",
+    "submit": "Prihlásiť sa",
+    "password": "Heslo",
+    "forgotLink": "Zabudli ste heslo?",
+    "forgotTitle": "Obnovte svoje heslo",
+    "forgotSubtitle": "Zadajte svoje používateľské meno alebo e-mailovú adresu a my vám pošleme odkaz na obnovenie hesla.",
+    "forgotSubmit": "Odoslať odkaz na obnovenie",
+    "forgotSent": "Ak aktívny účet zodpovedá e-mailu, bol odoslaný odkaz na obnovenie hesla.",
+    "backToLogin": "Späť na prihlásenie",
+    "resetTitle": "Nastaviť nové heslo",
+    "resetNewPassword": "Nové heslo",
+    "resetConfirmPassword": "Potvrďte nové heslo",
+    "resetSubmit": "Aktualizovať heslo",
+    "resetMismatch": "Heslá sa nezhodujú.",
+    "resetTooShort": "Heslo musí mať aspoň 6 znakov.",
+    "resetSuccess": "Vaše heslo bolo aktualizované. Teraz sa môžete prihlásiť.",
+    "resetInvalid": "Tento odkaz na obnovenie je neplatný alebo expirovaný."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Moduly",
+      "assistant": "AI asistent",
+      "control": "Ovládanie",
+      "plans": "Plány",
+      "roadmap": "Mapa cesty",
+      "faq": "Často kladené otázky",
+      "signIn": "Prihlásiť sa",
+      "signUp": "Registrovať sa"
+    },
+    "hero": {
+      "eyebrow": "ERP pre malé a stredné firmy",
+      "title": "Riadiť celú firmu z jedného miesta a jednoducho požiadať o to, čo potrebujete.",
+      "body": "ERPIntel spája financie, zásoby, nákup, predaj, výrobu, HR a maloobchod do jedného systému. AI asistent je zabudovaný vo všetkom: vyhľadáva informácie, kreslí graf a pripravuje prácu na schválenie.",
+      "primary": "Začnite 1-mesačnú bezplatnú skúšobnú verziu",
+      "secondary": "Pozrite si plány",
+      "imageAlt": "Dashboard ERPIntel: hotovosť, príjmy, pohľadávky a záväzky ako čísla, graf príjmov a výdavkov a zoznam položiek, ktoré si vyžadujú pozornosť.",
+      "imageNote": "Obrazovky na tejto stránke zobrazujú ukážkové údaje."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "pluginy, ktoré môžete pridať alebo odstrániť"
+      },
+      {
+        "value": "130+",
+        "label": "akcie, z ktorých každá je použiteľná asistentom"
+      },
+      {
+        "value": "47",
+        "label": "widgety dashboardu na výber"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turečtina a angličtina, po celom"
+      }
+    ],
+    "modules": {
+      "title": "Všetko, na čom funguje rastúca spoločnosť",
+      "body": "Každá oblasť je plugin. Nainštalujte tie, ktoré používate, odstráňte tie, ktoré nepoužívate, a pridávajte ďalšie, ako firma rastie. Všetky zdieľajú jednu sadu kníh a jednu sadu záznamov.",
+      "items": {
+        "ledger": {
+          "title": "Hlavná kniha",
+          "body": "Účtovná osnova založená na Tekdüzen Hesap Planı, účtovných zápisoch, skúšobnej bilancii a konsolidácii viacerých spoločností."
+        },
+        "receivables": {
+          "title": "Pohľadávky a záväzky",
+          "body": "Zákazníci a dodávatelia, faktúry a faktúry, čiastočné platby a starnutie o dni po splatnosti."
+        },
+        "inventory": {
+          "title": "Inventár",
+          "body": "Viacero skladov, úrovne zásob, ktoré nasledujú po každom účtenke, vyzdvihnutie a presun a upozornenia na nízke zásoby."
+        },
+        "purchasing": {
+          "title": "Nákup",
+          "body": "Objednávky s prahom schválenia, príjem tovaru na sklade a faktura dodávateľa vytvorená pre vás."
+        },
+        "sales": {
+          "title": "Predaj a CRM",
+          "body": "Leady od prvého kontaktu po získané a predajné objednávky od potvrdenia až po odoslanie."
+        },
+        "manufacturing": {
+          "title": "Výroba",
+          "body": "Kusovnice a pracovné príkazy, ktoré spotrebúvajú komponenty a dávajú hotové výrobky na sklad."
+        },
+        "hr": {
+          "title": "HR a mzdy",
+          "body": "Zamestnanecké záznamy, žiadosti o dovolenku a mesačné mzdy spolu s poistným SGK, daňou z príjmu a kolkovinskou daňou."
+        },
+        "pos": {
+          "title": "Maloobchod (POS)",
+          "body": "Pokladňa s rozdelenými platbami, zmenami a dennými správami, vrátením a predajom cez stratené spojenie."
+        },
+        "ecommerce": {
+          "title": "E-commerce",
+          "body": "Pripojte trhovisko, aby ste privádzali objednávky ako predajné objednávky a odosielali úrovne zásob."
+        },
+        "bi": {
+          "title": "Správy a BI",
+          "body": "Vytvárajte si vlastné grafy a dashboardy z rovnakých údajov, ktoré používa zvyšok systému."
+        },
+        "companies": {
+          "title": "Spoločnosti",
+          "body": "Spravujte niekoľko právnických subjektov pod jeden účet, každý s vlastnými knihami, a prepínajte medzi nimi jedným kliknutím."
+        },
+        "catalog": {
+          "title": "Katalóg položiek",
+          "body": "Jeden zoznam produktov a služieb, ktoré kupujete, skladujete, vyrábate a predávate, zdieľaný vo všetkých ostatných oblastiach."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "AI asistent",
+      "title": "Požiadajte o ňu namiesto toho, aby ste na ňu klikali",
+      "body": "Asistent dokáže robiť to, čo vy na obrazovkách, popísaných jednoduchým jazykom, v turečtine alebo angličtine.",
+      "points": [
+        {
+          "title": "Odpovede, ktoré si môžete skontrolovať",
+          "body": "Čísla pochádzajú z vašich záznamov a sú zobrazené ako tabuľka alebo graf vedľa odpovede, s odkazom na obrazovku, z ktorej prišli."
+        },
+        {
+          "title": "Práca, pripravená pre teba",
+          "body": "Požiadajte ho, aby vytvoril faktúru, schválil dovolenku alebo opravil záznam. Pripraví zmenu a presne vám ukáže, čo urobí."
+        },
+        {
+          "title": "Bez teba sa nič nestane",
+          "body": "Každá zmena čaká na vaše schválenie. Potom sa spustí pod vaším menom a vašimi oprávneniami a zobrazí sa v auditnom denníku."
+        }
+      ],
+      "examplesTitle": "Veci, na ktoré sa ľudia pýtajú",
+      "examples": [
+        "Ktoré faktúry zákazníkov sú oneskorené?",
+        "Zobraziť príjmy podľa mesiacov za tento rok ako graf",
+        "Vytvorte faktúru pre Anadolu Yapı za 12 paliet",
+        "Ktoré položky sa tento týždeň vypredajú?"
+      ],
+      "imageAlt": "Rozhovor s asistentom: otázka o oneskorených faktúrach zodpovedaná tabuľkou, grafom príjmov a navrhovanou faktúrou čakajúcou na schválenie."
+    },
+    "control": {
+      "eyebrow": "Ovládanie",
+      "title": "Ty rozhodneš, kto čo môže robiť, a môžeš vidieť, čo sa stalo",
+      "permissions": {
+        "title": "Oprávnenia, ktoré zodpovedajú spôsobu vašej práce",
+        "body": "Každá akcia v systéme, od zobrazenia správy až po zverejnenie zápisu v denníku, môže byť povolená alebo zadržaná. Zlúčte akcie do oprávnení, oprávnenia do rolí a prideľte roly ľuďom. Asistent podlieha rovnakým pravidlám."
+      },
+      "audit": {
+        "title": "Úplný auditný záznam s možnosťou vrátenia späť",
+        "body": "Každá zmena sa zaznamenáva: kto ju vykonal, kedy, ručne alebo cez asistenta, a ako záznam vyzeral pred a potom. Chyby je možné z logu vrátiť späť a zaznamená sa aj vrátenie (undo).",
+        "imageAlt": "Auditný denník: zoznam akcií s osobou, kanálom (manuálny alebo AI asistent), záznamom a tlačidlom Späť."
+      },
+      "plugins": {
+        "title": "Len tie obrazovky, ktoré potrebujete",
+        "body": "Pridajte alebo odstráňte plugin a jeho stránky, widgety dashboardu a možnosti asistenta sa zobrazia alebo zmiznú súčasne. Vaše dáta zostávajú na mieste tak či tak.",
+        "imageAlt": "Stránka pluginov: karta pre každý plugin s jeho stránkami a tlačidlom Pridať alebo Odstrániť."
+      }
+    },
+    "safety": {
+      "title": "Ako sa žiadosť asistentovi stáva zmenou",
+      "steps": [
+        {
+          "title": "Pýtaš sa.",
+          "body": "Vlastnými slovami, jazykom, v ktorom pracujete."
+        },
+        {
+          "title": "Skontroluje to",
+          "body": "Nájde skutočné záznamy a overí zmenu podľa rovnakých pravidiel ako obrazovky."
+        },
+        {
+          "title": "Schvaľujete",
+          "body": "Vidíte akciu, záznam a každú hodnotu, ktorá sa zmení, a vyberiete Schváliť alebo Odmietnuť."
+        },
+        {
+          "title": "Je to na zázname",
+          "body": "Zmena sa vykoná na vaše meno, zaznamená sa a dá sa vrátiť späť."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Plány a zahrnuté pluginy",
+      "title": "Transparentné plány s priloženými pluginmi",
+      "body": "Každý plán zahŕňa základné účtovníctvo, súlad s tureckým GİB, Base AI Assistant a 1-dňový import dát. Začnite s mesačnou bezplatnou skúšobnou verziou.",
+      "perUser": "mesačne (+ DPH) • 1 mesiac bezplatnej skúšobnej doby",
+      "indicative": "Údaje TRY sú ilustratívne pri 1 USD = 38,00 TRY; ročná predplatba poskytuje 12 mesiacov za cenu 10.",
+      "addOn": "Potrebujete ďalší modul (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Pridajte ho za jednotnú sadzbu za používateľa.",
+      "popular": "Najpopulárnejší",
+      "cta": "Začnite 1-mesačnú bezplatnú skúšobnú verziu",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Štartér: Mikro dielňa",
+          "audience": "1–5 používateľov • CNC, laser a dielne",
+          "price": "250 $ / mesiac",
+          "features": [
+            "Core Finance & turecký balík GİB",
+            "Základný AI asistent",
+            "1 plugin podľa výberu (inventár alebo pracovné príkazy)",
+            "Import dát do 1 dňa"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Kategória 1: KOBİ / Job-Shop",
+          "audience": "5–15 používateľov • Výroba založená na objednávke",
+          "price": "490 $ / mesiac",
+          "features": [
+            "Všetko v Starteri",
+            "Zahrnuté: Výroba (kusovník a náklady na šrot)",
+            "Zahrnuté: nákup / obstarávanie",
+            "Zahrnuté: Základný WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Kategória 2: OSB strednej veľkosti",
+          "audience": "15–40 používateľov • Sériové výrobné závody",
+          "price": "1 250 $ / mesiac",
+          "features": [
+            "Všetko v kategórii 1",
+            "Súčasťou balenia: viacriadkový MRP a plný čiarový kód WMS",
+            "Zahrnuté: Predaj a CRM + HR a mzdy (SGK)",
+            "Zahrnuté: 2 500 mesačných AI akčných kreditov",
+            "Oprávnenosť na digitálnu transformáciu KOSGEB"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Kategória 3: Podniky",
+          "audience": "40+ používateľov • Sledovanie viacerých závodov a šarží",
+          "price": "2 600 $ / mesiac",
+          "features": [
+            "Všetky pluginy sú zahrnuté (Projekty a Advanced BI)",
+            "Zahrnuté: Neobmedzený počet AI agentov",
+            "Zahrnuté: Lot/Expirácia a Multi-Plant synchronizácia",
+            "Možnosť vlastného EDI/API a on-premise GPU"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Cestovná mapa",
+      "title": "Čo je tu dnes a čo bude ďalej",
+      "body": "Radšej vám to povieme priamo, než aby ste sa to dozvedeli neskôr.",
+      "today": {
+        "title": "Dostupné dnes",
+        "items": [
+          "Hlavná kniha, pohľadávky a záväzky, viacero spoločností",
+          "Zásoby, nákup, predaj a CRM, výroba",
+          "HR a mzdy, maloobchodný POS, synchronizácia trhu",
+          "AI asistent s tabuľkami, grafmi a schváleniami",
+          "Roly a oprávnenia, auditný záznam s možnosťou vrátenia späť",
+          "Konfigurovateľný dashboard a pluginy"
+        ]
+      },
+      "next": {
+        "title": "Nasleduje",
+        "items": [
+          "Turecké elektronické dokumenty: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge a vyhlásenia KDV",
+          "Migrácia z Logo a Mikro",
+          "Plánovaní AI agenti, ktorí pracujú samostatne",
+          "Riadenie projektov",
+          "Jednotné prihlásenie (Single sign-on)"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Otázky, ktoré ľudia kladú ako prvé",
+      "items": [
+        {
+          "q": "Môže AI zmeniť moje dáta sama?",
+          "a": "Nie. Môže čítať, čo môžete čítať, a pripraviť zmeny, ktoré môžete vykonať, ale každá zmena čaká na schválenie osobou. Schválené zmeny sa vykonávajú pod menom tejto osoby a zapisujú sa do auditného záznamu."
+        },
+        {
+          "q": "Vymýšľa AI čísla?",
+          "a": "Obrázky a grafy systém vypočítava z vašich záznamov, nie z AI, a každá odpoveď zobrazuje tabuľku alebo graf, na ktorom je založená. Stále by ste ju mali brať ako asistenta: skontrolujte tabuľku vedľa odpovede predtým, než na ňu reagujete."
+        },
+        {
+          "q": "Musím použiť každý modul?",
+          "a": "Nie. Každá oblasť je plugin. Začnite s financiami a pridajte zásoby, predaj alebo mzdy, keď ich potrebujete. Odstránenie pluginu skryje jeho obrazovky bez vymazania akýchkoľvek dát."
+        },
+        {
+          "q": "Je pripravený na tureckú e-Faturu a e-Defter?",
+          "a": "Ešte nie. Účtovníctvo sa riadi Tekdüzen Hesap Planı a mzdy podľa tureckých pravidiel, ale priame podávanie elektronických dokumentov s GİB sa stále buduje. Je to prvý bod na cestovnej mape."
+        },
+        {
+          "q": "Môžem napraviť chybu?",
+          "a": "Zvyčajne áno. Vytváranie, úprava a mazanie záznamov sa dajú z auditného záznamu vrátiť späť, rovnako ako kroky ako odoslanie faktúry alebo schválenie žiadosti. Akcie, ktoré presúvajú zásoby alebo peniaze, ako je prijatie tovaru alebo predaj cez POS, sa opravujú vrátením alebo opravným zápisom."
+        },
+        {
+          "q": "Kto čo vidí?",
+          "a": "Rozhodujete vy, krok po kroku. Niekto bez oprávnenia na zobrazenie faktúr ich nemôže vidieť na obrazovkách, v dashboarde, v auditnom zázname ani cez asistenta."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Pozrite sa na to so svojou vlastnou spoločnosťou",
+      "body": "Prihláste sa, aby ste preskúmali systém.",
+      "primary": "Prihlásiť sa"
+    },
+    "footer": {
+      "tagline": "Jeden systém pre celú firmu, s asistentom zabudovaným.",
+      "rights": "Všetky práva vyhradené."
+    },
+    "signup": {
+      "title": "Vytvorte si svoj 1-mesačný bezplatný skúšobný účet",
+      "subtitle": "Všetky pluginy sú odomknuté na 30 dní. Nie je potrebná kreditná karta.",
+      "companyName": "Názov spoločnosti",
+      "username": "Používateľské meno",
+      "email": "E-mail",
+      "password": "Heslo (minimálne 6 znakov)",
+      "plan": "Vybraný plán",
+      "submit": "Vytvoriť účet a začať",
+      "submitting": "Príprava vášho izolovaného pracovného priestoru (15–30 rokov)...",
+      "error": "Nepodarilo sa vytvoriť účet.",
+      "passwordConfirm": "Potvrdiť heslo",
+      "passwordMismatch": "Heslá sa nezhodujú.",
+      "createdTitle": "Váš účet bol vytvorený!",
+      "emailSentNotice": "Potvrdzovací e-mail bol odoslaný na adresu {email}.",
+      "linkNotice": "Môžete kliknúť na potvrdzovací odkaz nižšie a overiť svoj e-mail.",
+      "confirmationLinkLabel": "Odkaz na potvrdenie:",
+      "continueSetup": "Pokračovať v nastavení →"
+    },
+    "migration": {
+      "eyebrow": "Import dát do 1 dňa",
+      "title": "Jednoducho preneste svoje dáta z existujúceho softvéru",
+      "body": "Importujte zákazníkov, dodávateľov, katalógy položiek a účtovnú osnovu z Logo, Netsis, Mikro, SAP Business One alebo Excel/CSV za pár minút – bez mesiacov konzultácií.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Beh / Skákanie / Lietanie)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Nahrajte alebo vložte svoj zoznam",
+          "body": "Exportujte Excel, CSV alebo JSON priamo zo svojho aktuálneho ERP alebo tabuľky."
+        },
+        {
+          "title": "2. Automatické mapovanie polí",
+          "body": "ERPIntel automaticky rozpoznáva stĺpce Logo, Netsis, Mikro a SAP B1 a overuje daňové identifikačné čísla, SKU a jednotky."
+        },
+        {
+          "title": "3. Žite za jeden deň",
+          "body": "Vaši historickí zákazníci, dodávatelia, produkty a účty sú importované čisto, takže váš tím začína v ten istý deň."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Krok {current} z {total}",
+    "nextStep": "Ďalší krok",
+    "back": "Späť",
+    "finishSetup": "Dokončiť nastavenie a spustenie",
+    "errorSaving": "Nepodarilo sa uložiť nastavenie onboardingu.",
+    "step1": {
+      "eyebrow": "Počiatočné nastavenie • Výber pluginu",
+      "title": "Ktoré pluginy by sme mali aktivovať pre vaše podnikanie?",
+      "description": "Základné účtovníctvo, súlad s tureckými GİB a AI asistent sú vždy zahrnuté. Vyberte moduly, ktoré potrebujete nižšie, a kliknite na šípku pre pokračovanie.",
+      "inputPlaceholder": "Vyhľadávajte alebo filtrujte pluginy (napr. výroba, zásoby, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Počiatočné nastavenie • Import dát",
+      "title": "Importujte dáta z vášho existujúceho softvéru",
+      "description": "Vložte riadky alebo nahrajte export z Logo, Netsis, Mikro, SAP Business One alebo Excel/CSV. Môžete tiež preskočiť a importovať neskôr."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventár a WMS",
+        "desc": "Viacskladové zásoby, čiarové kódy a pohyby"
+      },
+      "purchasing": {
+        "title": "Nákup",
+        "desc": "Dodávatelia, objednávky a schválenia"
+      },
+      "sales_crm": {
+        "title": "Predaj & CRM",
+        "desc": "Leady, ponuky a predajné objednávky"
+      },
+      "manufacturing": {
+        "title": "Výroba (MRP)",
+        "desc": "Kusovníky, pracovné objednávky a šrot"
+      },
+      "hr_payroll": {
+        "title": "HR a mzdy",
+        "desc": "Zamestnanci, žiadosti o dovolenku a mzdy SGK"
+      },
+      "pos": {
+        "title": "POS / Maloobchod",
+        "desc": "Pokladňa, zmeny a odolnosť voči offline režimu"
+      },
+      "ecommerce": {
+        "title": "E-commerce",
+        "desc": "Synchronizácia objednávok na trhu a v predajni"
+      },
+      "bi_analytics": {
+        "title": "Pokročilé BI a analytika",
+        "desc": "Vlastné reporty, dashboardy a prognózy"
+      }
+    },
+    "trialBanner": "1-mesačná bezplatná skúšobná verzia • Všetky pluginy odomknuté",
+    "trialHeaderBadge": "Skúška (Končí: {date})"
+  },
+  "settings": {
+    "title": "Prostredia",
+    "subtitle": "Spravujte informácie o profile, heslá a import firemných údajov.",
+    "tabs": {
+      "profile": "Informácie o profile",
+      "billing": "Predplatné a platby",
+      "dataImport": "Import dát"
+    },
+    "profile": {
+      "heading": "Informácie o profile",
+      "subheading": "Aktualizujte svoje meno, e-mailovú adresu a jazyk rozhrania.",
+      "username": "Používateľské meno",
+      "email": "E-mail",
+      "firstName": "Krstné meno",
+      "lastName": "Priezvisko",
+      "language": "Preferovaný jazyk",
+      "trialUntil": "Skúška až do {date}",
+      "saveBtn": "Uložiť profil",
+      "saved": "Profil aktualizovaný.",
+      "saveError": "Nepodarilo sa aktualizovať profil."
+    },
+    "password": {
+      "heading": "Zmeniť heslo",
+      "subheading": "Ak nechcete meniť heslo, nechajte prázdne.",
+      "current": "Aktuálne heslo",
+      "new": "Nové heslo",
+      "confirm": "Potvrdiť nové heslo",
+      "required": "Prosím, zadajte svoje aktuálne a nové heslo.",
+      "mismatch": "Nové heslá sa nezhodujú.",
+      "tooShort": "Nové heslo musí mať aspoň 6 znakov.",
+      "saveBtn": "Aktualizovať heslo",
+      "saved": "Heslo aktualizované.",
+      "saveError": "Nepodarilo sa aktualizovať heslo."
+    },
+    "billing": {
+      "currentHeading": "Aktuálne predplatné",
+      "activePlanLabel": "Aktívny plán",
+      "renewsOn": "Koniec obdobia: {date}",
+      "cancelBtn": "Zrušiť predplatné",
+      "cancelSuccess": "Predplatné zrušené.",
+      "checkoutHeading": "Vyberte Plánovať a plaťte pomocou pádla",
+      "checkoutSubheading": "Vyberte mesačnú alebo ročnú fakturáciu (20 % zľava na ročné plány).",
+      "monthly": "Mesačne",
+      "annualDiscount": "Ročný (20 % zľava)",
+      "perMonth": "/ mesiac",
+      "perYear": "/ rok",
+      "paddleTitle": "Pokladňa s bezpečnou pokladňou na pádlo",
+      "paddleDesc": "Karta, Apple Pay, Google Pay a automatizovaná daňová faktúra sú bezpečne spravované Paddle.",
+      "totalLabel": "Celkom",
+      "payBtn": "Plaťte pomocou pádla a aktivujte",
+      "alreadyActiveBtn": "Aktuálny aktívny plán",
+      "processing": "Spracovanie...",
+      "paymentSuccess": "Platba bola úspešná a vaše predplatné je teraz aktívne.",
+      "paymentError": "Platba nebola dokončená.",
+      "historyHeading": "História platieb",
+      "noHistory": "Zatiaľ neboli zaznamenané žiadne platby.",
+      "colDate": "Dátum",
+      "colPlan": "Plán",
+      "colAmount": "Výška",
+      "colCard": "Karta",
+      "colRef": "Referencie",
+      "colStatus": "Stav"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Import dát (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importujte svoje existujúce ERP alebo Excel/CSV záznamy (Zákazníci/Dodávatelia, Položky, Účtovný plán) do ERPIntelu za jeden deň.",
+    "dataTypeLabel": "Typ údajov:",
+    "types": {
+      "auto": "Automatická detekcia",
+      "parties": "Zákazníci / dodávatelia (strany)",
+      "items": "Položky / Produkty",
+      "accounts": "účtovný rozvrh"
+    },
+    "loadSample": "Vyskúšajte so vzorkovými údajmi",
+    "pastePlaceholder": "Vložte sem exportované riadky CSV, bodkočiarkami, tabulátormi alebo JSON (s hlavičkami stĺpcov v prvom riadku). \nPríklad: \nMeno, daňové identifikačné číslo, telefón, e-mail\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Súbor / Vloženie textu",
+      "database": "Priame pripojenie k databáze"
+    },
+    "db": {
+      "urlLabel": "URL pripojenia k databáze (voliteľné, ak je nižšie vyplnený hostiteľ/používateľ)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Typ databázy",
+      "hostLabel": "Moderátor",
+      "portLabel": "Prístav",
+      "nameLabel": "Názov databázy",
+      "userLabel": "Používateľské meno",
+      "passwordLabel": "Heslo",
+      "tableLabel": "Názov tabuľky (napr. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Alebo iba na čítanie SELECT dotaz (voliteľné)",
+      "queryPlaceholder": "VYBERTE KÓD, DEFINITION_, TAXNR, TELNRS1, EMAILADDR Z LG_001_CLCARD",
+      "fetchImportBtn": "Pripojenie a import celej databázy",
+      "wholeDbHint": "Všetky tabuľky v pripojenej databáze (zákazníci, položky, účty) budú automaticky objavené a importované.",
+      "missingTarget": "Prosím, uveďte URL databázy alebo údaje o pripojení k hostiteľovi."
+    },
+    "uploadFile": "2. Vyberte súbor Excel / CSV / JSON zo svojho počítača",
+    "importBtn": "Importovať údaje",
+    "importing": "Importujem...",
+    "successSummary": "{type} import dokončený: {created} vytvorený, {updated} aktualizovaný, {skipped} preskočený.",
+    "errors": {
+      "emptyInput": "Prosím, vložte údaje alebo vyberte súbor na import.",
+      "failed": "Import dát zlyhal."
+    },
+    "sourceQuestion": "1. V akom softvéri sú vaše záznamy momentálne?",
+    "loadSampleHint": "Vyplní hotový vzorkový export pre vybraný softvér, aby ste mohli otestovať import",
+    "orPasteHint": "— alebo vložte svoj zoznam zákazníkov/položiek priamo do poľa nižšie —",
+    "expectedFieldsLabel": "Podporované polia (stĺpce):",
+    "fields": {
+      "partyName": "Názov spoločnosti / strany",
+      "partyType": "Typ (Zákazník / Dodávateľ)",
+      "taxId": "Daňové identifikačné číslo (VKN / TCKN)",
+      "phone": "Telefón",
+      "email": "E-mail",
+      "sku": "SKU / Kód položky",
+      "itemName": "Názov položky",
+      "unit": "Jednotka (ks, kg...)",
+      "accountCode": "Kód účtu",
+      "accountName": "Názov účtu",
+      "accountType": "Typ účtu"
+    }
+  },
+  "legal": {
+    "backHome": "Späť domov",
+    "lastUpdated": "Naposledy aktualizované: 30. november 2026",
+    "footer": {
+      "product": "Produkt",
+      "legal": "Právne a fakturačné oddelenie",
+      "contact": "Kontakt",
+      "privacy": "Zásady ochrany osobných údajov & KVKK",
+      "terms": "Podmienky používania",
+      "payment": "Platobné a fakturačné podmienky"
+    },
+    "privacy": {
+      "title": "Zásady ochrany súkromia a oznámenie KVKK",
+      "sections": [
+        {
+          "heading": "1. Izolácia dát a správca",
+          "body": "ERPIntel (https://erpintel.net) izoluje finančné, zásobové, výrobné a personálne záznamy každého zákazníka do vyhradenej PostgreSQL schémy (schéma podľa nájomcu), v súlade s tureckým zákonom KVKK č. 6698."
+        },
+        {
+          "heading": "2. Ochrana osobných údajov AI a obchodných tajomstiev",
+          "body": "AI asistent rešpektuje oprávnenia na úrovni riadkov a rolí a vyžaduje potvrdenie pre zmeny akcií. Zákazníci kategórie 3 Enterprise môžu nasadiť na izolovanom single-tenant VPC alebo on-premise GPU serveri, aby proprietárne kusovníky a ceny nikdy neopustili ich sieť."
+        },
+        {
+          "heading": "3. Uchovávanie a vaše práva",
+          "body": "Vaše údaje zostávajú počas celého vášho predplatného šifrované. Pre žiadosti o prístup, export alebo vymazanie podľa článku 11 KVKK kontaktujte podporu[[PH0]erpintel.net alebo +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Podmienky používania",
+      "sections": [
+        {
+          "heading": "1. Rozsah služieb a 30-dňová bezplatná skúšobná doba",
+          "body": "ERPIntel poskytuje cloudové SaaS a podnikové ERP služby. Každý novo registrovaný pracovný priestor dostane 30-dňovú bezplatnú skúšobnú verziu so všetkými odomknutými pluginmi."
+        },
+        {
+          "heading": "2. Bezpečnosť a súlad s účtami",
+          "body": "Zákazníci sú zodpovední za bezpečnosť používateľských prihlasovacích údajov a presnosť zákonných podaní (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel vedie nemenný auditný záznam systémových a AI akcií."
+        },
+        {
+          "heading": "3. Vlastníctvo a rozhodné právo",
+          "body": "ERPIntel si ponecháva duševné vlastníctvo v softvéri platformy; vy si ponechávate 100 % vlastníctvo všetkých obchodných údajov, ktoré nahrávate alebo importujete. Tieto podmienky sa riadia zákonmi Tureckej republiky."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Podmienky platby, predplatného a vrátenia peňazí",
+      "sections": [
+        {
+          "heading": "1. Cenotvorba, mena a fakturácia",
+          "body": "Plány ERPIntel sú ukotvené v USD a fakturované v tureckých lírach (TRY) za predajný kurz TCMB k dátumu faktúry (ceny nezahŕňajú DPH/KDV). Starter (250 $/mesiac) a kategória 1 (490 $/mesiac) zahŕňajú samoobslužné nastavenie za 0 TL."
+        },
+        {
+          "heading": "2. Ročné predplatby a doplnkové pluginy",
+          "body": "Ročná predplatba ponúka 12 mesiacov za cenu 10 (úspora 16,7 %). Voliteľné pluginy (CRM, HR/SGK, POS, E-Commerce, Advanced BI) je možné pridať za pevný mesačný poplatok za používateľa."
+        },
+        {
+          "heading": "3. Zrušenie a vrátenie peňazí",
+          "body": "Mesačné plány je možné zrušiť kedykoľvek pred ďalším fakturačným obdobím. Počas 30-dňovej bezplatnej skúšobnej doby sa neúčtujú žiadne poplatky. Poplatky za asistované onboarding alebo nastavenie podnikovej GPU sú dohodnuté vopred."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Kontakt a živá ukážka",
+      "subtitle": "V prípade otázok týkajúcich sa ERPIntel, jednodňovej migrácie dát alebo výrobných nasadení oprávnených na KOSGEB sa obráťte priamo.",
+      "ownerLabel": "Kontakt",
+      "phoneLabel": "Telefón",
+      "emailLabel": "E-mail",
+      "form": {
+        "name": "Celé meno",
+        "company": "Názov spoločnosti",
+        "phone": "Telefón",
+        "email": "E-mail",
+        "message": "Vaša správa / Požiadavky",
+        "submit": "Odoslať správu",
+        "sent": "Ďakujeme! Vaša správa bola prijatá a čoskoro vás budeme kontaktovať."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Potvrdzovací žetón chýba.",
+      "invalid": "Potvrdzovací odkaz je neplatný alebo vypršal.",
+      "successTitle": "Email potvrdený",
+      "successBody": "Váš účet {company} ({username}) je overený. Vaša mesačná bezplatná skúšobná doba je aktívna.",
+      "continueSetup": "Pokračovať v nastavení →",
+      "errorTitle": "Potvrdenie zlyhalo"
+    }
+  },
+  "table": {
+    "noViews": "Zatiaľ žiadne uložené zobrazenia.",
+    "updateView": "Aktualizovať aktuálny pohľad",
+    "shared": "Verejné (zdieľané)",
+    "newView": "+ Uložiť ako nový pohľad",
+    "viewName": "Zobraziť názov",
+    "filter": "Filter...",
+    "columns": "Stĺpce",
+    "views": "Názory",
+    "sharedTag": "(zdieľané)",
+    "personalTag": "(osobné)",
+    "allColumns": "Všetky stĺpce"
+  },
+  "plugins": {
+    "title": "Pluginy",
+    "subtitle": "Každá stránka v ľavom menu pochádza z pluginu. Pridajte tie, ktoré vaša spoločnosť používa, odstráňte tie, ktoré nepoužíva, a vyberte, ktoré widgety sa zobrazia na vašom dashboarde.",
+    "system": "Systém",
+    "tabs": {
+      "plugins": "Pluginy",
+      "widgets": "Widgety dashboardu"
+    },
+    "readOnly": "Pluginy môže pridávať alebo odstraňovať iba administrátor. Stále si môžete usporiadať vlastné widgety dashboardu.",
+    "search": "Vyhľadávacie pluginy",
+    "filters": {
+      "all": "Všetky",
+      "installed": "Nainštalované",
+      "available": "Nie je nainštalované"
+    },
+    "noMatches": "Nič nezodpovedá tvojmu hľadaniu.",
+    "sections": {
+      "core": "Jadro",
+      "packages": "Balíky"
+    },
+    "status": {
+      "installed": "Nainštalované",
+      "notInstalled": "Nie je nainštalované",
+      "notLicensed": "Nie je vo vašom predplatnom"
+    },
+    "widgetCount": "Žiadne widgety dashboardu | {count} widget dashboardu | {count} widgety dashboardu",
+    "actions": {
+      "add": "Pridať",
+      "remove": "Odstrániť"
+    },
+    "removeNote": "Odstránenie pluginu skryje jeho stránky a widgety dashboardu pre všetkých vo vašej spoločnosti. Žiadne dáta sa nevymažú a ich opätovné pridanie všetko obnoví v pôvodnom stave.",
+    "errors": {
+      "toggle": "Plugin sa nepodarilo zmeniť. Skúste to znova.",
+      "layout": "Rozloženie vášho dashboardu sa nepodarilo uložiť. Skúste to znova."
+    },
+    "widgets": {
+      "intro": "Tieto nastavenia sú len vaše. Potiahnite pre zmenu poradia alebo použite šípky. Widgety sú ponúkané iba pre nainštalované pluginy.",
+      "saving": "Šetriť...",
+      "saved": "Všetky uložené zmeny",
+      "reset": "Obnoviť na predvolené hodnoty",
+      "viewPanel": "Zobraziť dashboard",
+      "onPanel": "Na vašom dashboarde",
+      "panelEmpty": "Na vašom dashboarde zatiaľ nič. Pridajte widgety zo zoznamu nižšie.",
+      "size": "Šírka widgetu",
+      "sizes": {
+        "sm": "Malé: štvrtina radu",
+        "md": "Stredná: polovica radu",
+        "lg": "Veľký: celý rad"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Posuň sa vyššie",
+      "moveDown": "Posuň sa nižšie",
+      "remove": "Odstrániť z panela",
+      "available": "K dispozícii na pridanie",
+      "search": "Vyhľadávacie widgety",
+      "allAdded": "Každý widget je už na vašom paneli.",
+      "pluginRemoved": "Plugin nebol nainštalovaný"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Spoločnosti",
+        "description": "Spravujte právnické osoby, ktoré vedú vlastné účtovníctvo pod vaším účtom."
+      },
+      "general_ledger": {
+        "name": "Hlavná kniha",
+        "description": "Účtovná osnova, účtovné zápisy a skúšobná bilancia."
+      },
+      "receivables_payables": {
+        "name": "Pohľadávky a záväzky",
+        "description": "Zákazníci a dodávatelia, predajné faktúry, účty dodávateľov, platby a starnutie."
+      },
+      "item_catalog": {
+        "name": "Katalóg položiek",
+        "description": "Produkty a služby, ktoré kupujete, skladujete, vyrábate a predávate."
+      },
+      "inventory": {
+        "name": "Inventár",
+        "description": "Sklady a úrovne zásob, aktualizované každým dokladom, vyzdvihnutím a odovzdaním."
+      },
+      "purchasing": {
+        "name": "Nákup",
+        "description": "Objednávky so schválením a prevzatím tovaru na sklade."
+      },
+      "sales_crm": {
+        "name": "Predaj & CRM",
+        "description": "Leady od prvého kontaktu po získané a predajné objednávky až po realizáciu."
+      },
+      "manufacturing": {
+        "name": "Výroba",
+        "description": "Kusovníky a pracovné príkazy, ktoré spotrebúvajú komponenty a vyrábajú zásoby."
+      },
+      "hr_payroll": {
+        "name": "HR a mzdy",
+        "description": "Záznamy o zamestnancoch, žiadosti o dovolenku a mesačné výplaty."
+      },
+      "pos": {
+        "name": "Maloobchod (POS)",
+        "description": "Pokladňa, smeny s dennými správami, vrátenia tovaru a nastavenie obchodu a pokladne."
+      },
+      "ecommerce": {
+        "name": "E-commerce",
+        "description": "Prepojte trhy na získavanie objednávok a dosahovanie úrovne zásob."
+      },
+      "bi_analytics": {
+        "name": "Pokročilé BI",
+        "description": "Vytvárajte si vlastné reporty a dashboardy z rovnakých údajov, aké používa zvyšok aplikácie."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI asistent",
+    "intro": "Pýtajte sa na čokoľvek, čo by ste inak vyhľadali alebo preklikli. Môžem ukázať záznamy ako tabuľky, nakresliť grafy a pripraviť zmeny na schválenie. Môžem urobiť presne to, čo máte povolenie.",
+    "newChat": "Nová konverzácia",
+    "noConversations": "Zatiaľ žiadne rozhovory.",
+    "delete": "Vymazať konverzáciu",
+    "confirmDelete": "Kliknite znova pre vymazanie",
+    "placeholder": "Opýtajte sa otázku alebo opíšte, čo chcete urobiť...",
+    "send": "Odoslať",
+    "thinking": "Pracujem na tom...",
+    "sources": "Zdroje:",
+    "footnote": "Nič sa nemení, kým to neschválite. Všetko, čo schválite, je zaznamenané v auditnom denníku.",
+    "errors": {
+      "send": "Niečo sa pokazilo a vaša správa nebola zodpovedaná. Skúste to znova.",
+      "resolve": "Toto sa nepodarilo dokončiť. Skúste to znova."
+    },
+    "values": {
+      "yes": "Áno",
+      "no": "Nie",
+      "items": "Žiadne položky | {count} položka | {count} položky",
+      "count": "Gróf"
+    },
+    "series": {
+      "monthly_revenue": "Mesačné príjmy",
+      "revenue_by_customer": "Príjmy podľa zákazníka",
+      "spend_by_vendor": "Výdavky podľa dodávateľa"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Čakáme na vaše schválenie",
+        "executed": "Hotovo",
+        "failed": "Schválené, ale nebolo možné to uskutočniť",
+        "rejected": "Zamietnuté"
+      },
+      "approve": "Schváliť",
+      "reject": "Odmietnuť",
+      "nothingYet": "Zatiaľ sa nič nezmenilo.",
+      "noPermission": "Nemáš povolenie to schváliť. Niekto, kto má, to môže schváliť.",
+      "failedBecause": "Nič sa nezmenilo. Dôvod:",
+      "doneBy": "Vykonané {user}.",
+      "seeAudit": "Pozrite si to v auditnom denníku"
+    },
+    "examples": {
+      "overdue": "Ktoré faktúry zákazníkov sú oneskorené?",
+      "cash": "Aký je náš hotovostný a bankový zostatok?",
+      "topCustomers": "Zobraziť našich najlepších zákazníkov podľa fakturovanej sumy v grafe",
+      "accounts": "Koľko účtov máme každého typu? Nakreslite graf",
+      "newItem": "Pridajte novú položku do katalógu",
+      "newInvoice": "Vytvorte faktúru pre zákazníka",
+      "lowStock": "Ktoré položky sú už na sklade?",
+      "leave": "Zobraziť žiadosti o dovolenku čakajúce na rozhodnutie"
+    },
+    "progress": {
+      "describe": "Kontrola, ako sú {resource} štruktúrované",
+      "query": "Hľadanie hore {resource}",
+      "record": "Otváranie záznamu v {resource}",
+      "summarize": "Zhrnutie {resource}",
+      "propose": "Príprava návrhu: {action}",
+      "metric": "Výpočet {name}",
+      "series": "Vytváranie grafu: {name}",
+      "reading": "Čítanie výsledkov"
+    }
+  }
+}

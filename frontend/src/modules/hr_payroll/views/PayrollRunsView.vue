@@ -3,6 +3,7 @@ import { computed, onMounted, reactive, ref } from 'vue'
 
 import PageInsights from '@/core/dashboard/PageInsights.vue'
 import { useHrPayrollStore } from '@/modules/hr_payroll/stores/hrPayroll'
+import AppModal from '@/shared/components/AppModal.vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
@@ -15,6 +16,7 @@ onMounted(() => {
 })
 
 const now = new Date()
+const showCreateModal = ref(false)
 const form = reactive({
   period_year: now.getFullYear(),
   period_month: now.getMonth() + 1,
@@ -26,6 +28,7 @@ async function submit() {
   error.value = ''
   try {
     await hrPayroll.createPayrollRun(form.period_year, form.period_month)
+    showCreateModal.value = false
   } catch (e: any) {
     error.value = e?.response?.data?.detail ?? t('payroll.errors.create')
   }
@@ -56,16 +59,39 @@ const statusLabels = computed<Record<string, string>>(() => ({
 
 <template>
   <section class="p-8">
-    <h1 class="text-xl font-semibold text-neutral-900 dark:text-neutral-100">{{ t('payroll.title') }}</h1>
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <h1 class="text-xl font-semibold text-neutral-900 dark:text-neutral-100">{{ t('payroll.title') }}</h1>
+      <button
+        type="button"
+        class="rounded-lg bg-blue-600 px-3.5 py-2 text-sm font-medium text-white hover:bg-blue-700"
+        @click="showCreateModal = true"
+      >
+        + {{ t('payroll.create') }}
+      </button>
+    </div>
     <PageInsights screen-key="payroll-runs" :widgets="['payroll_cost_trend','payroll_breakdown']" :follow="hrPayroll.payrollRuns" />
 
-    <form class="mt-4 flex max-w-md items-end gap-2 rounded border border-neutral-200 p-4 dark:border-neutral-800" @submit.prevent="submit">
-      <input v-model.number="form.period_year" type="number" :placeholder="t('payroll.year')" class="w-24 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-      <input v-model.number="form.period_month" type="number" min="1" max="12" :placeholder="t('payroll.month')" class="w-20 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-      <button type="submit" class="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">{{ t('payroll.create') }}</button>
-    </form>
-
     <p v-if="error" class="mt-2 text-sm text-red-600">{{ error }}</p>
+
+    <AppModal v-if="showCreateModal" :title="t('payroll.create')" @close="showCreateModal = false">
+      <form class="space-y-3" @submit.prevent="submit">
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('payroll.year') }}</label>
+            <input v-model.number="form.period_year" type="number" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('payroll.month') }}</label>
+            <input v-model.number="form.period_month" type="number" min="1" max="12" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+        </div>
+        <p v-if="error" class="text-sm text-red-600">{{ error }}</p>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" class="rounded border border-neutral-300 px-3 py-1.5 text-sm dark:border-neutral-700" @click="showCreateModal = false">{{ t('common.cancel') }}</button>
+          <button type="submit" class="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">{{ t('payroll.create') }}</button>
+        </div>
+      </form>
+    </AppModal>
 
     <div class="mt-6 max-w-4xl space-y-3">
       <div v-for="run in hrPayroll.payrollRuns" :key="run.id" class="rounded border border-neutral-200 p-3 text-sm dark:border-neutral-800">

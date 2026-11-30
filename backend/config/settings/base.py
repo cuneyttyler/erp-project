@@ -22,6 +22,15 @@ SECRET_KEY = env("DJANGO_SECRET_KEY", default="dev-insecure-secret-key-change-me
 DEBUG = env.bool("DJANGO_DEBUG", default=False)
 ALLOWED_HOSTS = env.list("DJANGO_ALLOWED_HOSTS", default=["localhost", ".localhost", "127.0.0.1"])
 
+ERPINTEL_SMTP_HOST = env("ERPINTEL_SMTP_HOST", default="smtp.cloudflare.com")
+ERPINTEL_SMTP_PORT = env.int("ERPINTEL_SMTP_PORT", default=587)
+ERPINTEL_SMTP_USER = env("ERPINTEL_SMTP_USER", default="support@erpintel.net")
+ERPINTEL_SMTP_PASS = env("ERPINTEL_SMTP_PASS", default="")
+
+PADDLE_API_KEY = env("PADDLE_API_KEY", default="")
+PADDLE_WEBHOOK_SECRET = env("PADDLE_WEBHOOK_SECRET", default="")
+PADDLE_BASE_URL = env("PADDLE_BASE_URL", default="https://api.paddle.com")
+
 # --------------------------------------------------------------------------
 # Multi-tenancy (django-tenants) — technical.md §3, §4
 # --------------------------------------------------------------------------
@@ -70,6 +79,7 @@ DATABASE_ROUTERS = ("django_tenants.routers.TenantSyncRouter",)
 MIDDLEWARE = [
     # Must run first: resolves the request's tenant schema before anything else.
     "django_tenants.middleware.main.TenantMainMiddleware",
+    "apps.tenants.middleware.SingleUrlTenantMiddleware",
     "corsheaders.middleware.CorsMiddleware",
     "django.middleware.security.SecurityMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
@@ -79,6 +89,7 @@ MIDDLEWARE = [
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "apps.tenants.middleware.SubscriptionGateMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
@@ -214,7 +225,13 @@ CSRF_TRUSTED_ORIGINS = env.list(
 AI_LLM_PROVIDER = env("AI_LLM_PROVIDER", default="mistral").strip().lower()
 MISTRAL_API_KEY = env("MISTRAL_API_KEY", default="")
 ANTHROPIC_API_KEY = env("ANTHROPIC_API_KEY", default="")
-AI_LLM_API_KEY = ANTHROPIC_API_KEY if AI_LLM_PROVIDER == "anthropic" else MISTRAL_API_KEY
+OPENROUTER_API_KEY = env("OPENROUTER_API_KEY", default="")
+_PROVIDER_API_KEYS = {
+    "anthropic": ANTHROPIC_API_KEY,
+    "openrouter": OPENROUTER_API_KEY,
+    "mistral": MISTRAL_API_KEY,
+}
+AI_LLM_API_KEY = _PROVIDER_API_KEYS.get(AI_LLM_PROVIDER, MISTRAL_API_KEY)
 # Blank picks the provider's default (llm_gateway.model_name()).
 AI_LLM_MODEL = env("AI_LLM_MODEL", default="")
 

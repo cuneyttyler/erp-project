@@ -125,6 +125,13 @@ export const useARAPStore = defineStore('arap', () => {
     return data
   }
 
+  async function updateInvoice(id: number, payload: { due_date?: string; memo?: string }) {
+    const { data } = await apiClient.patch<FinancialDocument>(`core/invoices/${id}/`, payload)
+    const idx = invoices.value.findIndex((d) => d.id === id)
+    if (idx !== -1) invoices.value[idx] = data
+    return data
+  }
+
   async function payInvoice(id: number, amount: string, date: string) {
     await apiClient.post('core/payments/', { invoice: id, amount, date })
     const { data } = await apiClient.get<FinancialDocument>(`core/invoices/${id}/`)
@@ -164,6 +171,13 @@ export const useARAPStore = defineStore('arap', () => {
     return data
   }
 
+  async function updateBill(id: number, payload: { due_date?: string; memo?: string }) {
+    const { data } = await apiClient.patch<FinancialDocument>(`core/bills/${id}/`, payload)
+    const idx = bills.value.findIndex((d) => d.id === id)
+    if (idx !== -1) bills.value[idx] = data
+    return data
+  }
+
   async function payBill(id: number, amount: string, date: string) {
     await apiClient.post('core/payments/', { bill: id, amount, date })
     const { data } = await apiClient.get<FinancialDocument>(`core/bills/${id}/`)
@@ -196,10 +210,12 @@ export const useARAPStore = defineStore('arap', () => {
     fetchInvoices,
     createInvoice,
     sendInvoice,
+    updateInvoice,
     payInvoice,
     fetchBills,
     createBill,
     sendBill,
+    updateBill,
     payBill,
     fetchARAging,
     fetchAPAging,

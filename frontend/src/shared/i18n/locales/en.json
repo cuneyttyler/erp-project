@@ -5,6 +5,7 @@
   "nav": {
     "dashboard": "Dashboard",
     "plugins": "Plugins",
+    "settings": "Settings",
     "entities": "Entities",
     "accounts": "Chart of Accounts",
     "journalEntries": "Journal Entries",
@@ -1001,13 +1002,14 @@
       "plans": "Plans",
       "roadmap": "Roadmap",
       "faq": "FAQ",
-      "signIn": "Sign in"
+      "signIn": "Sign in",
+      "signUp": "Sign Up"
     },
     "hero": {
       "eyebrow": "ERP for small and mid-sized companies",
       "title": "Run the whole company from one place, and just ask for what you need.",
       "body": "ERPIntel brings finance, stock, purchasing, sales, production, HR and retail into one system. An AI assistant is built into all of it: it looks things up, draws the chart, and prepares the work for you to approve.",
-      "primary": "Sign in",
+      "primary": "Start 1-Month Free Trial",
       "secondary": "See plans",
       "imageAlt": "The ERPIntel dashboard: cash, revenue, receivables and payables as figures, a revenue and expenses chart, and a list of items needing attention.",
       "imageNote": "Screens on this page show sample data."
@@ -1151,56 +1153,62 @@
       ]
     },
     "plans": {
-      "eyebrow": "Plans",
-      "title": "Public prices, proportional to your size",
-      "body": "Every plan includes the core system and the AI assistant. Plugins are added per user, so a small team pays a small price.",
-      "perUser": "per user / month",
-      "indicative": "Prices are indicative and may change before general availability.",
-      "addOn": "Need a plugin your plan doesn't include? Add it for a flat per-user fee.",
-      "popular": "Most chosen",
+      "eyebrow": "Plans & Included Plugins",
+      "title": "Transparent plans with included plugins",
+      "body": "Every plan includes Core Accounting, Turkish GİB compliance, Base AI Assistant, and 1-Day Data Import. Start with a 1-month free trial.",
+      "perUser": "per month (+ VAT) • 1-month free trial",
+      "indicative": "TRY figures are illustrative at 1 USD = 38.00 TRY; annual prepayment gives 12 months for the price of 10.",
+      "addOn": "Need an extra module (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Add it at a flat per-user rate.",
+      "popular": "Most popular",
+      "cta": "Start 1-Month Free Trial",
       "tiers": [
         {
-          "name": "Starter",
-          "audience": "1–15 people, a first ERP",
-          "price": "$15–25",
+          "key": "starter",
+          "name": "Starter: Micro Workshop",
+          "audience": "1–5 users • CNC, laser & job-shops",
+          "price": "$250 / mo",
           "features": [
-            "Core finance, receivables and payables",
-            "One plugin of your choice",
-            "AI assistant for questions and reports",
-            "Roles, permissions and audit log"
+            "Core Finance & Turkish GİB Pack",
+            "Base AI Assistant",
+            "1 Plugin of Choice (Inventory or Work Orders)",
+            "1-Day Data Import"
           ]
         },
         {
-          "name": "Growth",
-          "audience": "15–75 people",
-          "price": "$35–50",
+          "key": "growth",
+          "name": "Category 1: KOBİ / Job-Shop",
+          "audience": "5–15 users • Order-based manufacturing",
+          "price": "$490 / mo",
           "features": [
             "Everything in Starter",
-            "Up to four plugins",
-            "AI assistant that prepares changes, with a monthly allowance"
+            "Included: Manufacturing (BOM & Scrap Costing)",
+            "Included: Purchasing / Procurement",
+            "Included: Basic WMS"
           ]
         },
         {
-          "name": "Professional",
-          "audience": "75–250 people",
-          "price": "$60–90",
+          "key": "professional",
+          "name": "Category 2: OSB Mid-Sized",
+          "audience": "15–40 users • Series production plants",
+          "price": "$1,250 / mo",
           "features": [
-            "Everything in Growth",
-            "Every plugin",
-            "A larger AI allowance",
-            "Advanced reports and BI",
-            "Multi-company consolidation"
+            "Everything in Category 1",
+            "Included: Multi-Line MRP & Full Barcode WMS",
+            "Included: Sales & CRM + HR & Payroll (SGK)",
+            "Included: 2,500 Monthly AI Action Credits",
+            "KOSGEB Digital Transformation eligible"
           ]
         },
         {
-          "name": "Enterprise",
-          "audience": "250+ people, several companies",
-          "price": "Custom",
+          "key": "enterprise",
+          "name": "Category 3: Enterprise",
+          "audience": "40+ users • Multi-plant & lot tracking",
+          "price": "$2,600 / mo",
           "features": [
-            "Everything in Professional",
-            "Automated AI agents",
-            "Dedicated support",
-            "Private deployment option"
+            "All Plugins Included (Projects & Advanced BI)",
+            "Included: Unlimited AI Agents",
+            "Included: Lot/Expiry & Multi-Plant Sync",
+            "Custom EDI/API & On-Premise GPU Option"
           ]
         }
       ]
@@ -1269,6 +1277,51 @@
     "footer": {
       "tagline": "One system for the whole company, with an assistant built in.",
       "rights": "All rights reserved."
+    },
+    "signup": {
+      "title": "Create Your 1-Month Free Trial Account",
+      "subtitle": "All plugins are unlocked for 30 days. No credit card required.",
+      "companyName": "Company Name",
+      "username": "Username",
+      "email": "Email",
+      "password": "Password (min 6 chars)",
+      "plan": "Selected Plan",
+      "submit": "Create Account & Start",
+      "submitting": "Preparing your isolated workspace (15–30s)...",
+      "error": "Could not create account.",
+      "passwordConfirm": "Confirm Password",
+      "passwordMismatch": "Passwords do not match.",
+      "createdTitle": "Your account has been created!",
+      "emailSentNotice": "A confirmation email has been sent to {email}.",
+      "linkNotice": "You can click the confirmation link below to verify your email.",
+      "confirmationLinkLabel": "Confirmation Link:",
+      "continueSetup": "Continue to Setup →"
+    },
+    "migration": {
+      "eyebrow": "1-Day Data Import",
+      "title": "Easily bring your data from your existing software",
+      "body": "Import customers, vendors, item catalogs, and chart of accounts from Logo, Netsis, Mikro, SAP Business One, or Excel/CSV in minutes—without months of consulting.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Run / Jump / Fly)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Upload or Paste Your List",
+          "body": "Drop an Excel, CSV, or JSON export directly from your current ERP or spreadsheet."
+        },
+        {
+          "title": "2. Automatic Field Mapping",
+          "body": "ERPIntel automatically recognizes Logo, Netsis, Mikro, and SAP B1 columns and validates tax IDs, SKUs, and units."
+        },
+        {
+          "title": "3. Live in One Day",
+          "body": "Your historical customers, suppliers, products, and accounts are imported cleanly so your team starts the same day."
+        }
+      ]
     }
   },
   "header": {
@@ -1338,13 +1391,31 @@
     "selectTill": "Select a till",
     "ordered": "Ordered",
     "remaining": "Remaining",
-    "confirm": "Confirm"
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "addNew": "Add New",
+    "cancel": "Cancel",
+    "amount": "Amount"
   },
   "login": {
-    "invalid": "Incorrect username or password.",
-    "username": "Username",
+    "invalid": "Incorrect username/email or password.",
+    "username": "Username or Email",
     "submit": "Sign in",
-    "password": "Password"
+    "password": "Password",
+    "forgotLink": "Forgot password?",
+    "forgotTitle": "Reset your password",
+    "forgotSubtitle": "Enter your username or email address and we will send you a password reset link.",
+    "forgotSubmit": "Send Reset Link",
+    "forgotSent": "If an active account with an email matches, a password reset link has been sent.",
+    "backToLogin": "Back to Sign in",
+    "resetTitle": "Set a new password",
+    "resetNewPassword": "New Password",
+    "resetConfirmPassword": "Confirm New Password",
+    "resetSubmit": "Update Password",
+    "resetMismatch": "Passwords do not match.",
+    "resetTooShort": "Password must be at least 6 characters.",
+    "resetSuccess": "Your password has been updated. You can now sign in.",
+    "resetInvalid": "This reset link is invalid or expired."
   },
   "table": {
     "noViews": "No saved views yet.",
@@ -1356,7 +1427,8 @@
     "columns": "Columns",
     "views": "Views",
     "sharedTag": "(shared)",
-    "personalTag": "(personal)"
+    "personalTag": "(personal)",
+    "allColumns": "All Columns"
   },
   "aging": {
     "title": "Aging Report",
@@ -1654,5 +1726,268 @@
     "shipNow": "Ship now",
     "shipped": "Shipped",
     "ship": "Ship"
+  },
+  "setup": {
+    "stepCounter": "Step {current} of {total}",
+    "nextStep": "Next Step",
+    "back": "Back",
+    "finishSetup": "Finish Setup & Launch",
+    "errorSaving": "Could not save onboarding setup.",
+    "step1": {
+      "eyebrow": "Initial Setup • Plugin Selection",
+      "title": "Which plugins should we activate for your business?",
+      "description": "Core accounting, Turkish GİB compliance, and the AI Assistant are always included. Select the modules you need below and click the arrow to continue.",
+      "inputPlaceholder": "Search or filter plugins (e.g. Manufacturing, Inventory, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Initial Setup • Data Import",
+      "title": "Import data from your existing software",
+      "description": "Paste rows or upload an export from Logo, Netsis, Mikro, SAP Business One, or Excel/CSV. You can also skip and import later."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventory & WMS",
+        "desc": "Multi-warehouse stock, barcode and moves"
+      },
+      "purchasing": {
+        "title": "Purchasing",
+        "desc": "Vendors, purchase orders and approvals"
+      },
+      "sales_crm": {
+        "title": "Sales & CRM",
+        "desc": "Leads, quotes and sales orders"
+      },
+      "manufacturing": {
+        "title": "Manufacturing (MRP)",
+        "desc": "Bills of materials, work orders and scrap"
+      },
+      "hr_payroll": {
+        "title": "HR & Payroll",
+        "desc": "Employees, leave requests and SGK payroll"
+      },
+      "pos": {
+        "title": "POS / Retail",
+        "desc": "Checkout, shifts and offline resilience"
+      },
+      "ecommerce": {
+        "title": "E-Commerce",
+        "desc": "Marketplace and storefront order sync"
+      },
+      "bi_analytics": {
+        "title": "Advanced BI & Analytics",
+        "desc": "Custom reports, dashboards and forecasting"
+      }
+    },
+    "trialBanner": "1-Month Free Trial • All Plugins Unlocked",
+    "trialHeaderBadge": "Trial (Ends: {date})"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile information, password, and company data import.",
+    "tabs": {
+      "profile": "Profile Information",
+      "billing": "Subscription & Payments",
+      "dataImport": "Data Import"
+    },
+    "profile": {
+      "heading": "Profile Information",
+      "subheading": "Update your name, email address, and interface language.",
+      "username": "Username",
+      "email": "Email",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "language": "Preferred Language",
+      "trialUntil": "Trial until {date}",
+      "saveBtn": "Save Profile",
+      "saved": "Profile updated.",
+      "saveError": "Could not update profile."
+    },
+    "password": {
+      "heading": "Change Password",
+      "subheading": "Leave blank if you do not want to change your password.",
+      "current": "Current Password",
+      "new": "New Password",
+      "confirm": "Confirm New Password",
+      "required": "Please enter your current and new password.",
+      "mismatch": "New passwords do not match.",
+      "tooShort": "New password must be at least 6 characters.",
+      "saveBtn": "Update Password",
+      "saved": "Password updated.",
+      "saveError": "Could not update password."
+    },
+    "billing": {
+      "currentHeading": "Current Subscription",
+      "activePlanLabel": "Active Plan",
+      "renewsOn": "Period ends: {date}",
+      "cancelBtn": "Cancel Subscription",
+      "cancelSuccess": "Subscription cancelled.",
+      "checkoutHeading": "Choose Plan & Pay with Paddle",
+      "checkoutSubheading": "Select monthly or annual billing (20% discount on annual plans).",
+      "monthly": "Monthly",
+      "annualDiscount": "Annual (20% off)",
+      "perMonth": "/ month",
+      "perYear": "/ year",
+      "paddleTitle": "Paddle Secure Checkout",
+      "paddleDesc": "Card, Apple Pay, Google Pay, and automated tax invoice handled securely by Paddle.",
+      "totalLabel": "Total",
+      "payBtn": "Pay with Paddle & Activate",
+      "alreadyActiveBtn": "Current Active Plan",
+      "processing": "Processing...",
+      "paymentSuccess": "Payment succeeded and your subscription is now active.",
+      "paymentError": "Payment could not be completed.",
+      "historyHeading": "Payment History",
+      "noHistory": "No payments recorded yet.",
+      "colDate": "Date",
+      "colPlan": "Plan",
+      "colAmount": "Amount",
+      "colCard": "Card",
+      "colRef": "Reference",
+      "colStatus": "Status"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Data Import (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Import your existing ERP or Excel/CSV records (Customers/Vendors, Items, Chart of Accounts) into ERPIntel in one day.",
+    "dataTypeLabel": "Data Type:",
+    "types": {
+      "auto": "Auto-Detect",
+      "parties": "Customers / Vendors (Parties)",
+      "items": "Items / Products",
+      "accounts": "Chart of Accounts"
+    },
+    "loadSample": "Try with Sample Data",
+    "pastePlaceholder": "Paste exported CSV, semicolon-separated, tab-separated, or JSON rows here (with column headers in the first row).\nExample:\nName, Tax ID, Phone, Email\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "File / Paste Text",
+      "database": "Direct Database Connection"
+    },
+    "db": {
+      "urlLabel": "Database Connection URL (optional if Host/User filled below)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Database Type",
+      "hostLabel": "Host",
+      "portLabel": "Port",
+      "nameLabel": "Database Name",
+      "userLabel": "Username",
+      "passwordLabel": "Password",
+      "tableLabel": "Table Name (e.g. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Or Read-Only SELECT Query (optional)",
+      "queryPlaceholder": "SELECT CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR FROM LG_001_CLCARD",
+      "fetchImportBtn": "Connect & Import Whole Database",
+      "wholeDbHint": "All tables in the connected database (customers, items, accounts) will be discovered and imported automatically.",
+      "missingTarget": "Please provide a database URL or host connection details."
+    },
+    "uploadFile": "2. Choose an Excel / CSV / JSON File from Your Computer",
+    "importBtn": "Import Data",
+    "importing": "Importing...",
+    "successSummary": "{type} import complete: {created} created, {updated} updated, {skipped} skipped.",
+    "errors": {
+      "emptyInput": "Please paste data or select a file to import.",
+      "failed": "Data import failed."
+    },
+    "sourceQuestion": "1. Which software are your records currently in?",
+    "loadSampleHint": "Fills in a ready-made sample export for the selected software so you can test importing",
+    "orPasteHint": "— or paste your customer/item list directly into the box below —",
+    "expectedFieldsLabel": "Supported Fields (Columns):",
+    "fields": {
+      "partyName": "Company / Party Name",
+      "partyType": "Type (Customer / Vendor)",
+      "taxId": "Tax ID (VKN / TCKN)",
+      "phone": "Phone",
+      "email": "Email",
+      "sku": "SKU / Item Code",
+      "itemName": "Item Name",
+      "unit": "Unit (pcs, kg...)",
+      "accountCode": "Account Code",
+      "accountName": "Account Name",
+      "accountType": "Account Type"
+    }
+  },
+  "legal": {
+    "backHome": "Back to Home",
+    "lastUpdated": "Last updated: November 30, 2026",
+    "footer": {
+      "product": "Product",
+      "legal": "Legal & Billing",
+      "contact": "Contact",
+      "privacy": "Privacy Policy & KVKK",
+      "terms": "Terms of Use",
+      "payment": "Payment & Billing Terms"
+    },
+    "privacy": {
+      "title": "Privacy Policy & KVKK Notice",
+      "sections": [
+        {
+          "heading": "1. Data Isolation & Controller",
+          "body": "ERPIntel (https://erpintel.net) isolates every customer's financial, inventory, manufacturing, and HR records in a dedicated PostgreSQL schema (schema-per-tenant), complying with Turkish KVKK Law No. 6698."
+        },
+        {
+          "heading": "2. AI & Trade-Secret Privacy",
+          "body": "The AI assistant respects row- and role-level permissions and requires confirmation for mutating actions. Category 3 Enterprise customers may deploy on an isolated single-tenant VPC or on-premise GPU server so proprietary BOMs and pricing never leave their network."
+        },
+        {
+          "heading": "3. Retention & Your Rights",
+          "body": "Your data remains encrypted throughout your subscription. For access, export, or deletion requests under KVKK Article 11, contact support{'@'}erpintel.net or +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "sections": [
+        {
+          "heading": "1. Service Scope & 30-Day Free Trial",
+          "body": "ERPIntel provides cloud SaaS and enterprise ERP services. Every newly registered workspace receives a 30-day free trial with all plugins unlocked."
+        },
+        {
+          "heading": "2. Account Security & Compliance",
+          "body": "Customers are responsible for user credential security and the accuracy of statutory filings (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel maintains an immutable audit log of system and AI actions."
+        },
+        {
+          "heading": "3. Ownership & Governing Law",
+          "body": "ERPIntel retains intellectual property in the platform software; you retain 100% ownership of all business data you upload or import. These terms are governed by the laws of the Republic of Turkey."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Payment, Subscription & Refund Terms",
+      "sections": [
+        {
+          "heading": "1. Pricing, Currency & Invoicing",
+          "body": "ERPIntel plans are anchored in USD and invoiced in Turkish Lira (TRY) at the TCMB selling rate on the invoice date (prices exclude VAT/KDV). Starter ($250/mo) and Category 1 ($490/mo) include 0 TL self-serve setup."
+        },
+        {
+          "heading": "2. Annual Prepayment & Add-On Plugins",
+          "body": "Annual prepayment offers 12 months for the price of 10 (16.7% savings). Optional plugins (CRM, HR/SGK, POS, E-Commerce, Advanced BI) can be added at a flat per-user monthly fee."
+        },
+        {
+          "heading": "3. Cancellation & Refunds",
+          "body": "Monthly plans may be cancelled anytime before the next billing cycle. No charges apply during the 30-day free trial. Assisted onboarding or enterprise GPU setup fees are agreed upfront."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Contact & Live Demo",
+      "subtitle": "Reach out directly for questions about ERPIntel, 1-day data migration, or KOSGEB-eligible manufacturing deployments.",
+      "ownerLabel": "Contact",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "form": {
+        "name": "Full Name",
+        "company": "Company Name",
+        "phone": "Phone",
+        "email": "Email",
+        "message": "Your Message / Requirements",
+        "submit": "Send Message",
+        "sent": "Thank you! Your message has been received and we will contact you shortly."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Confirmation token is missing.",
+      "invalid": "Confirmation link is invalid or expired.",
+      "successTitle": "Email Confirmed",
+      "successBody": "Your {company} ({username}) account is verified. Your 1-month free trial is active.",
+      "continueSetup": "Continue to Setup →",
+      "errorTitle": "Confirmation Failed"
+    }
   }
 }

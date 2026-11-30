@@ -21,8 +21,17 @@ export const router = createRouter({
   routes: [
     // The public homepage. A signed-in visitor is sent on to their panel.
     { path: '/', name: 'home', component: () => import('@/landing/LandingView.vue'), meta: { public: true, bare: true } },
+    { path: '/privacy', name: 'privacy', component: () => import('@/landing/PrivacyView.vue'), meta: { public: true, bare: true } },
+    { path: '/terms', name: 'terms', component: () => import('@/landing/TermsView.vue'), meta: { public: true, bare: true } },
+    { path: '/payment-terms', name: 'payment-terms', component: () => import('@/landing/PaymentTermsView.vue'), meta: { public: true, bare: true } },
+    { path: '/contact', name: 'contact', component: () => import('@/landing/ContactView.vue'), meta: { public: true, bare: true } },
+    { path: '/confirm-email', name: 'confirm-email', component: () => import('@/landing/ConfirmEmailView.vue'), meta: { public: true, bare: true } },
+    { path: '/reset-password', name: 'reset-password', component: () => import('@/landing/ResetPasswordView.vue'), meta: { public: true, bare: true } },
     { path: '/login', name: 'login', component: LoginView, meta: { public: true } },
+    { path: '/setup', name: 'setup', component: () => import('@/core/views/InitialSetupView.vue'), meta: { bare: true } },
     { path: '/panel', name: 'dashboard', component: DashboardView },
+    { path: '/settings', name: 'settings', component: () => import('@/core/views/SettingsView.vue') },
+    { path: '/data-import', name: 'data-import', redirect: { name: 'settings', query: { tab: 'import' } } },
     { path: '/assistant', name: 'assistant', component: () => import('@/ai-panel/AssistantView.vue') },
     { path: '/audit-log', name: 'audit-log', component: () => import('@/core/views/AuditLogView.vue') },
     { path: '/plugins', name: 'plugins', component: () => import('@/core/views/PluginsView.vue') },
@@ -41,9 +50,15 @@ router.beforeEach(async (to) => {
     return { name: 'login' }
   }
   if ((to.name === 'login' || to.name === 'home') && auth.isAuthenticated) {
-    return { name: 'dashboard' }
+    return auth.needsOnboarding ? { name: 'setup' } : { name: 'dashboard' }
   }
   if (auth.isAuthenticated) {
+    if (auth.needsOnboarding && to.name !== 'setup') {
+      return { name: 'setup' }
+    }
+    if (!auth.needsOnboarding && to.name === 'setup') {
+      return { name: 'dashboard' }
+    }
     const plugins = usePluginStore()
     if (!plugins.isLoaded) {
       // A failed load isn't fatal: isActive() falls back to the tenant's

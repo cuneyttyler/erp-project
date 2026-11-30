@@ -15,14 +15,20 @@ export interface AccessInfo {
 }
 
 export interface TenantInfo {
+  name?: string
   active_packages: PackageKey[]
   subscription_tier: 'starter' | 'growth' | 'professional' | 'enterprise' | null
+  onboarding_completed: boolean
+  trial_ends_on: string | null
+  is_in_trial: boolean
 }
 
 export interface CurrentUser {
   id: number
   username: string
   email: string
+  first_name?: string
+  last_name?: string
   full_name: string
   preferred_locale: 'tr' | 'en'
   mfa_enabled: boolean
@@ -40,6 +46,9 @@ export const useAuthStore = defineStore('auth', () => {
   const isInitialized = ref(false)
 
   const isOrgAdmin = computed(() => user.value?.access?.is_org_admin ?? false)
+  const needsOnboarding = computed(
+    () => isAuthenticated.value && isOrgAdmin.value && user.value?.tenant?.onboarding_completed === false,
+  )
   const actionSet = computed(() => new Set(user.value?.access?.actions ?? []))
   // Only ever used to decide what to *offer* -- the API enforces the same
   // rule on every request regardless of what the UI shows.
@@ -74,6 +83,13 @@ export const useAuthStore = defineStore('auth', () => {
     applyUser(data)
   }
 
+  async function signup(payload: { company_name: string; username: string; email?: string; password: string; plan?: string }) {
+    await fetchCsrfCookie()
+    const { data } = await apiClient.post<CurrentUser & { confirmation_url?: string; email_sent?: boolean }>('core/auth/signup/', payload)
+    applyUser(data)
+    return data
+  }
+
   async function logout() {
     await apiClient.post('core/auth/logout/')
     applyUser(null)
@@ -90,5 +106,37 @@ export const useAuthStore = defineStore('auth', () => {
     }
   }
 
-  return { user, isAuthenticated, isInitialized, isOrgAdmin, can, login, logout, fetchMe, fetchCsrfCookie }
+  async function saveOnboardingSetup(packages: PackageKey[], complete: boolean) {
+    const { data } = await apiClient.post<CurrentUser>('core/onboarding/setup/', { packages, complete })
+    applyUser(data)
+  }
+
+  async function updateProfile(payload: {
+    first_name?: string
+    last_name?: string
+    email?: string
+    preferred_locale?: 'tr' | 'en'
+    current_password?: string
+    new_password?: string
+  }) {
+    const { data } = await apiClient.patch<CurrentUser>('core/auth/me/', payload)
+    applyUser(data)
+    return data
+  }
+
+  return {
+    user,
+    isAuthenticated,
+    isInitialized,
+    isOrgAdmin,
+    needsOnboarding,
+    can,
+    login,
+    signup,
+    logout,
+    fetchMe,
+    fetchCsrfCookie,
+    saveOnboardingSetup,
+    updateProfile,
+  }
 })

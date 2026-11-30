@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Armatuurlaud",
+    "plugins": "Pluginad",
+    "settings": "Seaded",
+    "entities": "Üksused",
+    "accounts": "Kontoplaan",
+    "journalEntries": "Päevikukirjed",
+    "trialBalance": "Proovitasakaal",
+    "parties": "Kliendid/Tarnijad",
+    "invoices": "Arved",
+    "bills": "Arved",
+    "aging": "Vananemine",
+    "items": "Esemete kataloog",
+    "warehouses": "Laod",
+    "stockLevels": "Laoseisu tasemed",
+    "purchaseOrders": "Ostutellimused",
+    "leads": "Vihjed",
+    "salesOrders": "Müügitellimused",
+    "boms": "Materjalide nimekirjad",
+    "workOrders": "Töökorraldused",
+    "employees": "Töötajad",
+    "leaveRequests": "Puhkusetaotlused",
+    "payrollRuns": "Palgaarvestused",
+    "posCheckout": "Kassa",
+    "posShifts": "Vahetused",
+    "posSetup": "Poodi/kassa seadistamine",
+    "ecommerceAccounts": "Turuühendused",
+    "ecommerceOrders": "Turutellimused",
+    "biReports": "Aruanded",
+    "biDashboards": "Armatuurlauad",
+    "groups": {
+      "finance": "Rahandus",
+      "inventory": "Laoseis ja ostmine",
+      "sales": "Müük ja CRM",
+      "manufacturing": "Tootmine",
+      "hr": "Personaliosakond ja palgaarvestus",
+      "pos": "Jaemüük (POS)",
+      "ecommerce": "E-kaubandus",
+      "bi": "Täiustatud BI"
+    },
+    "assistant": "AI assistent",
+    "auditLog": "Auditi logi",
+    "users": "Kasutajad ja rollid"
+  },
+  "dashboard": {
+    "welcome": "Tere tulemast, {name}",
+    "refresh": "Värskenda",
+    "customize": "Kohanda",
+    "emptyTitle": "Sinu juhtpaneelil pole vidinaid",
+    "emptyBody": "Vali, mida soovid sisselogimisel näha.",
+    "addWidgets": "Lisa vidinaid"
+  },
+  "header": {
+    "newEntity": "Lisa ettevõte",
+    "entityCode": "Kood (nt B)",
+    "entityName": "Ettevõtte nimi"
+  },
+  "common": {
+    "create": "Loo",
+    "close": "Sulge",
+    "noData": "Andmeid pole.",
+    "label": "Silt",
+    "value": "Väärtus",
+    "noRecords": "Andmeid pole.",
+    "save": "Salvesta",
+    "no": "Ei",
+    "yes": "Jah",
+    "delete": "Kustuta",
+    "balance": "Tasakaal",
+    "dueDate": "Tähtaeg",
+    "lineDescription": "Liini kirjeldus",
+    "selectVendor": "Vali müüja",
+    "createDraft": "Loo mustand",
+    "addLine": "+ Lisa rida",
+    "unitPrice": "Ühikuhind",
+    "vendor": "Tarnija",
+    "description": "Kirjeldus",
+    "send": "Saada",
+    "quantity": "Kogus",
+    "total": "Kokku",
+    "status": "Staatus",
+    "selectCustomer": "Vali klient",
+    "customer": "Klient",
+    "accountName": "Konto nimi",
+    "code": "Kood",
+    "type": "Tüüp",
+    "currency": "Valuuta",
+    "active": "Aktiivne",
+    "add": "Lisa",
+    "unit": "Üksus",
+    "sku": "SKU",
+    "name": "Nimi",
+    "selectAccount": "Vali konto",
+    "credit": "Krediit",
+    "date": "Kuupäev",
+    "debit": "Deebetvõlg",
+    "email": "Meil",
+    "loading": "Laadin...",
+    "select": "Vali",
+    "platform": "Platvorm",
+    "company": "Ettevõte",
+    "warehouse": "Ladu",
+    "item": "Ese",
+    "createdAt": "Loodud",
+    "error": "Viga",
+    "selectEmployee": "Vali töötaja",
+    "start": "Alusta",
+    "employee": "Töötaja",
+    "approve": "Kinnita",
+    "reject": "Tagasi lükata",
+    "end": "Lõpp",
+    "days": "Päevad",
+    "selectWarehouse": "Vali ladu",
+    "selectItem": "Vali üksus",
+    "store": "Pood",
+    "till": "Till",
+    "selectTill": "Vali kassa",
+    "ordered": "Tellitud",
+    "remaining": "Järelejäänud",
+    "confirm": "Kinnita",
+    "edit": "Muuda",
+    "addNew": "Lisa uus",
+    "cancel": "Tühista",
+    "amount": "Summa"
+  },
+  "login": {
+    "invalid": "Vale kasutajanimi/e-post või parool.",
+    "username": "Kasutajanimi või e-post",
+    "submit": "Logi sisse",
+    "password": "Parool",
+    "forgotLink": "Unustasid parooli?",
+    "forgotTitle": "Lähtesta oma parool",
+    "forgotSubtitle": "Sisestage oma kasutajanimi või e-posti aadress ning saadame teile parooli lähtestamise lingi.",
+    "forgotSubmit": "Saada lähtestamise link",
+    "forgotSent": "Kui aktiivne konto koos e-kirjaga sobib, on saadetud parooli lähtestamise link.",
+    "backToLogin": "Tagasi Logi sisse",
+    "resetTitle": "Määra uus parool",
+    "resetNewPassword": "Uus parool",
+    "resetConfirmPassword": "Kinnita uus parool",
+    "resetSubmit": "Parooli uuendamine",
+    "resetMismatch": "Paroolid ei ühti.",
+    "resetTooShort": "Parool peab olema vähemalt 6 tähemärki pikk.",
+    "resetSuccess": "Sinu parool on uuendatud. Nüüd saad sisse logida.",
+    "resetInvalid": "See lähtestuslink on kehtetu või aegunud."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Moodulid",
+      "assistant": "Tehisintellekti assistent",
+      "control": "Juhtimine",
+      "plans": "Plaanid",
+      "roadmap": "Teekaart",
+      "faq": "KKK",
+      "signIn": "Logi sisse",
+      "signUp": "Registreeru"
+    },
+    "hero": {
+      "eyebrow": "ERP väikestele ja keskmise suurusega ettevõtetele",
+      "title": "Juhi kogu ettevõtet ühest kohast ja küsi lihtsalt, mida vajad.",
+      "body": "ERPIntel ühendab finantsvaldkonnad, laoseisu, ostu, müügi, tootmise, personalitöö ja jaemüügi ühte süsteemi. Kõigesse on integreeritud tehisintellekti assistent: see otsib asju, joonistab graafiku ja valmistab töö ette heakskiitmiseks.",
+      "primary": "Alusta 1-kuulist tasuta prooviperioodi",
+      "secondary": "Vaata plaane",
+      "imageAlt": "ERPInteli juhtpaneel: raha, tulu, nõuded ja võlad kui numbrid, tulude ja kulude graafik ning nimekiri tähelepanuvajavatest üksustest.",
+      "imageNote": "Selle lehe ekraanid näitavad näidisandmeid."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "pluginad, mida saad lisada või eemaldada"
+      },
+      {
+        "value": "130+",
+        "label": "toimingud, millest igaüht saab kasutada assistent"
+      },
+      {
+        "value": "47",
+        "label": "Armatuurlaua vidinad valida"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Türgi ja inglise keel, kogu aeg"
+      }
+    ],
+    "modules": {
+      "title": "Kõik, millele kasvav ettevõte tugineb",
+      "body": "Iga ala on plugin. Paigalda need, mida kasutad, eemalda need, mida ei kasuta, ja lisa juurde, kui ettevõte kasvab. Kõik jagavad ühte raamatute komplekti ja ühte arhiivikomplekti.",
+      "items": {
+        "ledger": {
+          "title": "Pearaamat",
+          "body": "Konto skeem põhineb Tekdüzen Hesap Planıl, päevikukannetel, proovibilansil ja mitme ettevõtte konsolideerimisel."
+        },
+        "receivables": {
+          "title": "Nõuded ja võlgnevused",
+          "body": "Kliendid ja tarnijad, arved ja arved, osalised maksed ning vananemine hilinenud päevade kaupa."
+        },
+        "inventory": {
+          "title": "Inventar",
+          "body": "Mitmed laod, laotasemed, mis järgivad iga kviitungit, valikut ja üleandmist, ning madala laoseisu hoiatused."
+        },
+        "purchasing": {
+          "title": "Ostmine",
+          "body": "Ostutellimused heakskiidu läviväärtusega, kauba laos laoseisu laekumine ja teile loodud müüja arve."
+        },
+        "sales": {
+          "title": "Müük ja CRM",
+          "body": "Müügivihjeid esimesest kontaktist võiduni ning müügitellimused alates kinnitusest kuni saatmiseni."
+        },
+        "manufacturing": {
+          "title": "Tootmine",
+          "body": "Materjalide ja töökorralduste arved, mis tarbivad komponente ja panevad valmistooteid laos."
+        },
+        "hr": {
+          "title": "HR ja palgaarvestus",
+          "body": "Töötajate andmed, puhkusetaotlused ning igakuine palgaarvestus SGK maksete, tulumaksu ja templitasuga."
+        },
+        "pos": {
+          "title": "Jaemüük (POS)",
+          "body": "Kassasüsteem koos jagatud maksete, vahetuste ja päeva lõpu aruannetega, tagastused ja müük katkise ühenduse kaudu."
+        },
+        "ecommerce": {
+          "title": "E-kaubandus",
+          "body": "Ühenda turuplats, et tuua tellimused müügitellimustena sisse ja saata laoseis väljapoole."
+        },
+        "bi": {
+          "title": "Aruanded ja BI",
+          "body": "Koosta oma graafikud ja juhtpaneelid samadest andmetest, mida süsteemi ülejäänud osa kasutab."
+        },
+        "companies": {
+          "title": "Ettevõtted",
+          "body": "Halda mitut juriidilist isikut ühe konto alt, igaühe raamatupidamisega eraldi, ja liigu nende vahel ühe klikiga."
+        },
+        "catalog": {
+          "title": "Tootekataloog",
+          "body": "Üks nimekiri toodetest ja teenustest, mille ostad, lattu laod, toodad ja müüd, mida jagavad kõik teised valdkonnad."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "Tehisintellekti assistent",
+      "title": "Küsi seda, selle asemel et klõpsata",
+      "body": "Assistent saab teha seda, mida sina ekraanidel suudad, kirjeldatud lihtsas keeles, türgi või inglise keeles.",
+      "points": [
+        {
+          "title": "Vastused, mida saad kontrollida",
+          "body": "Numbrid pärinevad sinu andmetest ja kuvatakse tabeli või diagrammina vastuse kõrval, koos lingiga ekraanile, kust need pärinevad."
+        },
+        {
+          "title": "Töö, sinu jaoks ette valmistatud",
+          "body": "Palu tal luua arve, kinnitada lahkumine või parandada kirjet. See valmistab muudatuse ette ja näitab täpselt, mida ta teeb."
+        },
+        {
+          "title": "Ilma sinuta ei juhtu midagi",
+          "body": "Iga muudatus ootab sinu heakskiitu. Seejärel jookseb see sinu nime ja õiguste all ning kuvatakse auditi logis."
+        }
+      ],
+      "examplesTitle": "Asjad, mida inimesed küsivad",
+      "examples": [
+        "Millised kliendiarved on hilinenud?",
+        "Näita selle aasta tulu kuude kaupa diagrammina",
+        "Loo arve Anadolu Yapıle 12 aluse kohta",
+        "Millised kaubad saavad sel nädalal otsa?"
+      ],
+      "imageAlt": "Vestlus assistendiga: küsimus aegunud arvete kohta, millele vastatakse tabeli, tuludiagrammi ja heakskiitu ootava ettepaneku arvega."
+    },
+    "control": {
+      "eyebrow": "Juhtimine",
+      "title": "Te otsustate, kes mida teha saab, ning näete, mis on tehtud",
+      "permissions": {
+        "title": "Luba, mis vastab teie tööviisile",
+        "body": "Iga süsteemis tehtav tegevus, alates aruande vaatamisest kuni päeviku kande postitamiseni, saab anda või keelata. Koondage tegevused lubadeks, load rollideks ja andke rollid inimestele. Assistent peab järgima samu reegleid."
+      },
+      "audit": {
+        "title": "Täielik auditi logi, koos tagasivõtmise võimalusega",
+        "body": "Kõik muudatused on registreeritud: kes seda tegi, millal, käsitsi või assistendi kaudu ning milline nägi rekord välja enne ja pärast muutust. Vead saab logist tagasi võtta ja ka tagasivõtmine registreeritakse.",
+        "imageAlt": "Auditi logi: tegevuste nimekiri koos isikuga, kanaliga (käsitsi või tehisintellekti assistent), kirje ja Tühista nupuga."
+      },
+      "plugins": {
+        "title": "Ainult need ekraanid, mida vajad",
+        "body": "Lisa või eemalda plugin ja selle lehed, juhtpaneeli vidinad ja assistendi võimalused ilmuvad või kaovad koos. Sinu andmed jäävad igal juhul paigale.",
+        "imageAlt": "Pluginate leht: iga plugina jaoks kaart koos lehtedega ja Lisa või Eemalda nupp."
+      }
+    },
+    "safety": {
+      "title": "Kuidas assistendi palve muutub muutuseks",
+      "steps": [
+        {
+          "title": "Sa küsid",
+          "body": "Sinu enda sõnadega, keeles, milles sa töötad."
+        },
+        {
+          "title": "See kontrollib",
+          "body": "See leiab päris kirjed ja valideerib muudatuse samade reeglite järgi nagu ekraanid."
+        },
+        {
+          "title": "Sa kiid heaks",
+          "body": "Näed tegevust, kirjet ja kõiki muutuvaid väärtusi ning valid Kinnita või Lükka tagasi."
+        },
+        {
+          "title": "See on protokollis",
+          "body": "Muudatus tehakse teie nime all, logitakse ja seda saab tagasi võtta."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Plaanid ja kaasasolevad pistikprogrammid",
+      "title": "Läbipaistvad plaanid koos kaasasolevate pluginatega",
+      "body": "Iga plaan sisaldab Core Accountingut, Türgi GİB vastavust, Base AI assistenti ja 1-päevast andmete importimist. Alusta 1-kuulise tasuta prooviperioodiga.",
+      "perUser": "kuus (+ käibemaks) • 1-kuuline tasuta prooviperiood",
+      "indicative": "TRY andmed on illustreerivad: 1 USD = 38,00 TRY; aastane ettemakse annab 12 kuud hinnaga 10.",
+      "addOn": "Kas vajad lisamoodulit (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Lisa see fikseeritud kasutaja hinnaga.",
+      "popular": "Kõige populaarsem",
+      "cta": "Alusta 1-kuulist tasuta prooviperioodi",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Alustaja: Micro Workshop",
+          "audience": "1–5 kasutajat • CNC, laser ja töökojad",
+          "price": "250 $ / kuus",
+          "features": [
+            "Core Finance & Türgi GİB pakett",
+            "Baas-tehisintellekti assistent",
+            "1 valitud plugin (laoseisu või töökorraldused)",
+            "1-päevane andmete import"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Kategooria 1: KOBİ / Tööpood",
+          "audience": "5–15 kasutajat • Tellimuspõhine tootmine",
+          "price": "490 $ / kuus",
+          "features": [
+            "Kõik Starteris",
+            "Sisaldab: tootmine (BOM ja vanametalli kulude arvestamine)",
+            "Kaasatud: Ostmine / Hankimine",
+            "Komplektis: Basic WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "2. kategooria: OSB keskmise suurusega",
+          "audience": "15–40 kasutajat • Seeriatootmistehased",
+          "price": "1 250 $ / kuus",
+          "features": [
+            "Kõik kategoorias 1",
+            "Kaasas: mitmerealine MRP ja täisvöötkoodiga WMS",
+            "Sisaldab: Müük & CRM + personalitöö ja palgaarvestus (SGK)",
+            "Sisaldab: 2 500 kuust tehisintellekti tegevuskrediiti",
+            "KOSGEB digitransformatsioon on sobilik"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "3. kategooria: Ettevõte",
+          "audience": "40+ kasutajat • Mitme tehase ja partii jälgimine",
+          "price": "2600 $ / kuus",
+          "features": [
+            "Kõik kaasas olevad pluginad (projektid ja täiustatud BI)",
+            "Sisaldab: Piiramatu arvu tehisintellekti agente",
+            "Kaasas: Partii/aegumine ja mitme tehase sünkroniseerimine",
+            "Kohandatud EDI/API ja kohapealne GPU valik"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Teekaart",
+      "title": "Mis täna siin on ja mis järgmiseks",
+      "body": "Me pigem ütleme sulle otse, kui et sa hiljem teada saaksid.",
+      "today": {
+        "title": "Saadaval täna",
+        "items": [
+          "Pearaamatupidaja, nõuded ja võlad, mitme ettevõtte",
+          "Laoseis, ost, müük ja CRM, tootmine",
+          "Personaliosakond ja palgaarvestus, jaemüügi POS, turukoha sünkroonimine",
+          "AI assistent tabelite, diagrammide ja kinnitustega",
+          "Rollid ja õigused, auditeerimislogi tagasivõtmisega",
+          "Konfigureeritav juhtpaneel ja pistikprogrammid"
+        ]
+      },
+      "next": {
+        "title": "Järgmisena",
+        "items": [
+          "Türgi e-dokumendid: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge ja KDV deklaratsioonid",
+          "Üleminek Logost ja Mikrost",
+          "Ajastatud tehisintellekti agendid, kes töötavad iseseisvalt",
+          "Projektijuhtimine",
+          "Ühekordne sisselogimine"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Küsimused, mida inimesed esimesena esitavad",
+      "items": [
+        {
+          "q": "Kas tehisintellekt suudab minu andmeid ise muuta?",
+          "a": "Ei. See saab lugeda seda, mida teil on lubatud lugeda, ja valmistada ette muudatusi, mida teil on lubatud teha, kuid iga muutus ootab inimese kinnitust. Kinnitatud muudatused toimuvad selle inimese nime all ja kirjutatakse auditi logisse."
+        },
+        {
+          "q": "Kas tehisintellekt leiutab numbreid?",
+          "a": "Arvud ja diagrammid arvutab süsteem teie kirjetest, mitte tehisintellekt, ning iga vastus näitab tabelit või diagrammi, millele see tugineb. Te peaksite seda ikkagi käsitlema nagu assistenti: kontrollige vastuse kõrval olevat tabelit enne tegutsemist."
+        },
+        {
+          "q": "Kas ma pean kasutama kõiki mooduleid?",
+          "a": "Ei. Iga valdkond on pistikprogramm. Alustage rahandusest ja lisage vajadusel lao-, müügi- või palgamoodul. Pistikprogrammi eemaldamine peidab selle ekraanid ilma andmeid kustutamata."
+        },
+        {
+          "q": "Kas see on valmis Türgi e-Fatura ja e-Defteri jaoks?",
+          "a": "Veel mitte. Raamatupidamine järgib Tekdüzen Hesap Planı-d ja palgaarvestus järgib Türgi reegleid, kuid otsene e-dokumendi esitamine GİB-ile on endiselt ehitusjärgus. See on juhtplaanis esimene punkt."
+        },
+        {
+          "q": "Kas ma saan vea tagasi võtta?",
+          "a": "Tavaliselt jah. Kirjete loomist, redigeerimist ja kustutamist saab tagasi võtta auditilogist, samuti samme nagu arve saatmine või taotluse kinnitamine. Tegevusi, mis liigutavad lattu või raha, nagu kaupade vastuvõtmine või POS-müük, parandatakse hoopis tagastuse või korrigeeriva kande kaudu."
+        },
+        {
+          "q": "Kes näeb mida?",
+          "a": "Sina otsustad, tegevuse kaupa. Keegi, kellel puudub luba arveid vaadata, ei näe neid ekraanidel, armatuurlaual, auditilogis ega abimehe kaudu."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Vaata seda oma ettevõttega sees",
+      "body": "Logi sisse, et süsteemi avastada.",
+      "primary": "Logi sisse"
+    },
+    "footer": {
+      "tagline": "Üks süsteem kogu ettevõttele, koos sisseehitatud abimehega.",
+      "rights": "Kõik õigused kaitstud."
+    },
+    "signup": {
+      "title": "Loo oma 1-kuuline tasuta proovikonto",
+      "subtitle": "Kõik pluginad on lukustamata 30 päevaks. Krediitkaarti ei ole vaja.",
+      "companyName": "Ettevõtte nimi",
+      "username": "Kasutajanimi",
+      "email": "Meil",
+      "password": "Parool (vähemalt 6 tähemärki)",
+      "plan": "Valitud plaan",
+      "submit": "Loo konto ja alusta",
+      "submitting": "Isoleeritud tööruumi ettevalmistamine (15–30ndates)...",
+      "error": "Konto loomine ei õnnestunud.",
+      "passwordConfirm": "Kinnita parool",
+      "passwordMismatch": "Paroolid ei ühti.",
+      "createdTitle": "Teie konto on loodud!",
+      "emailSentNotice": "Kinnituskiri on saadetud aadressile {email}.",
+      "linkNotice": "Saad alloleval kinnituslingil klõpsata, et oma e-posti aadressi kinnitada.",
+      "confirmationLinkLabel": "Kinnituslink:",
+      "continueSetup": "Jätka seadistamist →"
+    },
+    "migration": {
+      "eyebrow": "1-päevane andmete import",
+      "title": "Tooge oma andmed lihtsalt olemasolevast tarkvarast",
+      "body": "Impordi kliendid, tarnijad, tootekataloogid ja kontograafik Logo, Netsis, Mikro, SAP Business One või Excel/CSV kaudu minutitega – ilma kuudepikkuse konsultatsioonita.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Jooks / Hüppa / Lenda)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Laadi üles või kleebi oma nimekiri",
+          "body": "Eemalda Exceli, CSV- või JSON-eksporti otse oma praegusest ERP-st või arvutustabelist."
+        },
+        {
+          "title": "2. Automaatne väljade kaardistamine",
+          "body": "ERPIntel tunneb automaatselt ära Logo, Netsis, Mikro ja SAP B1 veerud ning valideerib maksu-ID-sid, SKU-sid ja ühikuid."
+        },
+        {
+          "title": "3. Ela ühes päevas",
+          "body": "Teie ajaloolised kliendid, tarnijad, tooted ja kontod imporditakse puhtalt, nii et teie meeskond alustab samal päeval."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "{current} samm {total}",
+    "nextStep": "Järgmine samm",
+    "back": "Tagasi",
+    "finishSetup": "Lõpeta seadistamine ja käivitamine",
+    "errorSaving": "Sisseelamisseadistuse salvestamine ei õnnestunud.",
+    "step1": {
+      "eyebrow": "Esialgne seadistus • Plugina valik",
+      "title": "Milliseid pluginaid peaksime teie ettevõttele aktiveerima?",
+      "description": "Põhiraamatupidamine, Türgi GİB vastavus ja AI Assistant on alati kaasas. Valige allpool vajalikud moodulid ja klõpsake noolt jätkamiseks.",
+      "inputPlaceholder": "Otsi või filtreeri pluginaid (nt tootmine, laoseis, personaliosakond)..."
+    },
+    "step2": {
+      "eyebrow": "Esialgne seadistus • Andmete import",
+      "title": "Impordi andmeid oma olemasolevast tarkvarast",
+      "description": "Kleepi ridu või laadi eksport üles Logo, Netsis, Mikro, SAP Business One või Excel/CSV kaudu. Saad ka vahele jätta ja hiljem importida."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventar ja WMS",
+        "desc": "Mitme lao laoseisu, vöötkood ja liigutused"
+      },
+      "purchasing": {
+        "title": "Ostmine",
+        "desc": "Tarnijad, ostutellimused ja kinnitused"
+      },
+      "sales_crm": {
+        "title": "Müük ja CRM",
+        "desc": "Müügikliendid, pakkumised ja müügitellimused"
+      },
+      "manufacturing": {
+        "title": "Tootmine (MRP)",
+        "desc": "Materjalide nimekirjad, töökorraldused ja vanametallid"
+      },
+      "hr_payroll": {
+        "title": "Personaliosakond ja palgaarvestus",
+        "desc": "Töötajad, puhkusetaotlused ja SGK palgaarvestus"
+      },
+      "pos": {
+        "title": "POS / Jaemüük",
+        "desc": "Kassa, vahetused ja offline-vastupidavus"
+      },
+      "ecommerce": {
+        "title": "E-kaubandus",
+        "desc": "Turuplatsi ja poe tellimuste sünkroonimine"
+      },
+      "bi_analytics": {
+        "title": "Täiustatud BI ja analüütika",
+        "desc": "Kohandatud aruanded, juhtpaneelid ja prognoosimine"
+      }
+    },
+    "trialBanner": "1-kuuline tasuta prooviperiood • Kõik pistikprogrammid avatud",
+    "trialHeaderBadge": "Kohtuprotsess (lõpeb: {date})"
+  },
+  "settings": {
+    "title": "Seaded",
+    "subtitle": "Halda oma profiiliandmeid, parooli ja ettevõtte andmete importi.",
+    "tabs": {
+      "profile": "Profiiliteave",
+      "billing": "Tellimus ja maksed",
+      "dataImport": "Andmete import"
+    },
+    "profile": {
+      "heading": "Profiiliteave",
+      "subheading": "Uuenda oma nime, e-posti aadressi ja liidese keelt.",
+      "username": "Kasutajanimi",
+      "email": "Meil",
+      "firstName": "Eesnimi",
+      "lastName": "Perekonnanimi",
+      "language": "Eelistatud keel",
+      "trialUntil": "Kohtuprotsess kuni {date}",
+      "saveBtn": "Salvesta profiil",
+      "saved": "Profiil uuendatud.",
+      "saveError": "Profiili ei õnnestunud uuendada."
+    },
+    "password": {
+      "heading": "Muuda parooli",
+      "subheading": "Jäta tühjaks, kui sa ei soovi parooli muuta.",
+      "current": "Praegune parool",
+      "new": "Uus parool",
+      "confirm": "Kinnita uus parool",
+      "required": "Palun sisestage oma praegune ja uus parool.",
+      "mismatch": "Uued paroolid ei ühti.",
+      "tooShort": "Uus parool peab olema vähemalt 6 tähemärki pikk.",
+      "saveBtn": "Parooli uuendamine",
+      "saved": "Parool uuendatud.",
+      "saveError": "Parooli ei õnnestunud uuendada."
+    },
+    "billing": {
+      "currentHeading": "Praegune tellimus",
+      "activePlanLabel": "Aktiivne plaan",
+      "renewsOn": "Periood lõpeb: {date}",
+      "cancelBtn": "Tühista tellimus",
+      "cancelSuccess": "Tellimus tühistatud.",
+      "checkoutHeading": "Vali Plaan & Maksa Paddle'iga",
+      "checkoutSubheading": "Vali kuu- või aastaarveldus (20% soodustus aastaplaanidelt).",
+      "monthly": "Igakuine",
+      "annualDiscount": "Aastane (20% soodustust)",
+      "perMonth": "/ kuu",
+      "perYear": "/ aasta",
+      "paddleTitle": "Paddle Secure Checkout",
+      "paddleDesc": "Kaart, Apple Pay, Google Pay ja automatiseeritud maksuarve haldab turvaliselt Paddle.",
+      "totalLabel": "Kokku",
+      "payBtn": "Maksa Paddle'iga & Aktiveeri",
+      "alreadyActiveBtn": "Praegune aktiivne plaan",
+      "processing": "Töötlen...",
+      "paymentSuccess": "Makse õnnestus ja teie tellimus on nüüd aktiivne.",
+      "paymentError": "Makset ei õnnestunud lõpetada.",
+      "historyHeading": "Makseajalugu",
+      "noHistory": "Makseid pole veel registreeritud.",
+      "colDate": "Kuupäev",
+      "colPlan": "Plaan",
+      "colAmount": "Summa",
+      "colCard": "Kaart",
+      "colRef": "Viide",
+      "colStatus": "Staatus"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Andmete import (logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Impordi oma olemasolevad ERP või Excel/CSV kirjed (kliendid/müüjad, esemed, kontokaart) ERPInteli ühe päevaga.",
+    "dataTypeLabel": "Andmetüüp:",
+    "types": {
+      "auto": "Automaatne tuvastamine",
+      "parties": "Kliendid / Tarnijad (osapooled)",
+      "items": "Esemed / Tooted",
+      "accounts": "Kontoplaan"
+    },
+    "loadSample": "Proovi näidisandmetega",
+    "pastePlaceholder": "Kleebi siia eksporditud CSV-, semikooloniga, tabulatuuriga eraldatud või JSON-ridu (veeru päised esimeses reas). \nNäide: \nNimi, maksutunnus, telefon, e-post\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Faili / kleepi tekst",
+      "database": "Otsene andmebaasi ühendus"
+    },
+    "db": {
+      "urlLabel": "Andmebaasi ühenduse URL (valikuline, kui allpool on märgitud Host/Kasutaja)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Andmebaasi tüüp",
+      "hostLabel": "Majutaja",
+      "portLabel": "Sadam",
+      "nameLabel": "Andmebaasi nimi",
+      "userLabel": "Kasutajanimi",
+      "passwordLabel": "Parool",
+      "tableLabel": "Tabeli nimi (nt LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Või ainult lugemiseks mõeldud SELECT päring (valikuline)",
+      "queryPlaceholder": "VALI KOOD, DEFINITION_, TAXNR, TELNRS1, EMAILADDR LG_001_CLCARD",
+      "fetchImportBtn": "Ühenda ja impordi kogu andmebaas",
+      "wholeDbHint": "Kõik ühendatud andmebaasis olevad tabelid (kliendid, üksused, kontod) avastatakse ja imporditakse automaatselt.",
+      "missingTarget": "Palun sisestage andmebaasi URL või hosti ühenduse üksikasjad."
+    },
+    "uploadFile": "2. Valige oma arvutist Excel / CSV / JSON fail",
+    "importBtn": "Andmete importimine",
+    "importing": "Impordin...",
+    "successSummary": "{type} import lõpetatud: {created} loodi, {updated} uuendatud, {skipped} vahele jäetud.",
+    "errors": {
+      "emptyInput": "Palun kleepige andmed või valige importimiseks fail.",
+      "failed": "Andmete import ebaõnnestus."
+    },
+    "sourceQuestion": "1. Millises tarkvaras on teie dokumendid hetkel?",
+    "loadSampleHint": "Täidab valitud tarkvara jaoks valmis näidise ekspordi, et saaksite importimist testida",
+    "orPasteHint": "— või kleepi oma kliendi/esemete nimekiri otse allolevasse kasti —",
+    "expectedFieldsLabel": "Toetatud väljad (veerud):",
+    "fields": {
+      "partyName": "Ettevõtte / Partei nimi",
+      "partyType": "Tüüp (Klient / Tarnija)",
+      "taxId": "Maksutunnus (VKN / TCKN)",
+      "phone": "Telefon",
+      "email": "Meil",
+      "sku": "SKU / Tootekood",
+      "itemName": "Toote nimi",
+      "unit": "Ühik (tk, kg...)",
+      "accountCode": "Konto kood",
+      "accountName": "Konto nimi",
+      "accountType": "Konto tüüp"
+    }
+  },
+  "legal": {
+    "backHome": "Tagasi koju",
+    "lastUpdated": "Viimati uuendatud: 30. november 2026",
+    "footer": {
+      "product": "Toode",
+      "legal": "Õigus ja arveldus",
+      "contact": "Kontakt",
+      "privacy": "Privaatsuspoliitika & KVKK",
+      "terms": "Kasutustingimused",
+      "payment": "Makse- ja arveldustingimused"
+    },
+    "privacy": {
+      "title": "Privaatsuspoliitika & KVKK teade",
+      "sections": [
+        {
+          "heading": "1. Andmete isoleerimine ja töötleja",
+          "body": "ERPIntel (https://erpintel.net) eraldab iga kliendi finants-, laoseisu, tootmis- ja personaliandmed spetsiaalses PostgreSQL skeemis (skeem üürniku kohta), mis vastab Türgi KVKK seadusele nr 6698."
+        },
+        {
+          "heading": "2. Tehisintellekt ja ärisaladuste privaatsus",
+          "body": "AI assistent austab rea- ja rollitasandi õigusi ning vajab muutmistoimingute kinnitamist. 3. kategooria Enterprise kliendid võivad juurutada isoleeritud ühe üürniku VPC-le või kohapealsele GPU-serverile, nii et patenteeritud BOM-id ja hinnad ei lahku kunagi nende võrgust."
+        },
+        {
+          "heading": "3. Säilitamine ja teie õigused",
+          "body": "Teie andmed jäävad kogu tellimuse vältel krüpteerituks. KVKK artikli 11 alusel juurdepääsu-, ekspordi- või kustutamistaotluste korral võtke ühendust toega{'@'}erpintel.net või +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Kasutustingimused",
+      "sections": [
+        {
+          "heading": "1. Teenuse ulatus ja 30-päevane tasuta prooviperiood",
+          "body": "ERPIntel pakub pilvepõhiseid SaaS-i ja ettevõtte ERP teenuseid. Iga uus registreeritud töökeskkond saab 30-päevase tasuta prooviperioodi, kus kõik pluginad on lukustamata."
+        },
+        {
+          "heading": "2. Konto turvalisus ja vastavus",
+          "body": "Kliendid vastutavad kasutajate volituste turvalisuse ja seadusjärgsete dokumentide täpsuse eest (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel haldab muutumatut auditi logi süsteemi ja tehisintellekti tegevustest."
+        },
+        {
+          "heading": "3. Omandiõigus ja kohaldatav õigus",
+          "body": "ERPIntel säilitab platvormi tarkvaras intellektuaalomandi; te säilitate 100% omandiõiguse kõigile äriandmetele, mida te üles laadite või impordite. Neid tingimusi reguleerivad Türgi Vabariigi seadused."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Makse-, tellimus- ja tagasimaksetingimused",
+      "sections": [
+        {
+          "heading": "1. Hinnastamine, valuuta ja arveldamine",
+          "body": "ERPIntel plaanid on ankurdatud USD-des ja arveldatud Türgi liirates (TRY) TCMB müügihinna alusel arve kuupäeval (hinnad ei sisalda käibemaksu/KDV-d). Starter (250 $/kuus) ja kategooria 1 (490 $/kuus) sisaldavad 0 TL iseteeninduslahendust."
+        },
+        {
+          "heading": "2. Aastane ettemaksmine ja lisapluginad",
+          "body": "Aastane ettemakse pakub 12 kuud hinnaga 10 (16,7% sääst). Valikulisi pluginaid (CRM, HR/SGK, POS, E-Commerce, Advanced BI) saab lisada kasutaja kohta fikseeritud kuutasu eest."
+        },
+        {
+          "heading": "3. Tühistamine ja tagasimaksed",
+          "body": "Kuuplaane võib tühistada igal ajal enne järgmist arveldustsüklit. 30-päevase tasuta prooviperioodi jooksul tasusid ei võeta. Abistatud kasutuselevõtu või ettevõtte GPU seadistamise tasud lepitakse kokku eelnevalt."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Kontakt ja reaalajas demo",
+      "subtitle": "Võtke otse ühendust küsimuste korral ERPIntel, 1-päevase andmete migratsiooni või KOSGEB-i sobilike tootmisjuurutuste kohta.",
+      "ownerLabel": "Kontakt",
+      "phoneLabel": "Telefon",
+      "emailLabel": "Meil",
+      "form": {
+        "name": "Täisnimi",
+        "company": "Ettevõtte nimi",
+        "phone": "Telefon",
+        "email": "Meil",
+        "message": "Teie sõnum / nõuded",
+        "submit": "Saada sõnum",
+        "sent": "Aitäh! Teie sõnum on vastu võetud ja võtame teiega peagi ühendust."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Kinnitusmärk puudub.",
+      "invalid": "Kinnituslink on kehtetu või aegunud.",
+      "successTitle": "E-kiri kinnitatud",
+      "successBody": "Teie {company} ({username}) konto on kinnitatud. Teie 1-kuuline tasuta prooviperiood on aktiivne.",
+      "continueSetup": "Jätka seadistamist →",
+      "errorTitle": "Kinnitus ebaõnnestus"
+    }
+  },
+  "table": {
+    "noViews": "Salvestatud vaateid veel pole.",
+    "updateView": "Uuenda praegust vaadet",
+    "shared": "Avalik (jagatud)",
+    "newView": "+ Salvesta uue vaatena",
+    "viewName": "Vaata nime",
+    "filter": "Filter...",
+    "columns": "Veerud",
+    "views": "Vaated",
+    "sharedTag": "(jagatud)",
+    "personalTag": "(isiklik)",
+    "allColumns": "Kõik veerud"
+  },
+  "plugins": {
+    "title": "Pluginad",
+    "subtitle": "Iga leht vasakus menüüs pärineb pistikprogrammist. Lisa need, mida su ettevõte kasutab, eemalda need, mida ta ei kasuta, ja vali, millised vidinad sinu juhtpaneelil ilmuvad.",
+    "system": "Süsteem",
+    "tabs": {
+      "plugins": "Pluginad",
+      "widgets": "Armatuurlaua vidinad"
+    },
+    "readOnly": "Pluginaid saab lisada või eemaldada ainult administraator. Sa saad endiselt ise juhtpaneeli vidinaid korraldada.",
+    "search": "Otsingupluginad",
+    "filters": {
+      "all": "Kõik",
+      "installed": "Paigaldatud",
+      "available": "Ei ole installitud"
+    },
+    "noMatches": "Miski ei vasta sinu otsingule.",
+    "sections": {
+      "core": "Tuumik",
+      "packages": "Paketid"
+    },
+    "status": {
+      "installed": "Paigaldatud",
+      "notInstalled": "Ei ole installitud",
+      "notLicensed": "Sinu tellimuses ei ole"
+    },
+    "widgetCount": "Juhtpaneeli vidinaid ei ole | {count} armatuurlaua vidin | {count} armatuurlaua vidinad",
+    "actions": {
+      "add": "Lisa",
+      "remove": "Eemalda"
+    },
+    "removeNote": "Plugina eemaldamine peidab selle lehed ja juhtpaneeli vidinad kõigile teie ettevõttes. Andmeid ei kustutata ja nende lisamine taastab kõik endise seisuga.",
+    "errors": {
+      "toggle": "Pluginat ei saanud muuta. Proovige uuesti.",
+      "layout": "Teie armatuurlaua paigutust ei õnnestunud salvestada. Proovige uuesti."
+    },
+    "widgets": {
+      "intro": "Need seaded on ainult sinu omad. Lohista, et ümber järjestada, või kasuta nooli. Vidinad on saadaval ainult paigaldatud pluginatele.",
+      "saving": "Salvestamine...",
+      "saved": "Kõik salvestatud muudatused",
+      "reset": "Lähtesta vaikeseadetele",
+      "viewPanel": "Vaata juhtpaneeli",
+      "onPanel": "Sinu juhtpaneelil",
+      "panelEmpty": "Sinu juhtpaneelil pole veel midagi. Lisa allolevast nimekirjast vidinaid.",
+      "size": "Vidina laius",
+      "sizes": {
+        "sm": "Väike: veerand reast",
+        "md": "Keskmine: pool reast",
+        "lg": "Suur: terve rida"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Liigu edasi",
+      "moveDown": "Liigu allapoole",
+      "remove": "Eemalda juhtpaneelilt",
+      "available": "Saadaval lisamiseks",
+      "search": "Otsinguvidinad",
+      "allAdded": "Iga vidin on juba sinu juhtpaneelil.",
+      "pluginRemoved": "Pluginat pole installitud"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Ettevõtted",
+        "description": "Haldage juriidilisi isikuid, kes hoiavad oma raamatupidamist teie kontol."
+      },
+      "general_ledger": {
+        "name": "Pearaamat",
+        "description": "Kontokaart, päevikukanded ja proovibilanss."
+      },
+      "receivables_payables": {
+        "name": "Nõuded ja võlad",
+        "description": "Kliendid ja tarnijad, müügiarved, tarnijate arved, maksed ja vananemine."
+      },
+      "item_catalog": {
+        "name": "Esemete kataloog",
+        "description": "Tooted ja teenused, mida sa ostad, laosid, valmistad ja müüd."
+      },
+      "inventory": {
+        "name": "Inventar",
+        "description": "Laod ja laotasemed, mida uuendatakse iga kviitungi, korjamise ja ülekandega."
+      },
+      "purchasing": {
+        "name": "Ostmine",
+        "description": "Ostutellimused koos heakskiiduga ja kauba laos laoseisu saamine."
+      },
+      "sales_crm": {
+        "name": "Müük ja CRM",
+        "description": "Müügivihjeid esimesest kontaktist võiduni ning müügitellimused täitmise kaudu."
+      },
+      "manufacturing": {
+        "name": "Tootmine",
+        "description": "Materjalide nimekirjad ja töökorraldused, mis tarbivad komponente ja toodavad laoseisu."
+      },
+      "hr_payroll": {
+        "name": "Personaliosakond ja palgaarvestus",
+        "description": "Töötajate andmed, puhkusetaotlused ja igakuised palgaarvestused."
+      },
+      "pos": {
+        "name": "Jaemüük (POS)",
+        "description": "Kassa, vahetused päeva lõpu aruannetega, tagastused ning lao- ja kassa seadistamine."
+      },
+      "ecommerce": {
+        "name": "E-kaubandus",
+        "description": "Ühenda turuplatsid, et tuua sisse tellimusi ja suruda laoseisud välja."
+      },
+      "bi_analytics": {
+        "name": "Täiustatud BI",
+        "description": "Koosta oma aruanded ja juhtpaneelid samadest numbritest, mida kasutab ülejäänud rakendus."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI assistent",
+    "intro": "Küsi kõike, mida muidu otsiksid või klõpsaksid läbi. Ma saan näidata kirjeid tabelitena, joonistada tabeleid ja valmistada muudatused ette heakskiitmiseks. Ma saan teha täpselt seda, mida sul lubatud on.",
+    "newChat": "Uus vestlus",
+    "noConversations": "Veel pole vestlusi.",
+    "delete": "Kustuta vestlus",
+    "confirmDelete": "Klõpsa uuesti, et kustutada",
+    "placeholder": "Esita küsimus või kirjelda, mida soovid teha...",
+    "send": "Saada",
+    "thinking": "Töötan selle kallal...",
+    "sources": "Allikad:",
+    "footnote": "Midagi ei muutu enne, kui sa selle kinnitad. Kõik, mida sa kinnitad, salvestatakse auditi logisse.",
+    "errors": {
+      "send": "Midagi läks valesti ja teie sõnumile ei vastatud. Palun proovige uuesti.",
+      "resolve": "Seda ei õnnestunud lõpetada. Palun proovige uuesti."
+    },
+    "values": {
+      "yes": "Jah",
+      "no": "Ei",
+      "items": "Ühtegi üksust | {count} üksus | {count} üksused",
+      "count": "Krahv"
+    },
+    "series": {
+      "monthly_revenue": "Igakuine tulu",
+      "revenue_by_customer": "Tulu kliendi kaupa",
+      "spend_by_vendor": "Kulutus müüja kaupa"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Ootan sinu heakskiitu",
+        "executed": "Tehtud",
+        "failed": "Heaks kiidetud, kuid seda ei saanud ellu viia",
+        "rejected": "Tagasi lükatud"
+      },
+      "approve": "Kinnita",
+      "reject": "Tagasi lükata",
+      "nothingYet": "Midagi pole veel muutunud.",
+      "noPermission": "Sul pole luba seda heaks kiita. Keegi, kellel on, võib selle heaks kiita.",
+      "failedBecause": "Midagi ei muutunud. Põhjus:",
+      "doneBy": "Teostas {user}.",
+      "seeAudit": "Vaata seda auditi logis"
+    },
+    "examples": {
+      "overdue": "Millised kliendiarved on hilinenud?",
+      "cash": "Mis on meie sularaha ja pangakonto?",
+      "topCustomers": "Näita meie parimaid kliente arveldatud summa järgi diagrammina",
+      "accounts": "Mitu kontot meil on iga tüübi kohta? Joonista skeem",
+      "newItem": "Lisa kataloogi uus üksus",
+      "newInvoice": "Loo kliendile arve",
+      "lowStock": "Millised esemed hakkavad laos otsa saama?",
+      "leave": "Näita otsust ootavad puhkusetaotlused"
+    },
+    "progress": {
+      "describe": "{resource} struktuuri kontrollimine",
+      "query": "Otsin üles {resource}",
+      "record": "Plaadi avamine {resource}",
+      "summarize": "Kokkuvõte {resource}",
+      "propose": "Ettepaneku ettevalmistamine: {action}",
+      "metric": "{name} arvutamine",
+      "series": "Diagrammi koostamine: {name}",
+      "reading": "Tulemuste lugemine"
+    }
+  }
+}

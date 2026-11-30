@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "plugins": "Plugins",
+    "settings": "Indstillinger",
+    "entities": "Enheder",
+    "accounts": "Kontoplan",
+    "journalEntries": "Dagbogsindlæg",
+    "trialBalance": "Prøvebalance",
+    "parties": "Kunder/leverandører",
+    "invoices": "Fakturaer",
+    "bills": "Lovforslag",
+    "aging": "Aldring",
+    "items": "Varekatalog",
+    "warehouses": "Lagre",
+    "stockLevels": "Lagerniveauer",
+    "purchaseOrders": "Indkøbsordrer",
+    "leads": "Hovedroller",
+    "salesOrders": "Salgsordrer",
+    "boms": "Materialelister",
+    "workOrders": "Arbejdsordrer",
+    "employees": "Medarbejdere",
+    "leaveRequests": "Orlovsanmodninger",
+    "payrollRuns": "Lønkørsler",
+    "posCheckout": "Checkout",
+    "posShifts": "Vagter",
+    "posSetup": "Opsætning af lager/kasse",
+    "ecommerceAccounts": "Markedspladsforbindelser",
+    "ecommerceOrders": "Markedsordrer",
+    "biReports": "Rapporter",
+    "biDashboards": "Dashboards",
+    "groups": {
+      "finance": "Finans",
+      "inventory": "Lager & Indkøb",
+      "sales": "Salg & CRM",
+      "manufacturing": "Fremstilling",
+      "hr": "HR & Løn",
+      "pos": "Detailhandel (POS)",
+      "ecommerce": "E-handel",
+      "bi": "Avanceret BI"
+    },
+    "assistant": "AI-assistent",
+    "auditLog": "Revisionslog",
+    "users": "Brugere & Roller"
+  },
+  "dashboard": {
+    "welcome": "Velkommen, {name}",
+    "refresh": "Opdater",
+    "customize": "Tilpas",
+    "emptyTitle": "Dit dashboard har ingen widgets",
+    "emptyBody": "Vælg, hvad du vil se, når du logger ind.",
+    "addWidgets": "Tilføj widgets"
+  },
+  "header": {
+    "newEntity": "Tilføj en virksomhed",
+    "entityCode": "Kode (f.eks. B)",
+    "entityName": "Firmanavn"
+  },
+  "common": {
+    "create": "Opret",
+    "close": "Luk",
+    "noData": "Ingen data.",
+    "label": "Label",
+    "value": "Værdi",
+    "noRecords": "Ingen optegnelser.",
+    "save": "Gem",
+    "no": "Nej",
+    "yes": "Ja",
+    "delete": "Slet",
+    "balance": "Balance",
+    "dueDate": "Terminsdato",
+    "lineDescription": "Linjebeskrivelse",
+    "selectVendor": "Vælg en leverandør",
+    "createDraft": "Opret udkast",
+    "addLine": "+ Tilføj linje",
+    "unitPrice": "Enhedspris",
+    "vendor": "Leverandør",
+    "description": "Beskrivelse",
+    "send": "Send",
+    "quantity": "Mængde",
+    "total": "Total",
+    "status": "Status",
+    "selectCustomer": "Vælg en kunde",
+    "customer": "Kunde",
+    "accountName": "Kontonavn",
+    "code": "Kode",
+    "type": "Type",
+    "currency": "Valuta",
+    "active": "Aktiv",
+    "add": "Tilføj",
+    "unit": "Enhed",
+    "sku": "SKU",
+    "name": "Navn",
+    "selectAccount": "Vælg en konto",
+    "credit": "Kreditering",
+    "date": "Dato",
+    "debit": "Debet",
+    "email": "E-mail",
+    "loading": "Indlæser...",
+    "select": "Vælg",
+    "platform": "Plattform",
+    "company": "Firma",
+    "warehouse": "Lager",
+    "item": "Item",
+    "createdAt": "Oprettet",
+    "error": "Fejl",
+    "selectEmployee": "Vælg en medarbejder",
+    "start": "Start",
+    "employee": "Medarbejder",
+    "approve": "Godkend",
+    "reject": "Afvis",
+    "end": "Slut",
+    "days": "Dage",
+    "selectWarehouse": "Vælg et lager",
+    "selectItem": "Vælg et element",
+    "store": "Butik",
+    "till": "Till",
+    "selectTill": "Vælg en kasse",
+    "ordered": "Bestilt",
+    "remaining": "Tilbageværende",
+    "confirm": "Bekræft",
+    "edit": "Rediger",
+    "addNew": "Tilføj nyt",
+    "cancel": "Annuller",
+    "amount": "Beløb"
+  },
+  "login": {
+    "invalid": "Forkert brugernavn/e-mail eller adgangskode.",
+    "username": "Brugernavn eller e-mail",
+    "submit": "Log ind",
+    "password": "Adgangskode",
+    "forgotLink": "Glemt adgangskode?",
+    "forgotTitle": "Nulstil din adgangskode",
+    "forgotSubtitle": "Indtast dit brugernavn eller din e-mailadresse, og vi sender dig et link til nulstilling af adgangskoden.",
+    "forgotSubmit": "Send nulstillingslink",
+    "forgotSent": "Hvis en aktiv konto med en matchende e-mail findes, er der sendt et link til nulstilling af adgangskoden.",
+    "backToLogin": "Tilbage til log ind",
+    "resetTitle": "Indstil en ny adgangskode",
+    "resetNewPassword": "Ny adgangskode",
+    "resetConfirmPassword": "Bekræft ny adgangskode",
+    "resetSubmit": "Opdater adgangskode",
+    "resetMismatch": "Adgangskoderne stemmer ikke overens.",
+    "resetTooShort": "Adgangskoden skal være mindst 6 tegn.",
+    "resetSuccess": "Din adgangskode er blevet opdateret. Du kan nu logge ind.",
+    "resetInvalid": "Dette nulstillingslink er ugyldigt eller udløbet."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Moduler",
+      "assistant": "AI-assistent",
+      "control": "Kontrol",
+      "plans": "Planer",
+      "roadmap": "Vejkort",
+      "faq": "FAQ",
+      "signIn": "Log ind",
+      "signUp": "Tilmeld"
+    },
+    "hero": {
+      "eyebrow": "ERP til små og mellemstore virksomheder",
+      "title": "Administrer hele virksomheden fra ét sted, og spørg bare om det, du har brug for.",
+      "body": "ERPIntel samler finans, lager, indkøb, salg, produktion, HR og detailhandel i ét system. En AI-assistent er indbygget i det hele: den slår ting op, tegner diagrammet og forbereder arbejdet til godkendelse.",
+      "primary": "Start 1-måneds gratis prøveperiode",
+      "secondary": "Se planer",
+      "imageAlt": "ERPIntel-dashboardet: kontanter, indtægter, tilgodehavender og udbetalinger som tal, et skema over indtægter og udgifter samt en liste over punkter, der kræver opmærksomhed.",
+      "imageNote": "Skærmbilleder på denne side viser eksempeldata."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "plugins, du kan tilføje eller fjerne"
+      },
+      {
+        "value": "130+",
+        "label": "handlinger, hver enkelt anvendbar af assistenten"
+      },
+      {
+        "value": "47",
+        "label": "dashboard-widgets at vælge imellem"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Tyrkisk og engelsk, hele vejen"
+      }
+    ],
+    "modules": {
+      "title": "Alt det, en voksende virksomhed kører på",
+      "body": "Hvert område er et plugin. Installer dem, du bruger, fjern dem, du ikke gør, og tilføj flere, efterhånden som virksomheden vokser. De deler alle et sæt bøger og et sæt registre.",
+      "items": {
+        "ledger": {
+          "title": "Hovedbog",
+          "body": "Kontoplan baseret på Tekdüzen Hesap Planı, journalposter, saldoopgørelse og konsolidering for flere selskaber."
+        },
+        "receivables": {
+          "title": "Tilgodehavender og gæld",
+          "body": "Kunder og leverandører, fakturaer og regninger, delbetalinger og forfald opdelt efter dage."
+        },
+        "inventory": {
+          "title": "Lager",
+          "body": "Flere lagre, lagerniveauer, der følger hver modtagelse, pluk og overførsel, og advarsler ved lavt lager."
+        },
+        "purchasing": {
+          "title": "Indkøb",
+          "body": "Indkøbsordrer med godkendelsestærskel, varer modtaget på lager, og leverandørfaktura oprettet for dig."
+        },
+        "sales": {
+          "title": "Salg og CRM",
+          "body": "Leads fra første kontakt til vundet, og salgsordrer fra bekræftelse til afsendelse."
+        },
+        "manufacturing": {
+          "title": "Produktion",
+          "body": "Stabslister og arbejdsordrer, der forbruger komponenter og sætter færdigvarer på lager."
+        },
+        "hr": {
+          "title": "HR og løn",
+          "body": "Medarbejderoplysninger, orlovsanmodninger og månedlig løn med SGK-præmier, indkomstskat og stempelafgift beregnet på."
+        },
+        "pos": {
+          "title": "Detailhandel (POS)",
+          "body": "Checkout med opdelte betalinger, vagter og rapporter ved dagens slutning, returneringer og salg via en tabt forbindelse."
+        },
+        "ecommerce": {
+          "title": "E-handel",
+          "body": "Forbind en markedsplads for at bringe ordrer ind som salgsordrer og sende lagerniveauer ud."
+        },
+        "bi": {
+          "title": "Rapporter og BI",
+          "body": "Byg dine egne diagrammer og dashboards ud fra de samme figurer, som resten af systemet bruger."
+        },
+        "companies": {
+          "title": "Virksomheder",
+          "body": "Kør flere juridiske enheder under én konto, hver med sin egen regnskab, og skift mellem dem med et klik."
+        },
+        "catalog": {
+          "title": "Varekatalog",
+          "body": "Én liste over de produkter og tjenester, du køber, lagerer, laver og sælger, delt af alle andre områder."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "AI-assistent",
+      "title": "Spørg efter det i stedet for at klikke efter det",
+      "body": "Assistenten kan gøre hvad du kan gøre på skærmene, beskrevet i almindeligt sprog, på tyrkisk eller engelsk.",
+      "points": [
+        {
+          "title": "Svar, du kan tjekke",
+          "body": "Tallene kommer fra dine optegnelser og vises som en tabel eller et diagram ved siden af svaret, med et link til den skærm, de kommer fra."
+        },
+        {
+          "title": "Arbejde, forberedt til dig",
+          "body": "Bed det om at oprette en faktura, godkende ferie eller rette en optegnelse. Det forbereder ændringen og viser dig nøjagtigt, hvad det vil gøre."
+        },
+        {
+          "title": "Intet sker uden dig",
+          "body": "Hver ændring venter på din godkendelse. Den kører derefter under dit navn og dine tilladelser, og vises i revisionsloggen."
+        }
+      ],
+      "examplesTitle": "Ting folk spørger om",
+      "examples": [
+        "Hvilke kunders fakturaer er forfaldne?",
+        "Vis omsætning efter måned for dette år som et diagram",
+        "Opret en faktura for Anadolu Yapı for 12 paller",
+        "Hvilke varer løber tør i denne uge?"
+      ],
+      "imageAlt": "En samtale med assistenten: et spørgsmål om forfaldne fakturaer besvaret med en tabel, et indtægtsdiagram og en foreslået faktura, der venter på godkendelse."
+    },
+    "control": {
+      "eyebrow": "Kontrol",
+      "title": "Du bestemmer, hvem der kan gøre hvad, og du kan se, hvad der blev gjort",
+      "permissions": {
+        "title": "Tilladelser, der matcher den måde, du arbejder på",
+        "body": "Hver handling i systemet, fra visning af en rapport til at poste en journalpost, kan gives eller tilbageholdes. Sammendel handlinger i tilladelser, tilladelser i roller og giv roller til personer. Assistenten er underlagt de samme regler."
+      },
+      "audit": {
+        "title": "En fuld revisionslog med fortrydelse",
+        "body": "Hver ændring registreres: hvem der lavede den, hvornår, manuelt eller gennem assistenten, og hvordan registreringen så ud før og efter. Fejl kan rettes fra loggen, og fortrydelsen bliver også registreret.",
+        "imageAlt": "Revisionsloggen: en liste over handlinger med personen, kanalen (manuel eller AI-assistent), registreringen og en Fortryd-knap."
+      },
+      "plugins": {
+        "title": "Kun de skærme, du har brug for",
+        "body": "Tilføj eller fjern et plugin, og dets sider, dashboard-widgets og assistentfunktioner vises eller forsvinder samtidig. Dine data forbliver på samme måde uanset hvad.",
+        "imageAlt": "Plugins-siden: et kort for hvert plugin med dets sider og en Tilføj eller Fjern knap."
+      }
+    },
+    "safety": {
+      "title": "Hvordan en anmodning til assistenten bliver til en ændring",
+      "steps": [
+        {
+          "title": "Du spørger",
+          "body": "Med dine egne ord, i det sprog du arbejder på."
+        },
+        {
+          "title": "Det tjekker",
+          "body": "Den finder de reelle optegnelser og validerer ændringen efter de samme regler som skærmene."
+        },
+        {
+          "title": "Du godkender det",
+          "body": "Du ser handlingen, posten og alle værdier, der vil ændre sig, og vælger Godkend eller Afvis."
+        },
+        {
+          "title": "Det står på rekorden",
+          "body": "Ændringen foretages i dit navn og logges og kan fortrydes."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Planer & inkluderede plugins",
+      "title": "Gennemsigtige planer med inkluderede plugins",
+      "body": "Hver plan inkluderer Core Accounting, Turkish GİB-overholdelse, Base AI Assistant og 1-dags dataimport. Start med en 1-måneds gratis prøveperiode.",
+      "perUser": "pr. måned (+ moms) • 1-måneds gratis prøveperiode",
+      "indicative": "TRY-tallene er illustrative til 1 USD = 38,00 TRY; den årlige forudbetaling giver 12 måneder til prisen 10.",
+      "addOn": "Brug for et ekstra modul (CRM, HR/SGK, POS, E-Commerce, Avanceret BI)? Tilføj det til en fast pris pr. bruger.",
+      "popular": "Mest populære",
+      "cta": "Start 1-måneds gratis prøveperiode",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Starter: Micro Workshop",
+          "audience": "1–5 brugere • CNC, laser & værksteder",
+          "price": "$250 / måned",
+          "features": [
+            "Core Finance & Turkish GİB Pack",
+            "Base AI-assistent",
+            "1 plugin efter valg (lagerbeholdning eller arbejdsordrer)",
+            "1-dags dataimport"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Kategori 1: KOBİ / Jobshop",
+          "audience": "5–15 brugere • Ordrebaseret produktion",
+          "price": "$490 / måned",
+          "features": [
+            "Alt i Starter",
+            "Inkluderet: Fremstilling (BOM & skrotomkostninger)",
+            "Inkluderet: Indkøb / Indkøb",
+            "Inkluderet: Grundlæggende WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Kategori 2: OSB Mellemstor",
+          "audience": "15–40 brugere • Serieproduktionsanlæg",
+          "price": "$1.250 / måned",
+          "features": [
+            "Alt i kategori 1",
+            "Inkluderet: Multi-Line MRP & Fuld stregkode WMS",
+            "Inkluderet: Salg & CRM + HR & Løn (SGK)",
+            "Inkluderet: 2.500 månedlige AI-handlingskreditter",
+            "KOSGEB Digital Transformation berettiget"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Kategori 3: Virksomhed",
+          "audience": "40+ brugere • Multi-anlæg & lotsporing",
+          "price": "$2.600 / måned",
+          "features": [
+            "Alle plugins inkluderet (projekter & avanceret BI)",
+            "Inkluderet: Ubegrænsede AI-agenter",
+            "Inkluderet: Lot/udløbsdato & Multi-Plant Sync",
+            "Brugerdefineret EDI/API & On-Premise GPU-mulighed"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Køreplan",
+      "title": "Hvad er her i dag, og hvad er det næste",
+      "body": "Vi vil hellere sige det lige ud end at lade dig finde ud af det senere.",
+      "today": {
+        "title": "Tilgængelig i dag",
+        "items": [
+          "Hovedbog, tilgodehavender og gældsforpligtelser, multi-selskab",
+          "Lagerbeholdning, indkøb, salg og CRM, produktion",
+          "HR og løn, detail-POS, markedspladssynkronisering",
+          "AI-assistent med tabeller, diagrammer og godkendelser",
+          "Roller og tilladelser, revisionslog med fortrydelse",
+          "Konfigurerbart dashboard og plugins"
+        ]
+      },
+      "next": {
+        "title": "Kommer næste",
+        "items": [
+          "Tyrkiske e-dokumenter: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge og KDV-deklarationer",
+          "Migration fra Logo og Mikro",
+          "Planlagte AI-agenter, der arbejder selvstændigt",
+          "Projektledelse",
+          "Single sign-on"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Spørgsmål folk stiller først",
+      "items": [
+        {
+          "q": "Kan AI'en ændre mine data på egen hånd?",
+          "a": "Nej. Den kan læse, hvad du har lov til at læse, og forberede ændringer, du har lov til at lave, men hver ændring venter på, at en person godkender den. Godkendte ændringer kører under den persons navn og skrives ind i revisionsloggen."
+        },
+        {
+          "q": "Finder AI'en på tal?",
+          "a": "Tal og diagrammer beregnes af systemet ud fra dine registre, ikke af AI'en, og hvert svar viser den tabel eller det diagram, det er baseret på. Du bør stadig behandle det som en assistent: tjek tabellen ved siden af et svar, før du handler på det."
+        },
+        {
+          "q": "Skal jeg bruge alle moduler?",
+          "a": "Nej. Hvert område er et plugin. Start med økonomi og tilføj lager, salg eller løn, når du har brug for det. At fjerne et plugin skjuler dets skærme uden at slette nogen data."
+        },
+        {
+          "q": "Er det klar til tyrkisk e-Fatura og e-Defter?",
+          "a": "Ikke endnu. Regnskabet følger Tekdüzen Hesap-planen, og lønsystemet følger tyrkiske regler, men direkte e-dokumentindberetning hos GİB er stadig under opbygning. Det er det første punkt på køreplanen."
+        },
+        {
+          "q": "Kan jeg rette en fejl tilbage?",
+          "a": "Som regel ja. Oprettelse, redigering og sletning af poster kan fortrydes fra revisionsloggen, ligesom trin som at sende en faktura eller godkende en anmodning. Handlinger, der flytter varer eller penge, såsom modtagelse af varer eller et POS-salg, korrigeres i stedet med en retur eller en korrigerende post."
+        },
+        {
+          "q": "Hvem kan se hvad?",
+          "a": "Du beslutter, handling for handling. En person uden tilladelse til at se fakturaer kan ikke se dem på skærmene, i dashboardet, i revisionsloggen eller gennem assistenten."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Se det med dit eget firma i",
+      "body": "Log ind for at udforske systemet.",
+      "primary": "Log ind"
+    },
+    "footer": {
+      "tagline": "Ét system for hele virksomheden, med en assistent indbygget.",
+      "rights": "Alle rettigheder forbeholdes."
+    },
+    "signup": {
+      "title": "Opret din 1-måneds gratis prøvekonto",
+      "subtitle": "Alle plugins er låst op i 30 dage. Ingen kreditkort kræves.",
+      "companyName": "Firmanavn",
+      "username": "Brugernavn",
+      "email": "E-mail",
+      "password": "Adgangskode (min 6 tegn)",
+      "plan": "Udvalgt plan",
+      "submit": "Opret konto & Start",
+      "submitting": "Forberedelse af dit isolerede arbejdsområde (15–30'erne)...",
+      "error": "Kunne ikke oprette konto.",
+      "passwordConfirm": "Bekræft adgangskode",
+      "passwordMismatch": "Adgangskoderne stemmer ikke overens.",
+      "createdTitle": "Din konto er blevet oprettet!",
+      "emailSentNotice": "En bekræftelsesmail er blevet sendt til {email}.",
+      "linkNotice": "Du kan klikke på bekræftelseslinket nedenfor for at bekræfte din e-mail.",
+      "confirmationLinkLabel": "Bekræftelseslink:",
+      "continueSetup": "Fortsæt med at opsætte →"
+    },
+    "migration": {
+      "eyebrow": "1-dags dataimport",
+      "title": "Hent nemt dine data fra din eksisterende software",
+      "body": "Importer kunder, leverandører, varekataloger og kontoplaner fra Logo, Netsis, Mikro, SAP Business One eller Excel/CSV på få minutter – uden måneders rådgivning.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Løb / Spring / Flyv)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Upload eller indsæt din liste",
+          "body": "Indsend en Excel-, CSV- eller JSON-eksport direkte fra dit nuværende ERP eller regneark."
+        },
+        {
+          "title": "2. Automatisk feltkortlægning",
+          "body": "ERPIntel genkender automatisk Logo-, Netsis-, Mikro- og SAP B1-kolonner og validerer skatte-ID'er, SKU'er og enheder."
+        },
+        {
+          "title": "3. Lev på én dag",
+          "body": "Dine historiske kunder, leverandører, produkter og konti importeres pænt, så dit team starter samme dag."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Trin {current} i {total}",
+    "nextStep": "Næste skridt",
+    "back": "Tilbage",
+    "finishSetup": "Færdiggør opsætning og start",
+    "errorSaving": "Kunne ikke gemme onboarding-opsætningen.",
+    "step1": {
+      "eyebrow": "Indledende opsætning • Plugin-valg",
+      "title": "Hvilke plugins bør vi aktivere for din virksomhed?",
+      "description": "Kerneregnskab, tyrkisk GİB-overholdelse og AI Assistant er altid inkluderet. Vælg de moduler, du har brug for, nedenfor, og klik på pilen for at fortsætte.",
+      "inputPlaceholder": "Søg eller filtrer plugins (f.eks. produktion, lager, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Indledende opsætning • Dataimport",
+      "title": "Importer data fra din eksisterende software",
+      "description": "Indsæt rækker eller upload en eksport fra Logo, Netsis, Mikro, SAP Business One eller Excel/CSV. Du kan også springe over og importere senere."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Lager & WMS",
+        "desc": "Multi-lagerlager, stregkode og flytninger"
+      },
+      "purchasing": {
+        "title": "Indkøb",
+        "desc": "Leverandører, indkøbsordrer og godkendelser"
+      },
+      "sales_crm": {
+        "title": "Salg & CRM",
+        "desc": "Leads, tilbud og salgsordrer"
+      },
+      "manufacturing": {
+        "title": "Fremstilling (MRP)",
+        "desc": "Soversigter, arbejdsordrer og skrot"
+      },
+      "hr_payroll": {
+        "title": "HR & Løn",
+        "desc": "Medarbejdere, orlovsanmodninger og SGK-løn"
+      },
+      "pos": {
+        "title": "POS / Retail",
+        "desc": "Checkout, vagter og offline robusthed"
+      },
+      "ecommerce": {
+        "title": "E-handel",
+        "desc": "Synkronisering af markedsplads- og butiksordrer"
+      },
+      "bi_analytics": {
+        "title": "Avanceret BI & Analytics",
+        "desc": "Brugerdefinerede rapporter, dashboards og prognoser"
+      }
+    },
+    "trialBanner": "1-måneds gratis prøveperiode • Alle plugins låst op",
+    "trialHeaderBadge": "Trial (Slut: {date})"
+  },
+  "settings": {
+    "title": "Indstillinger",
+    "subtitle": "Administrer din profilinformation, adgangskode og import af virksomhedsdata.",
+    "tabs": {
+      "profile": "Profiloplysninger",
+      "billing": "Abonnement & Betalinger",
+      "dataImport": "Dataimport"
+    },
+    "profile": {
+      "heading": "Profiloplysninger",
+      "subheading": "Opdater dit navn, din e-mailadresse og dit interface-sprog.",
+      "username": "Brugernavn",
+      "email": "E-mail",
+      "firstName": "Fornavn",
+      "lastName": "Efternavn",
+      "language": "Foretrukket sprog",
+      "trialUntil": "Prøveperiode indtil {date}",
+      "saveBtn": "Gem profil",
+      "saved": "Profil opdateret.",
+      "saveError": "Kunne ikke opdatere profil."
+    },
+    "password": {
+      "heading": "Skift adgangskode",
+      "subheading": "Efterlad tomt, hvis du ikke ønsker at ændre din adgangskode.",
+      "current": "Nuværende adgangskode",
+      "new": "Ny adgangskode",
+      "confirm": "Bekræft ny adgangskode",
+      "required": "Indtast venligst din nuværende og nye adgangskode.",
+      "mismatch": "De nye adgangskoder stemmer ikke overens.",
+      "tooShort": "Den nye adgangskode skal være mindst 6 tegn.",
+      "saveBtn": "Opdater adgangskode",
+      "saved": "Adgangskode opdateret.",
+      "saveError": "Kunne ikke opdatere adgangskode."
+    },
+    "billing": {
+      "currentHeading": "Nuværende abonnement",
+      "activePlanLabel": "Aktiv plan",
+      "renewsOn": "Periode slutter: {date}",
+      "cancelBtn": "Annuller abonnement",
+      "cancelSuccess": "Abonnement annulleret.",
+      "checkoutHeading": "Vælg plan & betal med Paddle",
+      "checkoutSubheading": "Vælg månedlig eller årlig fakturering (20% rabat på årlige planer).",
+      "monthly": "Månedlig",
+      "annualDiscount": "Årlig (20% rabat)",
+      "perMonth": "/ måned",
+      "perYear": "/ år",
+      "paddleTitle": "Paddle sikker checkout",
+      "paddleDesc": "Kort, Apple Pay, Google Pay og automatiseret skattefaktura håndteres sikkert af Paddle.",
+      "totalLabel": "Total",
+      "payBtn": "Betal med Paddle & Aktivér",
+      "alreadyActiveBtn": "Nuværende aktive plan",
+      "processing": "Processerer...",
+      "paymentSuccess": "Betalingen er lykkedes, og dit abonnement er nu aktivt.",
+      "paymentError": "Betalingen kunne ikke gennemføres.",
+      "historyHeading": "Betalingshistorik",
+      "noHistory": "Ingen betalinger registreret endnu.",
+      "colDate": "Dato",
+      "colPlan": "Plan",
+      "colAmount": "Beløb",
+      "colCard": "Kort",
+      "colRef": "Reference",
+      "colStatus": "Status"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Dataimport (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importér dine eksisterende ERP- eller Excel/CSV-poster (kunder/leverandører, varer, kontoplan) til ERPIntel på én dag.",
+    "dataTypeLabel": "Datatype:",
+    "types": {
+      "auto": "Auto-Detect",
+      "parties": "Kunder / Leverandører (Parter)",
+      "items": "Varer / Produkter",
+      "accounts": "Kontoplan"
+    },
+    "loadSample": "Prøv med eksempeldata",
+    "pastePlaceholder": "Indsæt eksporterede CSV-, semikolon-separerede, tabseparerede eller JSON-rækker her (med kolonneoverskrifter i første række). \nEksempel: \nNavn, skatte-ID, telefon, e-mail\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Arkiv / indsæt tekst",
+      "database": "Direkte databaseforbindelse"
+    },
+    "db": {
+      "urlLabel": "Databaseforbindelses-URL (valgfrit, hvis vært/bruger udfyldes nedenfor)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Databasetype",
+      "hostLabel": "Vært",
+      "portLabel": "Havn",
+      "nameLabel": "Databasenavn",
+      "userLabel": "Brugernavn",
+      "passwordLabel": "Adgangskode",
+      "tableLabel": "Tabelnavn (f.eks. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Eller skrivebeskyttet SELECT-forespørgsel (valgfrit)",
+      "queryPlaceholder": "VÆLG CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR FRA LG_001_CLCARD",
+      "fetchImportBtn": "Tilslut & Importer hele databasen",
+      "wholeDbHint": "Alle tabeller i den tilsluttede database (kunder, elementer, konti) vil blive fundet og importeret automatisk.",
+      "missingTarget": "Angiv venligst en database-URL eller værtsforbindelsesoplysninger."
+    },
+    "uploadFile": "2. Vælg en Excel / CSV / JSON-fil fra din computer",
+    "importBtn": "Importer data",
+    "importing": "Import...",
+    "successSummary": "{type} import fuldført: {created} oprettet, {updated} opdateret, {skipped} sprunget over.",
+    "errors": {
+      "emptyInput": "Indsæt venligst data eller vælg en fil, der skal importeres.",
+      "failed": "Dataimport mislykkedes."
+    },
+    "sourceQuestion": "1. Hvilket software er dine arkiver i øjeblikket?",
+    "loadSampleHint": "Udfylder en færdiglavet eksempeleksport for den valgte software, så du kan teste import",
+    "orPasteHint": "— eller indsæt din kunde-/vareliste direkte i boksen nedenfor —",
+    "expectedFieldsLabel": "Understøttede felter (kolonner):",
+    "fields": {
+      "partyName": "Firma-/partinavn",
+      "partyType": "Type (kunde / leverandør)",
+      "taxId": "Skatte-ID (VKN / TCKN)",
+      "phone": "Telefon",
+      "email": "E-mail",
+      "sku": "SKU / Varekode",
+      "itemName": "Varenavn",
+      "unit": "Enhed (stk., kg...)",
+      "accountCode": "Kontokode",
+      "accountName": "Kontonavn",
+      "accountType": "Kontotype"
+    }
+  },
+  "legal": {
+    "backHome": "Tilbage til hjemmet",
+    "lastUpdated": "Sidst opdateret: 30. november 2026",
+    "footer": {
+      "product": "Produkt",
+      "legal": "Jura & Fakturering",
+      "contact": "Kontakt",
+      "privacy": "Privatlivspolitik & KVKK",
+      "terms": "Brugsbetingelser",
+      "payment": "Betalings- og faktureringsvilkår"
+    },
+    "privacy": {
+      "title": "Privatlivspolitik & KVKK-meddelelse",
+      "sections": [
+        {
+          "heading": "1. Dataisolering & Controller",
+          "body": "ERPIntel (https://erpintel.net) isolerer hver kundes finansielle, lager-, produktions- og HR-poster i et dedikeret PostgreSQL-skema (schema-per-tenant), i overensstemmelse med den tyrkiske KVKK-lov nr. 6698."
+        },
+        {
+          "heading": "2. AI & Forretningshemmeligheders privatliv",
+          "body": "AI-assistenten respekterer række- og rolleniveau-tilladelser og kræver bekræftelse for at ændre handlinger. Kategori 3 Enterprise-kunder kan implementere på en isoleret enkelt-tenant VPC eller on-premise GPU-server, så proprietære BOMs og priser aldrig forlader deres netværk."
+        },
+        {
+          "heading": "3. Tilbageholdelse og dine rettigheder",
+          "body": "Dine data forbliver krypterede gennem hele dit abonnement. For adgang, eksport eller sletningsanmodninger i henhold til KVKK Artikel 11, kontakt support{'@'}erpintel.net eller +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Brugsbetingelser",
+      "sections": [
+        {
+          "heading": "1. Serviceomfang & 30-dages gratis prøveperiode",
+          "body": "ERPIntel tilbyder cloud SaaS og enterprise ERP-tjenester. Hver nyregistrerede workspace modtager en 30-dages gratis prøveperiode med alle plugins låst op."
+        },
+        {
+          "heading": "2. Kontosikkerhed & Overholdelse",
+          "body": "Kunder er ansvarlige for brugernes login-oplysninger og nøjagtigheden af lovpligtige indberetninger (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel opretholder en uforanderlig revisionslog over system- og AI-handlinger."
+        },
+        {
+          "heading": "3. Ejerskab & Gældende lov",
+          "body": "ERPIntel bevarer intellektuel ejendom i platformsoftwaren; du bevarer 100 % ejerskab af alle forretningsdata, du uploader eller importerer. Disse vilkår reguleres af Republikken Tyrkiets love."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Betalings-, abonnements- og refunderingsvilkår",
+      "sections": [
+        {
+          "heading": "1. Prisfastsættelse, valuta og fakturering",
+          "body": "ERPIntel-planer er forankret i USD og faktureret i tyrkisk lira (TRY) til TCMB-salgsprisen på fakturadatoen (priser ekskl. moms/KDV). Starter ($250/måned) og kategori 1 ($490/måned) inkluderer 0 TL selvbetjeningsopsætning."
+        },
+        {
+          "heading": "2. Årlig forudbetaling & tilføjelsesplugins",
+          "body": "Årlige forudbetalingstilbud 12 måneder til prisen 10 (16,7% besparelse). Valgfrie plugins (CRM, HR/SGK, POS, E-Commerce, Advanced BI) kan tilføjes mod et fast månedligt gebyr pr. bruger."
+        },
+        {
+          "heading": "3. Annullering og refunderinger",
+          "body": "Månedlige abonnementer kan blive annulleret når som helst før næste faktureringscyklus. Der pålægges ingen gebyrer under den 30-dages gratis prøveperiode. Gebyrer for assisteret onboarding eller enterprise GPU-opsætning aftales på forhånd."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Kontakt & Live Demo",
+      "subtitle": "Kontakt os direkte ved spørgsmål om ERPIntel, 1-dags datamigrering eller KOSGEB-berettigede produktionsimplementeringer.",
+      "ownerLabel": "Kontakt",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-mail",
+      "form": {
+        "name": "Fuldt navn",
+        "company": "Firmanavn",
+        "phone": "Telefon",
+        "email": "E-mail",
+        "message": "Din besked / Krav",
+        "submit": "Send besked",
+        "sent": "Tak! Din besked er modtaget, og vi kontakter dig snarest."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Bekræftelsestoken mangler.",
+      "invalid": "Bekræftelseslinket er ugyldigt eller udløbet.",
+      "successTitle": "E-mail bekræftet",
+      "successBody": "Din {company} ({username}) konto er verificeret. Din 1-måneds gratis prøveperiode er aktiv.",
+      "continueSetup": "Fortsæt med at opsætte →",
+      "errorTitle": "Bekræftelsen mislykkedes"
+    }
+  },
+  "table": {
+    "noViews": "Ingen gemte visninger endnu.",
+    "updateView": "Opdater den aktuelle visning",
+    "shared": "Offentlig (delt)",
+    "newView": "+ Gem som ny visning",
+    "viewName": "Visningsnavn",
+    "filter": "Filter...",
+    "columns": "Kolonner",
+    "views": "Visninger",
+    "sharedTag": "(delt)",
+    "personalTag": "(personlig)",
+    "allColumns": "Alle kolonner"
+  },
+  "plugins": {
+    "title": "Plugins",
+    "subtitle": "Hver side i venstremenuen kommer fra et plugin. Tilføj dem, som din virksomhed bruger, fjern dem, som den ikke bruger, og vælg, hvilke widgets der vises på dit dashboard.",
+    "system": "System",
+    "tabs": {
+      "plugins": "Plugins",
+      "widgets": "Dashboard-widgets"
+    },
+    "readOnly": "Kun en administrator kan tilføje eller fjerne plugins. Du kan stadig arrangere dine egne dashboard-widgets.",
+    "search": "Søg plugins",
+    "filters": {
+      "all": "Alle",
+      "installed": "Installeret",
+      "available": "Ikke installeret"
+    },
+    "noMatches": "Intet matcher din søgning.",
+    "sections": {
+      "core": "Kerner",
+      "packages": "Pakker"
+    },
+    "status": {
+      "installed": "Installeret",
+      "notInstalled": "Ikke installeret",
+      "notLicensed": "Ikke i dit abonnement"
+    },
+    "widgetCount": "Ingen dashboard-widgets | {count}-dashboard-widget | {count}-dashboard-widgets",
+    "actions": {
+      "add": "Tilføj",
+      "remove": "Fjern"
+    },
+    "removeNote": "At fjerne et plugin skjuler dets sider og dashboard-widgets for alle i din virksomhed. Ingen data slettes, og at tilføje dem igen gendanner alt, som det var.",
+    "errors": {
+      "toggle": "Plugin'et kunne ikke ændres. Prøv igen.",
+      "layout": "Dit dashboard-layout kunne ikke gemmes. Prøv igen."
+    },
+    "widgets": {
+      "intro": "Disse indstillinger er udelukkende dine. Træk for at omordne, eller brug pilene. Widgets tilbydes kun for plugins, der er installeret.",
+      "saving": "Sparer...",
+      "saved": "Alle gemte ændringer",
+      "reset": "Nulstil til standardindstillinger",
+      "viewPanel": "Vis dashboard",
+      "onPanel": "På dit dashboard",
+      "panelEmpty": "Intet på dit dashboard endnu. Tilføj widgets fra listen nedenfor.",
+      "size": "Widgetbredde",
+      "sizes": {
+        "sm": "Lille: en fjerdedel af rækken",
+        "md": "Medium: halvdelen af rækken",
+        "lg": "Stor: hele rækken"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Ryk op",
+      "moveDown": "Ryk ned",
+      "remove": "Fjern fra dashboard",
+      "available": "Tilgængelig til tilføjelse",
+      "search": "Søg widgets",
+      "allAdded": "Hver widget ligger allerede på dit dashboard.",
+      "pluginRemoved": "Plugin ikke installeret"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Virksomheder",
+        "description": "Administrer de juridiske enheder, der fører deres egne regnskaber under din konto."
+      },
+      "general_ledger": {
+        "name": "Generalregnskabsbogen",
+        "description": "Kontoplan, journalposter og prøvebalance."
+      },
+      "receivables_payables": {
+        "name": "Tilgodehavender & Tilgodehavender",
+        "description": "Kunder og leverandører, salgsfakturaer, leverandørregninger, betalinger og aldring."
+      },
+      "item_catalog": {
+        "name": "Varekatalog",
+        "description": "De produkter og tjenester, du køber, lagerer, fremstiller og sælger."
+      },
+      "inventory": {
+        "name": "Inventar",
+        "description": "Lagre og lagerniveauer, opdateret ved hver kvittering, opsamling og overførsel."
+      },
+      "purchasing": {
+        "name": "Indkøb",
+        "description": "Indkøbsordrer med godkendelse og modtagelse af varer på lager."
+      },
+      "sales_crm": {
+        "name": "Salg & CRM",
+        "description": "Leads fra første kontakt til vundet, og salgsordrer gennem opfyldelse."
+      },
+      "manufacturing": {
+        "name": "Fremstilling",
+        "description": "Soversigter og arbejdsordrer, der forbruger komponenter og producerer lager."
+      },
+      "hr_payroll": {
+        "name": "HR & Løn",
+        "description": "Medarbejderoptegnelser, orlovsanmodninger og månedlige lønudtalelser."
+      },
+      "pos": {
+        "name": "Detailhandel (POS)",
+        "description": "Checkout, vagter med dagrapporter, returneringer samt opsætning af butik og kasse."
+      },
+      "ecommerce": {
+        "name": "E-handel",
+        "description": "Forbind markedspladser for at hente ordrer og skubbe lagerniveauer ud."
+      },
+      "bi_analytics": {
+        "name": "Avanceret BI",
+        "description": "Byg dine egne rapporter og dashboards ud fra de samme tal, som resten af appen bruger."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI-assistent",
+    "intro": "Bed om alt, hvad du ellers ville slå op eller klikke dig igennem. Jeg kan vise optegnelser som tabeller, tegne diagrammer og forberede ændringer, som du kan godkende. Jeg kan gøre præcis det, du har tilladelse til.",
+    "newChat": "Ny samtale",
+    "noConversations": "Ingen samtaler endnu.",
+    "delete": "Slet samtale",
+    "confirmDelete": "Klik igen for at slette",
+    "placeholder": "Stil et spørgsmål eller beskriv, hvad du vil have gjort...",
+    "send": "Send",
+    "thinking": "Arbejder på det...",
+    "sources": "Kilder:",
+    "footnote": "Intet ændres, før du godkender det. Alt, hvad du godkender, bliver registreret i revisionsloggen.",
+    "errors": {
+      "send": "Noget gik galt, og din besked blev ikke besvaret. Prøv venligst igen.",
+      "resolve": "Dette kunne ikke gennemføres. Prøv venligst igen."
+    },
+    "values": {
+      "yes": "Ja",
+      "no": "Nej",
+      "items": "Ingen elementer | {count}-element | {count}-elementer",
+      "count": "Count"
+    },
+    "series": {
+      "monthly_revenue": "Månedlige indtægter",
+      "revenue_by_customer": "Omsætning pr. kunde",
+      "spend_by_vendor": "Forbrug efter leverandør"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Venter på din godkendelse",
+        "executed": "Færdig",
+        "failed": "Godkendt, men det kunne ikke gennemføres",
+        "rejected": "Afvist"
+      },
+      "approve": "Godkend",
+      "reject": "Afvis",
+      "nothingYet": "Intet er blevet ændret endnu.",
+      "noPermission": "Du har ikke tilladelse til at godkende dette. En, der gør, kan godkende det.",
+      "failedBecause": "Intet blev ændret. Grund:",
+      "doneBy": "Udført af {user}.",
+      "seeAudit": "Se det i revisionsloggen"
+    },
+    "examples": {
+      "overdue": "Hvilke kundefakturaer er forfaldne?",
+      "cash": "Hvad er vores kontant- og bankbeholdning?",
+      "topCustomers": "Vis vores topkunder efter faktureret beløb som et diagram",
+      "accounts": "Hvor mange konti har vi af hver type? Tegn et diagram",
+      "newItem": "Tilføj en ny vare til kataloget",
+      "newInvoice": "Opret en faktura til en kunde",
+      "lowStock": "Hvilke varer er ved at løbe tør for lager?",
+      "leave": "Vis de ferieansøgninger, der venter på beslutning"
+    },
+    "progress": {
+      "describe": "Kontrollerer hvordan {resource} er struktureret",
+      "query": "Slår op {resource}",
+      "record": "Åbner en post i {resource}",
+      "summarize": "Opsummerer {resource}",
+      "propose": "Forbereder et forslag: {action}",
+      "metric": "Beregner {name}",
+      "series": "Bygger et diagram: {name}",
+      "reading": "Læser resultaterne"
+    }
+  }
+}

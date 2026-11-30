@@ -38,6 +38,7 @@ from django.conf import settings
 
 MISTRAL = "mistral"
 ANTHROPIC = "anthropic"
+OPENROUTER = "openrouter"
 
 # Room for a reply that narrates a table or walks through a proposal. This
 # endpoint returns one JSON response per turn rather than a stream.
@@ -45,6 +46,7 @@ MAX_TOKENS = 16000
 REQUEST_TIMEOUT_SECONDS = 120
 
 MISTRAL_CHAT_URL = "https://api.mistral.ai/v1/chat/completions"
+OPENROUTER_CHAT_URL = "https://openrouter.ai/api/v1/chat/completions"
 # Mistral only accepts tool-call ids of exactly nine letters/digits.
 _MISTRAL_ID = re.compile(r"^[a-zA-Z0-9]{9}$")
 
@@ -75,8 +77,15 @@ def provider() -> str:
     return getattr(settings, "AI_LLM_PROVIDER", MISTRAL)
 
 
+_DEFAULT_MODELS = {
+    MISTRAL: "mistral-large-latest",
+    ANTHROPIC: "claude-sonnet-5",
+    OPENROUTER: "nvidia/nemotron-3-ultra-550b-a55b:free",
+}
+
+
 def model_name() -> str:
-    return getattr(settings, "AI_LLM_MODEL", "") or ("mistral-large-latest" if provider() == MISTRAL else "claude-sonnet-5")
+    return getattr(settings, "AI_LLM_MODEL", "") or _DEFAULT_MODELS.get(provider(), "mistral-large-latest")
 
 
 def is_configured() -> bool:
@@ -103,9 +112,21 @@ def create_message(system: str, messages: list[dict], tools: list[dict], context
     {"name", "description", "input_schema"} with a JSON Schema.
     """
     api_key = _api_key()
-    if provider() == ANTHROPIC:
+    current = provider()
+    if current == ANTHROPIC:
         return _anthropic_message(api_key, system, messages, tools, context)
-    return _mistral_message(api_key, system, messages, tools, context)
+    if current == OPENROUTER:
+        return _openai_compatible_message(
+            OPENROUTER_CHAT_URL,
+            "OpenRouter",
+            api_key,
+            system,
+            messages,
+            tools,
+            context,
+            extra_headers={"HTTP-Referer": "https://erpintel.com", "X-Title": "ERPIntel"},
+        )
+    return _openai_compatible_message(MISTRAL_CHAT_URL, "Mistral", api_key, system, messages, tools, context)
 
 
 # ---------------------------------------------------------------------------
@@ -177,13 +198,20 @@ def _mistral_text(content) -> str:
     return ""
 
 
-def _mistral_message(api_key: str, system: str, messages: list[dict], tools: list[dict], context: str) -> LLMResponse:
+def _openai_compatible_message(
+    url: str,
+    provider_label: str,
+    api_key: str,
+    system: str,
+    messages: list[dict],
+    tools: list[dict],
+    context: str,
+    extra_headers: dict[str, str] | None = None,
+) -> LLMResponse:
     body: dict = {
         "model": model_name(),
         "max_tokens": MAX_TOKENS,
-        # Mistral's default sampling is loose enough to embellish a figure
-        # (it once split a real cash total into an invented cash/bank
-        # breakdown). An ERP assistant should say the same thing twice.
+        # Deterministic sampling so financial figures aren't embellished.
         "temperature": 0,
         "messages": _to_mistral_messages(system, context, messages),
     }
@@ -191,14 +219,18 @@ def _mistral_message(api_key: str, system: str, messages: list[dict], tools: lis
         body["tools"] = [{"type": "function", "function": {"name": t["name"], "description": t["description"], "parameters": t["input_schema"]}} for t in tools]
         body["tool_choice"] = "auto"
 
+    headers = {"Authorization": f"Bearer {api_key}", "Accept": "application/json"}
+    if extra_headers:
+        headers.update(extra_headers)
+
     response = requests.post(
-        MISTRAL_CHAT_URL,
+        url,
         json=body,
-        headers={"Authorization": f"Bearer {api_key}", "Accept": "application/json"},
+        headers=headers,
         timeout=REQUEST_TIMEOUT_SECONDS,
     )
     if response.status_code >= 400:
-        raise LLMProviderError(f"Mistral API error {response.status_code}: {response.text[:500]}")
+        raise LLMProviderError(f"{provider_label} API error {response.status_code}: {response.text[:500]}")
     data = response.json()
     choice = data["choices"][0]
     message = choice["message"]

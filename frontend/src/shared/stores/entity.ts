@@ -48,5 +48,12 @@ export const useEntityStore = defineStore('entity', () => {
     return data
   }
 
-  return { entities, currentEntityId, fetchEntities, setCurrentEntity, createEntity }
+  async function updateEntity(id: number, payload: Partial<Entity>) {
+    const { data } = await apiClient.patch<Entity>(`core/entities/${id}/`, payload)
+    const idx = entities.value.findIndex((e) => e.id === id)
+    if (idx !== -1) entities.value[idx] = data
+    return data
+  }
+
+  return { entities, currentEntityId, fetchEntities, setCurrentEntity, createEntity, updateEntity }
 })

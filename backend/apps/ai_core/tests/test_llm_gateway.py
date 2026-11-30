@@ -187,6 +187,8 @@ class ProviderSelectionTests(SimpleTestCase):
             self.assertEqual(llm_gateway.model_name(), "mistral-large-latest")
         with override_settings(AI_LLM_PROVIDER="anthropic", AI_LLM_MODEL=""):
             self.assertEqual(llm_gateway.model_name(), "claude-sonnet-5")
+        with override_settings(AI_LLM_PROVIDER="openrouter", AI_LLM_MODEL=""):
+            self.assertEqual(llm_gateway.model_name(), "nvidia/nemotron-3-ultra-550b-a55b:free")
         with override_settings(AI_LLM_PROVIDER="mistral", AI_LLM_MODEL="mistral-small-latest"):
             self.assertEqual(llm_gateway.model_name(), "mistral-small-latest")
 
@@ -198,3 +200,16 @@ class ProviderSelectionTests(SimpleTestCase):
             self.assertEqual(llm_gateway.create_message(system="s", messages=[], tools=[]), "anthropic-result")
         anthropic_call.assert_called_once()
         post.assert_not_called()
+
+    @override_settings(AI_LLM_PROVIDER="openrouter", AI_LLM_API_KEY="sk-or-test", AI_LLM_MODEL="nvidia/nemotron-3-ultra-550b-a55b:free")
+    def test_openrouter_routes_to_openrouter_endpoint_with_headers(self):
+        with patch("apps.ai_core.llm_gateway.requests.post", return_value=http_response({"role": "assistant", "content": "Merhaba"})) as post:
+            result = llm_gateway.create_message("sys", [{"role": "user", "content": "hi"}], [], context="")
+        self.assertEqual(result.text_blocks, ["Merhaba"])
+        url = post.call_args.args[0]
+        headers = post.call_args.kwargs["headers"]
+        body = post.call_args.kwargs["json"]
+        self.assertEqual(url, llm_gateway.OPENROUTER_CHAT_URL)
+        self.assertEqual(headers["Authorization"], "Bearer sk-or-test")
+        self.assertEqual(headers["X-Title"], "ERPIntel")
+        self.assertEqual(body["model"], "nvidia/nemotron-3-ultra-550b-a55b:free")

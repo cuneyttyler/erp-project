@@ -32,10 +32,12 @@ const props = defineProps<{
   // A field name (most screens) or a composite-key function for rows with
   // no single unique field (e.g. a stock-level row keyed by item+warehouse).
   rowKey?: string | ((row: Record<string, any>) => string)
+  showEdit?: boolean
 }>()
 
 const emit = defineEmits<{
   (e: 'cell-edit', payload: { row: Record<string, any>; column: string; value: any }): void
+  (e: 'edit-row', row: Record<string, any>): void
 }>()
 
 function rowIdentity(row: Record<string, any>): string {
@@ -58,6 +60,10 @@ const visibleColumns = computed(() =>
 // --- Sort / filter ---------------------------------------------------------
 const sort = ref<{ key: string; direction: 'asc' | 'desc' } | null>(null)
 const filters = reactive<Record<string, string>>({})
+const filterColumn = ref<string>('all')
+const filterQuery = ref<string>('')
+
+const filterableColumns = computed(() => props.columns.filter((c) => c.filterable !== false))
 
 function cellText(row: Record<string, any>, col: ColumnDef): string {
   if (col.formatter) return col.formatter(row)
@@ -69,6 +75,19 @@ function cellText(row: Record<string, any>, col: ColumnDef): string {
 
 const displayedRows = computed(() => {
   let result = props.rows
+  const q = filterQuery.value.trim().toLowerCase()
+  if (q) {
+    if (filterColumn.value === 'all') {
+      result = result.filter((row) =>
+        filterableColumns.value.some((col) => cellText(row, col).toLowerCase().includes(q)),
+      )
+    } else {
+      const col = columnsByKey.value[filterColumn.value]
+      if (col) {
+        result = result.filter((row) => cellText(row, col).toLowerCase().includes(q))
+      }
+    }
+  }
   for (const col of props.columns) {
     const term = filters[col.key]?.trim().toLowerCase()
     if (term) {
@@ -363,6 +382,33 @@ onMounted(async () => {
           </div>
         </div>
       </div>
+
+      <!-- Single-field filter with column select -->
+      <div v-if="filterableColumns.length > 0" class="ml-auto flex items-center gap-1.5">
+        <select
+          v-model="filterColumn"
+          class="rounded border border-neutral-300 bg-white px-2 py-1 text-xs text-neutral-700 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-300"
+        >
+          <option value="all">{{ t('table.allColumns') }}</option>
+          <option v-for="col in filterableColumns" :key="col.key" :value="col.key">
+            {{ col.label }}
+          </option>
+        </select>
+        <input
+          v-model="filterQuery"
+          type="text"
+          :placeholder="t('table.filter')"
+          class="w-44 rounded border border-neutral-300 bg-white px-2 py-1 text-xs text-neutral-700 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200"
+        />
+        <button
+          v-if="filterQuery"
+          type="button"
+          class="rounded px-1.5 py-1 text-xs text-neutral-400 hover:text-neutral-700 dark:hover:text-neutral-200"
+          @click="filterQuery = ''"
+        >
+          ✕
+        </button>
+      </div>
     </div>
 
     <div class="overflow-x-auto rounded border border-neutral-200 dark:border-neutral-800">
@@ -388,21 +434,12 @@ onMounted(async () => {
                 <span v-if="sort?.key === col.key" class="text-[10px]">{{ sort.direction === 'asc' ? '▲' : '▼' }}</span>
               </button>
               <div
-                v-if="col.filterable !== false"
-                class="mt-1"
-              >
-                <input
-                  v-model="filters[col.key]"
-                  type="text"
-                  :placeholder="t('table.filter')"
-                  class="w-full rounded border border-neutral-200 bg-white px-1 py-0.5 text-xs font-normal text-neutral-700 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-300"
-                  @click.stop
-                />
-              </div>
-              <div
                 class="absolute right-0 top-0 h-full w-1 cursor-col-resize hover:bg-blue-400"
                 @mousedown.stop="onResizeStart(col.key, $event)"
               />
+            </th>
+            <th v-if="props.showEdit" class="w-20 select-none px-3 py-2 text-right font-medium">
+              {{ t('common.edit') }}
             </th>
           </tr>
         </thead>
@@ -458,9 +495,18 @@ onMounted(async () => {
                 {{ cellText(row, col) }}
               </template>
             </td>
+            <td v-if="props.showEdit" class="px-3 py-1.5 text-right">
+              <button
+                type="button"
+                class="text-xs font-medium text-blue-600 hover:underline dark:text-blue-400"
+                @click.stop="emit('edit-row', row)"
+              >
+                {{ t('common.edit') }}
+              </button>
+            </td>
           </tr>
           <tr v-if="displayedRows.length === 0">
-            <td :colspan="visibleColumns.length" class="px-3 py-6 text-center text-neutral-400">{{ t('common.noRecords') }}</td>
+            <td :colspan="visibleColumns.length + (props.showEdit ? 1 : 0)" class="px-3 py-6 text-center text-neutral-400">{{ t('common.noRecords') }}</td>
           </tr>
         </tbody>
       </table>

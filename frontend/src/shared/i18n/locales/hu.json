@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Irányítópult",
+    "plugins": "Bővítmények",
+    "settings": "Beállítások",
+    "entities": "Entitások",
+    "accounts": "Számlajegy",
+    "journalEntries": "Naplóbejegyzések",
+    "trialBalance": "Próbamérleg",
+    "parties": "Ügyfelek/Eladók",
+    "invoices": "Számlák",
+    "bills": "Számlák",
+    "aging": "Öregedés",
+    "items": "Tételkatalógus",
+    "warehouses": "Raktárak",
+    "stockLevels": "Készletszintek",
+    "purchaseOrders": "Megrendelések",
+    "leads": "Nyomok",
+    "salesOrders": "Értékesítési megrendelések",
+    "boms": "Anyagjegyzékek",
+    "workOrders": "Munkamegrendelések",
+    "employees": "Alkalmazottak",
+    "leaveRequests": "Szabadságkérelmek",
+    "payrollRuns": "Bérszámfejtési futamok",
+    "posCheckout": "Fizetés",
+    "posShifts": "Műszakok",
+    "posSetup": "Tárolás/Pénztár beállítása",
+    "ecommerceAccounts": "Piactéri kapcsolatok",
+    "ecommerceOrders": "Piactéri megbízások",
+    "biReports": "Jelentések",
+    "biDashboards": "Irányítópultok",
+    "groups": {
+      "finance": "Pénzügy",
+      "inventory": "Készlet és beszerzés",
+      "sales": "Értékesítés és CRM",
+      "manufacturing": "Gyártás",
+      "hr": "HR és bérszámfejtés",
+      "pos": "Kiskereskedelem (POS)",
+      "ecommerce": "E-kereskedelem",
+      "bi": "Fejlett BI"
+    },
+    "assistant": "AI asszisztens",
+    "auditLog": "Audit napló",
+    "users": "Felhasználók és szerepkörök"
+  },
+  "dashboard": {
+    "welcome": "Üdvözlöm, {name}",
+    "refresh": "Frissítés",
+    "customize": "Testreszabás",
+    "emptyTitle": "A vezérlőpultodon nincsenek widgetek",
+    "emptyBody": "Válaszd ki, mit szeretnél látni bejelentkezéskor.",
+    "addWidgets": "Widgetek hozzáadása"
+  },
+  "header": {
+    "newEntity": "Cég hozzáadása",
+    "entityCode": "Kód (pl. B)",
+    "entityName": "Cég neve"
+  },
+  "common": {
+    "create": "Létrehozás",
+    "close": "Bezárás",
+    "noData": "Nincs adat.",
+    "label": "Címke",
+    "value": "Érték",
+    "noRecords": "Nincsenek nyilvántartások.",
+    "save": "Mentés",
+    "no": "Nem",
+    "yes": "Igen",
+    "delete": "Törlés",
+    "balance": "Egyensúly",
+    "dueDate": "Szülési határidő",
+    "lineDescription": "Vonalleírás",
+    "selectVendor": "Válasszon egy szállítót",
+    "createDraft": "Vázlat létrehozása",
+    "addLine": "+ Vonal hozzáadása",
+    "unitPrice": "Egységár",
+    "vendor": "Eladó",
+    "description": "Leírás",
+    "send": "Küldés",
+    "quantity": "Mennyiség",
+    "total": "Összesen",
+    "status": "Állapot",
+    "selectCustomer": "Válasszon egy ügyfelet",
+    "customer": "Ügyfél",
+    "accountName": "Fióknév",
+    "code": "Kódex",
+    "type": "Típus",
+    "currency": "Valuta",
+    "active": "Aktív",
+    "add": "Hozzáadás",
+    "unit": "Egység",
+    "sku": "SKU",
+    "name": "Név",
+    "selectAccount": "Válasszon fiókot",
+    "credit": "Hitel",
+    "date": "Dátum",
+    "debit": "Terhelés",
+    "email": "E-mail",
+    "loading": "Betöltés...",
+    "select": "Válassza ki",
+    "platform": "Platform",
+    "company": "Cég",
+    "warehouse": "Raktár",
+    "item": "Tétel",
+    "createdAt": "Létrehozva",
+    "error": "Hiba",
+    "selectEmployee": "Válasszon alkalmazottat",
+    "start": "Kezdés",
+    "employee": "Alkalmazott",
+    "approve": "Jóváhagyás",
+    "reject": "Elutasítás",
+    "end": "Vége",
+    "days": "Napok",
+    "selectWarehouse": "Válasszon raktárat",
+    "selectItem": "Válasszon ki egy elemet",
+    "store": "Bolt",
+    "till": "Pénztár",
+    "selectTill": "Válassz kasszát",
+    "ordered": "Megrendelt",
+    "remaining": "Megmaradt",
+    "confirm": "Megerősítés",
+    "edit": "Szerkesztés",
+    "addNew": "Új hozzáadása",
+    "cancel": "Törlés",
+    "amount": "Összeg"
+  },
+  "login": {
+    "invalid": "Hibás felhasználónév/e-mail cím vagy jelszó.",
+    "username": "Felhasználónév vagy e-mail",
+    "submit": "Bejelentkezés",
+    "password": "Jelszó",
+    "forgotLink": "Elfelejtetted a jelszót?",
+    "forgotTitle": "Jelszó visszaállítása",
+    "forgotSubtitle": "Add meg a felhasználóneved vagy e-mail címed, és küldünk neked egy jelszó-visszaállító linket.",
+    "forgotSubmit": "Visszaállítási link küldése",
+    "forgotSent": "Ha egy aktív fiók e-mailel egyezik, jelszó-visszaállító linket küldtek.",
+    "backToLogin": "Vissza a Bejelentkezéshez",
+    "resetTitle": "Új jelszó beállítása",
+    "resetNewPassword": "Új jelszó",
+    "resetConfirmPassword": "Új jelszó megerősítése",
+    "resetSubmit": "Jelszó frissítése",
+    "resetMismatch": "A jelszavak nem egyeznek.",
+    "resetTooShort": "A jelszónak legalább 6 karakternek kell lennie.",
+    "resetSuccess": "A jelszavadat frissítették. Mostantól bejelentkezhetsz.",
+    "resetInvalid": "Ez a visszaállítási link érvénytelen vagy lejárt."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Modulok",
+      "assistant": "AI asszisztens",
+      "control": "Irányítás",
+      "plans": "Tervek",
+      "roadmap": "Útiterv",
+      "faq": "GYIK",
+      "signIn": "Bejelentkezés",
+      "signUp": "Regisztráció"
+    },
+    "hero": {
+      "eyebrow": "ERP kis- és középvállalkozások számára",
+      "title": "Irányítsd az egész céget egy helyről, és csak kérd, amire szükséged van.",
+      "body": "Az ERPIntel egy rendszerben egyesíti a pénzügyet, készletet, beszerzést, értékesítést, termelést, HR-t és kiskereskedelmet. Mindezekben egy mesterséges intelligencia asszisztens található: utánanéz, megrajzolja a diagramot, és előkészíti a munkát, hogy jóváhagyd.",
+      "primary": "Kezdje el az 1 hónapos ingyenes próbaidőszakot",
+      "secondary": "Tervek megtekintése",
+      "imageAlt": "Az ERPIntel irányítópult: készpénz, bevétel, követelések és tartozások számként, bevételi és kiadási diagram, valamint a figyelmet igénylő tételek listája.",
+      "imageNote": "Az oldalon a képernyők mintaadatokat mutatnak."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "hozzáadható vagy eltávolítható bővítmények"
+      },
+      {
+        "value": "130+",
+        "label": "műveletek, amelyeket az asszisztens használhat"
+      },
+      {
+        "value": "47",
+        "label": "Irányítópult widgetek közül választhatsz"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Török és angol, végig"
+      }
+    ],
+    "modules": {
+      "title": "Minden, amin egy növekvő vállalat működik",
+      "body": "Minden terület egy bővítmény. Telepítsd azokat, amiket használsz, távolítsd el azokat, amiket nem, és adj hozzá újabbakat a cég növekedésével. Mindegyik ugyanazt a könyvkészletet és egy rekordkészletet oszt meg.",
+      "items": {
+        "ledger": {
+          "title": "főkönyv",
+          "body": "Számlatérkép a Tekdüzen Hesap Planı alapján, naplóbejegyzések, próbamérleg és több vállalat konszolidációja."
+        },
+        "receivables": {
+          "title": "Követelések és törlesztések",
+          "body": "Ügyfelek és beszállítók, számlák és számlák, részleges fizetések, valamint a lejárt napok szerinti öregedés."
+        },
+        "inventory": {
+          "title": "Készlet",
+          "body": "Több raktár, készletszintek minden átvétel, átvétel és átvétel után, valamint alacsony készletre vonatkozó figyelmeztetések."
+        },
+        "purchasing": {
+          "title": "Vásárlás",
+          "body": "Vásárlási megrendelések jóváhagyási küszöbértékkel, áruk készletre érkezésével és az Ön számára létrehozott szállítói számlával."
+        },
+        "sales": {
+          "title": "Értékesítés és CRM",
+          "body": "Leadek az első kapcsolatfelvételtől a nyereményig, valamint értékesítési megrendelések a visszaigazolástól a szállításig."
+        },
+        "manufacturing": {
+          "title": "Gyártás",
+          "body": "Anyagjegyzékek és munkamegrendelések, amelyek alkatrészeket fogyasztanak és késztermékeket raktárra helyeznek."
+        },
+        "hr": {
+          "title": "HR és bérszámfejtés",
+          "body": "Munkavállalói nyilvántartások, szabadságkérelmek és havi bérszámfejtés SGK díjakkal, jövedelemadóval és bélyegilleggel kiszámítva."
+        },
+        "pos": {
+          "title": "Kiskereskedelem (POS)",
+          "body": "Fizetés megosztott fizetésekkel, műszakokkal és napvégi jelentésekkel, visszaküldésekkel és eladással egy elveszett kapcsolaton keresztül."
+        },
+        "ecommerce": {
+          "title": "E-kereskedelem",
+          "body": "Csatlakoztass egy piacteret, hogy megrendeléseket hozz be értékesítési megrendelésekként, és kiegyenlítsd a készleteket."
+        },
+        "bi": {
+          "title": "Jelentések és BI",
+          "body": "Építs saját diagramokat és irányítópultokat ugyanazokból az ábrákból, amelyeket a rendszer többi része használ."
+        },
+        "companies": {
+          "title": "Cégek",
+          "body": "Több jogi személyt is működtethet egy fiók alatt, mindegyiknek saját könyvelése, és egy kattintással válthat közöttük."
+        },
+        "catalog": {
+          "title": "Tételkatalógus",
+          "body": "Egy lista azokról a termékekről és szolgáltatásokról, amelyeket vásárolsz, készletezel, gyártasz és adsz el, és amelyet minden más terület megoszt."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "AI asszisztens",
+      "title": "Kérd el, ne kattints rá",
+      "body": "Az asszisztens azt tudja tenni, amit a képernyőkön, egyszerű nyelven, törökül vagy angolul leírva.",
+      "points": [
+        {
+          "title": "Válaszok, amelyeket ellenőrizhetsz",
+          "body": "Az adatok a nyilvántartásaidból származnak, és táblázatként vagy diagramként jelennek meg a válasz mellett, valamint egy linkkel a képernyőhöz, ahonnan származnak."
+        },
+        {
+          "title": "Munka, felkészült neked",
+          "body": "Kérd meg, hogy készítsen számlát, hagyjon jóvá a szabadságot vagy javítson egy rekordot. Előkészíti a változást, és pontosan megmutatja, mit fog tenni."
+        },
+        {
+          "title": "Nélküled semmi sem történik",
+          "body": "Minden változtatás az Ön jóváhagyására vár. Ezután a neved és jogosultságaid alatt fut, és megjelenik az audit naplóban."
+        }
+      ],
+      "examplesTitle": "Kérdések kérdései",
+      "examples": [
+        "Mely ügyfélszámlák késnek?",
+        "A bevétel hónaponkénti megjelenítése az idei évre diagramként",
+        "Készítsen számlát az Anadolu Yapı számára 12 raklapra",
+        "Mely termékek fognak elfogyni ezen a héten?"
+      ],
+      "imageAlt": "Beszélgetés az asszisztenssel: egy kérdés a lejárt számlákról, amelyre táblázat, bevételi táblázat és jóváhagyásra váró javasolt számla segítségével válaszolnak."
+    },
+    "control": {
+      "eyebrow": "Irányítás",
+      "title": "Te döntöd el, ki mit tud csinálni, és láthatod, mi történt",
+      "permissions": {
+        "title": "Olyan jogosultságok, amelyek megfelelnek a munkamódszerének",
+        "body": "A rendszerben minden művelet, a jelentés megtekintésétől a naplóbejegyzés közzétételéig, megadható vagy visszatartható. Műveleteket engedéllyekbe, jogosultságokat szerepkörökbe, és szerepköröket adhat embereknek. Az asszisztensre ugyanazok a szabályok vonatkoznak."
+      },
+      "audit": {
+        "title": "Teljes auditnapló, visszavonással",
+        "body": "Minden változást rögzítenek: ki készítette, mikor, kézzel vagy az asszisztensen keresztül, és hogyan nézett ki a rekord előtte és utána. A hibákat vissza lehet vonni a naplóból, és a visszavonás is rögzítésre kerül.",
+        "imageAlt": "Az audit napló: a műveletek listája a személlyel, a csatornával (kézi vagy AI asszisztens), a rekorddal és egy Visszavonás gombbal."
+      },
+      "plugins": {
+        "title": "Csak a szükséges képernyők",
+        "body": "Ha hozzáadsz vagy távolítasz el egy bővítményt, az oldalai, irányítópult widgetjei és asszisztens képességei együtt jelennek meg vagy tűnnek el. Az adataid mindkét esetben a helyükön maradnak.",
+        "imageAlt": "A bővítmények oldala: minden bővítményhez egy kártya az oldalaival, valamint egy Hozzáadás vagy törlés gomb."
+      }
+    },
+    "safety": {
+      "title": "Hogyan válik változássá egy kérés az asszisztenshez",
+      "steps": [
+        {
+          "title": "Te kérdezed",
+          "body": "A saját szavaiddal, a nyelveddel, amelyen dolgozol."
+        },
+        {
+          "title": "Ellenőriz",
+          "body": "Megtalálja a valódi rekordokat, és a változtatást ugyanazok szabályai alapján érvényesíti, mint a képernyők."
+        },
+        {
+          "title": "Ön jóváhagyja",
+          "body": "Megjelenik a művelet, a rekord és minden változni fogó érték, majd válassza az Engedélyezés vagy Elutasítás lehetőséget."
+        },
+        {
+          "title": "Ez hivatalosan is rögzített",
+          "body": "A változtatás a neved alatt történik, naplózva történik, és visszavonható."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Csomagok és mellékelt bővítmények",
+      "title": "Átlátszó tervek beépített bővítményekkel",
+      "body": "Minden csomag tartalmazza a Core Accountingot, a török GİB megfelelőséget, a Base AI Assistantot és az 1 napos adatimportot. Kezdje egy 1 hónapos ingyenes próbaverzióval.",
+      "perUser": "havonta (+ ÁFA) • 1 hónapos ingyenes próbaidőszak",
+      "indicative": "A TRY adatok szemléltetőek: 1 USD = 38,00 TRY; az éves előtörlesztés 12 hónapot jelent 10 árért.",
+      "addOn": "Szüksége van egy extra modulra (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Adja hozzá fix felhasználónkénti díjért.",
+      "popular": "Legnépszerűbb",
+      "cta": "Kezdje el az 1 hónapos ingyenes próbaidőszakot",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Kezdő: Micro Workshop",
+          "audience": "1–5 felhasználó • CNC, lézer és műhelyek",
+          "price": "250 $ / hó",
+          "features": [
+            "Core Finance és török GİB csomag",
+            "Alap AI asszisztens",
+            "1 választott bővítmény (készlet vagy munkamegrendelések)",
+            "1 napos adatimport"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "1. kategória: KOBİ / Munkaműhely",
+          "audience": "5–15 felhasználó • Megrendelés alapú gyártás",
+          "price": "490 $ / hó",
+          "features": [
+            "Minden a Starterben",
+            "Tartalmazza: Gyártás (BOM és hulladékköltségszámítás)",
+            "Tartalmazza: Beszerzés / Beszerzés",
+            "Tartalmazza: Alap WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "2. kategória: OSB közepes méretű",
+          "audience": "15–40 felhasználó • Sorozatgyártású üzemek",
+          "price": "1 250 $ / hónap",
+          "features": [
+            "Minden az 1. kategóriában",
+            "Tartalmazza: Többvonalas MRP és teljes vonalkódos WMS",
+            "Tartalmazza: Értékesítés és CRM + HR és bérszámfejtés (SGK)",
+            "Tartalmazza: 2 500 havi AI akciókreditet",
+            "KOSGEB digitális átalakulás jogosult"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "3. kategória: Vállalati",
+          "audience": "40+ felhasználó • Több üzem és tétel nyomon követése",
+          "price": "2 600 $ / hónap",
+          "features": [
+            "Minden bővítmény mellékelt (Projektek és Fejlett BI)",
+            "Tartalmazza: Korlátlan AI ügynökök",
+            "Tartalmazza: Tétel/Lejárat és Többüzemes szinkronizáció",
+            "Egyedi EDI/API és helyszíni GPU opció"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Útiterv",
+      "title": "Mi van ma itt, és mi a következő",
+      "body": "Inkább nyíltan mondjuk el, mint hogy később megtudja.",
+      "today": {
+        "title": "Elérhető ma",
+        "items": [
+          "főkönyv, követelések és kötelezettségek, többvállalatos",
+          "Készlet, beszerzés, értékesítés és CRM, gyártás",
+          "HR és bérszámfejtés, kiskereskedelmi POS, piactéri szinkronizáció",
+          "AI asszisztens táblázatokkal, diagramokkal és jóváhagyásokkal",
+          "Szerepkörök és jogosultságok, auditnapló visszavonással",
+          "Konfigurálható irányítópult és bővítmények"
+        ]
+      },
+      "next": {
+        "title": "Következik",
+        "items": [
+          "Török e-dokumentumok: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge és KDV nyilatkozatok",
+          "Átállás a Logóról és a Mikro-ról",
+          "Ütemezett AI ügynökök, akik önállóan dolgoznak",
+          "Projektmenedzsment",
+          "Egyszeri bejelentkezés"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Kérdések, amelyeket az emberek először tesznek fel",
+      "items": [
+        {
+          "q": "Képes az MI magától módosítani az adataimat?",
+          "a": "Nem. El tudja olvasni, amit szabad olvasnod, és előkészítheti a módosításokat, amiket szabad végrehajtanod, de minden módosításra vár, hogy egy személy jóváhagyja azt. A jóváhagyott módosítások az adott személy nevében futnak, és rögzítésre kerülnek az audit naplóban."
+        },
+        {
+          "q": "A mesterséges intelligencia kitalál számokat?",
+          "a": "A számokat és grafikonokat a rendszer a nyilvántartásaidból számítja, nem az AI írja őket, és minden válasz mutatja a táblázatot vagy grafikont, amelyre alapozva készült. Még mindig asszisztensként kell kezelni: ellenőrizd a táblázatot a válasz mellett, mielőtt cselekszel."
+        },
+        {
+          "q": "Minden modult használnom kell?",
+          "a": "Nem. Minden terület egy plugin. Kezdd a pénzüggyel, és add hozzá az árukészletet, értékesítést vagy a bért, amikor szükséged van rájuk. Egy plugin eltávolítása elrejti a képernyőit anélkül, hogy bármilyen adatot törölne."
+        },
+        {
+          "q": "Készen áll a török e-Fatura és e-Defter számára?",
+          "a": "Még nem. A számvitel a Tekdüzen Hesap Planı szerint zajlik, a bérszámfejtés pedig a török szabályok szerint történik, de a közvetlen e-dokumentumok benyújtása a GİB-hez még folyamatban van. Ez az első pont az ütemtervben."
+        },
+        {
+          "q": "Vissza tudom hozni a hibát?",
+          "a": "Általában igen. A rekordok létrehozása, szerkesztése és törlése visszavonható az auditnaplóból, akárcsak olyan lépések, mint a számla küldése vagy a kérelem jóváhagyása. A készlet vagy pénz mozgatására irányuló műveleteket, mint például áruk átvétele vagy POS eladás, helyette egy bevallással vagy helyesbítő bejegyzéssel javítják."
+        },
+        {
+          "q": "Ki mit láthat?",
+          "a": "Ön dönt, műveletről lépésre. Valaki, akinek nincs engedélye a számlák megtekintésére, nem láthatja azokat a képernyőkön, a műszerfalon, az auditnaplóban vagy az asszisztensen keresztül."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Nézd meg a saját cégeddel együtt",
+      "body": "Jelentkezzen be a rendszer felfedezéséhez.",
+      "primary": "Bejelentkezés"
+    },
+    "footer": {
+      "tagline": "Egy rendszer az egész cégnek, beépített asszisztenssel.",
+      "rights": "Minden jog fenntartva."
+    },
+    "signup": {
+      "title": "Hozza létre 1 hónapos ingyenes próbaidőszaki fiókját",
+      "subtitle": "Minden bővítmény 30 napig nincs feloldva. Nem szükséges hitelkártya.",
+      "companyName": "Cégnév",
+      "username": "Felhasználónév",
+      "email": "E-mail",
+      "password": "Jelszó (minimum 6 karakter)",
+      "plan": "Kiválasztott terv",
+      "submit": "Fiók létrehozása és Indítás",
+      "submitting": "Az elszigetelt munkaterület előkészítése (15–30 évesek)...",
+      "error": "Nem sikerült fiókot létrehozni.",
+      "passwordConfirm": "Jelszó megerősítése",
+      "passwordMismatch": "A jelszavak nem egyeznek.",
+      "createdTitle": "Fiókod létrejött!",
+      "emailSentNotice": "Egy visszaigazoló e-mail érkezett a {email} címre.",
+      "linkNotice": "Az alábbi megerősítő linkre kattintva ellenőrizheti az e-mail címét.",
+      "confirmationLinkLabel": "Megerősítő link:",
+      "continueSetup": "Folytassa a → beállítását"
+    },
+    "migration": {
+      "eyebrow": "1 napos adatimport",
+      "title": "Könnyedén hozhatja le adatait meglévő szoftveréből",
+      "body": "Importálja az ügyfeleket, beszállítókatalógusokat és számlajegyeket a Logo, Netsis, Mikro, SAP Business One vagy Excel/CSV rendszerekből percek alatt – hónapokig tartó tanácsadás nélkül.",
+      "sources": [
+        "Logó (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Fuss / Ugrás / Repülés)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Töltsd fel vagy illeszd be a listádat",
+          "body": "Dobjon el egy Excel, CSV vagy JSON exportot közvetlenül a jelenlegi ERP-jéből vagy táblázatából."
+        },
+        {
+          "title": "2. Automatikus mezőtérképezés",
+          "body": "Az ERPIntel automatikusan felismeri a Logo, Netsis, Mikro és SAP B1 oszlopokat, és ellenőrzi az adóazonosítókat, SKU-kat és egységeket."
+        },
+        {
+          "title": "3. Egy nap alatt élj",
+          "body": "A korábbi ügyfeleit, beszállítóitokat, termékeit és számláit tisztán importálják, így a csapatod még aznap kezd."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "{current} lépés {total}",
+    "nextStep": "Következő lépés",
+    "back": "Vissza",
+    "finishSetup": "Telepítés befejezése és indítása",
+    "errorSaving": "Nem sikerült elmenteni az onboarding beállítást.",
+    "step1": {
+      "eyebrow": "Kezdeti beállítás • Bővítmény kiválasztása",
+      "title": "Milyen bővítményeket érdemes aktiválni az Ön vállalkozása számára?",
+      "description": "A core könyvelés, a török GİB megfelelőség és az AI Assistant mindig benne van. Válassza ki az alábbi modulokat, majd kattintson a nyílra a folytatáshoz.",
+      "inputPlaceholder": "Bővítmények keresése vagy szűrése (pl. Gyártás, Készlet, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Kezdeti beállítás • Adatimport",
+      "title": "Adatok importálása meglévő szoftveréből",
+      "description": "Illeszthet be sorokat vagy tölthet fel exportot Logóból, Netsisből, Mikroból, SAP Business One-ból vagy Excel/CSV-ből. Később átugorhatja és importálhatja is."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Készlet és WMS",
+        "desc": "Többraktáras készlet, vonalkód és mozgás"
+      },
+      "purchasing": {
+        "title": "Vásárlás",
+        "desc": "Beszállítók, beszerzési megrendelések és jóváhagyások"
+      },
+      "sales_crm": {
+        "title": "Értékesítés és CRM",
+        "desc": "Leadek, árajánlatok és értékesítési megrendelések"
+      },
+      "manufacturing": {
+        "title": "Gyártás (MRP)",
+        "desc": "Anyagjegyzékek, munkamegrendelések és hulladékok"
+      },
+      "hr_payroll": {
+        "title": "HR és bérszámfejtés",
+        "desc": "Alkalmazottak, szabadságkérelmek és SGK bérszámfejtés"
+      },
+      "pos": {
+        "title": "POS / Kiskereskedelem",
+        "desc": "Fizetés, műszakok és offline ellenálló képesség"
+      },
+      "ecommerce": {
+        "title": "E-kereskedelem",
+        "desc": "Piactér és üzlethelyiség rendelés szinkronizálása"
+      },
+      "bi_analytics": {
+        "title": "Fejlett BI és elemzés",
+        "desc": "Egyedi jelentések, irányítópultok és előrejelzés"
+      }
+    },
+    "trialBanner": "1 hónapos ingyenes próbaidőszak • Minden bővítmény feloldva",
+    "trialHeaderBadge": "Tárgyalás (Befejeződik: {date})"
+  },
+  "settings": {
+    "title": "Beállítások",
+    "subtitle": "Kezelje profiladatait, jelszavát és cégadatainak importját.",
+    "tabs": {
+      "profile": "Profilinformációk",
+      "billing": "Előfizetés és fizetések",
+      "dataImport": "Adatimport"
+    },
+    "profile": {
+      "heading": "Profilinformációk",
+      "subheading": "Frissítse nevét, e-mail címét és a felület nyelvét.",
+      "username": "Felhasználónév",
+      "email": "E-mail",
+      "firstName": "Keresztnév",
+      "lastName": "Vezetéknév",
+      "language": "Preferált nyelv",
+      "trialUntil": "Tárgyalás {date}",
+      "saveBtn": "Profil mentése",
+      "saved": "Profil frissítve.",
+      "saveError": "Nem sikerült frissíteni a profilt."
+    },
+    "password": {
+      "heading": "Jelszó módosítása",
+      "subheading": "Hagyjon üresen, ha nem szeretné megváltoztatni a jelszavát.",
+      "current": "Jelenlegi jelszó",
+      "new": "Új jelszó",
+      "confirm": "Új jelszó megerősítése",
+      "required": "Kérjük, adja meg jelenlegi és új jelszavát.",
+      "mismatch": "Az új jelszavak nem egyeznek.",
+      "tooShort": "Az új jelszónak legalább 6 karakternek kell lennie.",
+      "saveBtn": "Jelszó frissítése",
+      "saved": "Jelszó frissítve.",
+      "saveError": "Nem sikerült frissíteni a jelszót."
+    },
+    "billing": {
+      "currentHeading": "Aktuális előfizetés",
+      "activePlanLabel": "Aktív csomag",
+      "renewsOn": "Időszak vége: {date}",
+      "cancelBtn": "Előfizetés lemondása",
+      "cancelSuccess": "Előfizetés lemondva.",
+      "checkoutHeading": "Válaszd a Csomag és Fizetés lapáttal opciót",
+      "checkoutSubheading": "Válassza a havi vagy éves számlázást (20% kedvezmény az éves csomagokra).",
+      "monthly": "Havi",
+      "annualDiscount": "Éves (20% kedvezmény)",
+      "perMonth": "/ hónap",
+      "perYear": "/ év",
+      "paddleTitle": "Paddle Secure Checkout",
+      "paddleDesc": "Kártya, Apple Pay, Google Pay és automatizált adószámla biztonságosan kezelhető a Paddle által.",
+      "totalLabel": "Összesen",
+      "payBtn": "Fizetés lapáttal és aktiválás",
+      "alreadyActiveBtn": "Jelenlegi aktív csomag",
+      "processing": "Feldolgozás...",
+      "paymentSuccess": "A fizetés sikeres, és az előfizetésed most aktív.",
+      "paymentError": "A fizetés nem sikerült befejezni.",
+      "historyHeading": "Fizetési előzmények",
+      "noHistory": "Még nem jegyeztek be fizetést.",
+      "colDate": "Dátum",
+      "colPlan": "Terv",
+      "colAmount": "Összeg",
+      "colCard": "Kártya",
+      "colRef": "Hivatkozás",
+      "colStatus": "Állapot"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Adatimport (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importálja meglévő ERP vagy Excel/CSV rekordjait (Ügyfelek/Beszállítók, Tételek, Számlajegy) egy nap alatt az ERPIntelbe.",
+    "dataTypeLabel": "Adattípus:",
+    "types": {
+      "auto": "Automatikus felismerés",
+      "parties": "Ügyfelek / Eladók (Felek)",
+      "items": "Termékek / Termékek",
+      "accounts": "Számlajegy"
+    },
+    "loadSample": "Próbálja ki mintaadatokkal",
+    "pastePlaceholder": "Illessze be ide az exportált CSV, pontosvesszővel elválasztott, tabulátorral elválasztott vagy JSON sorokat (oszlopfejlécekkel az első sorban). \nPélda: \nNév, adóazonosító, telefonszám, e-mail cím\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Fájl / Szöveg beillesztése",
+      "database": "Közvetlen adatbázis-kapcsolat"
+    },
+    "db": {
+      "urlLabel": "Adatbázis-kapcsolat URL-je (opcionális, ha az alábbi Host/Felhasználó szerepel)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Adatbázis típusa",
+      "hostLabel": "Házigazda",
+      "portLabel": "Kikötő",
+      "nameLabel": "Adatbázis neve",
+      "userLabel": "Felhasználónév",
+      "passwordLabel": "Jelszó",
+      "tableLabel": "Tábla neve (pl. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Vagy csak olvasható SELECT lekérdezés (opcionális)",
+      "queryPlaceholder": "VÁLASSZA KI A KÓDOT, DEFINITION_, TAXNR-T, TELNRS1, EMAILADDR-t FROM LG_001_CLCARD",
+      "fetchImportBtn": "Teljes adatbázis csatlakoztatása és importálása",
+      "wholeDbHint": "Az összekapcsolt adatbázis összes táblája (ügyfelek, tételek, fiókok) automatikusan felfedeződik és importálódik.",
+      "missingTarget": "Kérjük, adjon meg egy adatbázis URL-t vagy a hízdakapcsolat adatait."
+    },
+    "uploadFile": "2. Válassz Excel / CSV / JSON fájlt a számítógépedről",
+    "importBtn": "Adatok importálása",
+    "importing": "Importálás...",
+    "successSummary": "{type} import befejezve: {created} létrehozva, {updated} frissítve, {skipped} kihagyva.",
+    "errors": {
+      "emptyInput": "Kérjük, illessze be az adatokat, vagy válasszon ki egy importált fájlt.",
+      "failed": "Az adatimport sikertelen volt."
+    },
+    "sourceQuestion": "1. Milyen szoftverben vannak jelenleg a nyilvántartásai?",
+    "loadSampleHint": "Kitölti a kiválasztott szoftverhez készült kész mintaexportot, hogy tesztelhesse az importálást",
+    "orPasteHint": "— vagy illeszd be az ügyfél/tétellistát közvetlenül az alábbi mezőbe —",
+    "expectedFieldsLabel": "Támogatott mezők (oszlopok):",
+    "fields": {
+      "partyName": "Cég / Fél neve",
+      "partyType": "Típus (Ügyfél / Eladó)",
+      "taxId": "Adóazonosító (VKN / TCKN)",
+      "phone": "Telefon",
+      "email": "E-mail",
+      "sku": "SKU / Tételkód",
+      "itemName": "Tétel neve",
+      "unit": "Egység (db, kg...)",
+      "accountCode": "Számlakód",
+      "accountName": "Fióknév",
+      "accountType": "Fióktípus"
+    }
+  },
+  "legal": {
+    "backHome": "Vissza az otthonba",
+    "lastUpdated": "Utolsó frissítés: 2026. november 30.",
+    "footer": {
+      "product": "Termék",
+      "legal": "Jogi és számlázás",
+      "contact": "Kapcsolat",
+      "privacy": "Adatvédelmi irányelvek & KVKK",
+      "terms": "Felhasználási feltételek",
+      "payment": "Fizetési és számlázási feltételek"
+    },
+    "privacy": {
+      "title": "Adatvédelmi irányelvek és KVKK értesítés",
+      "sections": [
+        {
+          "heading": "1. Adatszigetelés és vezérlő",
+          "body": "Az ERPIntel (https://erpintel.net) minden ügyfél pénzügyi, készlet-, gyártási és HR-nyilvántartásait egy dedikált PostgreSQL sémában (bérlőnkénti séma) izolálja, amely megfelel a török KVKK 6698-as törvénynek."
+        },
+        {
+          "heading": "2. MI és üzleti titkok adatvédelme",
+          "body": "Az AI asszisztens tiszteletben tartja a sor- és szerepköri jogosultságokat, és megerősítést igényel a módosítási műveletekhez. 3. kategóriájú vállalati ügyfelek telepíthetik őket egy elszigetelt, egybérlős VPC-n vagy helyszíni GPU szerveren, így a saját fejlesztésű BOM-ok és árak soha nem hagyják el a hálózatukat."
+        },
+        {
+          "heading": "3. Megőrzés és az Ön jogai",
+          "body": "Az adatai a teljes előfizetési időszak alatt titkosítva maradnak. A KVKK 11. cikke szerinti hozzáférési, exportálási vagy törlési kérések esetén lépjen kapcsolatba a support{'@'}erpintel.net címen vagy a +90 533 632 12 54 telefonszámon."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Felhasználási feltételek",
+      "sections": [
+        {
+          "heading": "1. Szolgáltatás terjedelme és 30 napos ingyenes próbaidőszak",
+          "body": "Az ERPIntel felhő SaaS és vállalati ERP szolgáltatásokat nyújt. Minden újonnan regisztrált munkaterület 30 napos ingyenes próbaidőt kap, az összes plugin feloldva."
+        },
+        {
+          "heading": "2. Fiókbiztonság és megfelelőség",
+          "body": "Az ügyfelek felelősek a felhasználói hitelesítő adatok biztonságáért és az törvényi jelentések (GİB e-Számla, e-Archív, e-Könyv, SGK) pontosságáért. Az ERPIntel egy megmásíthatatlan audit naplót vezet a rendszer és a mesterséges intelligencia műveleteiről."
+        },
+        {
+          "heading": "3. Tulajdonjog és irányadó jog",
+          "body": "Az ERPIntel megtartja a szellemi tulajdont a platform szoftverében; Ön megtartja a feltöltött vagy importált üzleti adatok 100%-os tulajdonjogát. Ezeket a feltételeket a Török Köztársaság jogszabályai szabályozzák."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Fizetési, előfizetési és visszatérítési feltételek",
+      "sections": [
+        {
+          "heading": "1. Árazás, pénznem és számlázás",
+          "body": "Az ERPIntel tervek USD-ben vannak rögzítve, és török lírában (TRY) számlázzák a TCMB eladási árfolyamán a számlázás napján (az árak ÁFA/KDV nélkül). A kezdő (250 $/hó) és az 1. kategória (490 $/hó) 0 TL önkiszolgáló rendszert tartalmaznak."
+        },
+        {
+          "heading": "2. Éves előrefizetés és kiegészítő bővítmények",
+          "body": "Az éves előtörlesztés 12 hónapot kínál 10 hónapos áron (16,7% kedvezmény). Opcionális bővítmények (CRM, HR/SGK, POS, E-Commerce, Advanced BI) fix havi díj ellenében adhatók hozzá."
+        },
+        {
+          "heading": "3. Lemondás és visszatérítés",
+          "body": "A havi csomagokat bármikor lemondhatják a következő számlázási ciklus előtt. A 30 napos ingyenes próbaidőszak alatt nem számítanak fel díjat. A segített bevezetés vagy vállalati GPU beállítási díjak előre egyeztethetők."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Kapcsolat és élő demó",
+      "subtitle": "Forduljon közvetlenül az ERPIntel, az 1 napos adatmigráció vagy a KOSGEB-jogosult gyártási telepítések kérdéseihez.",
+      "ownerLabel": "Kapcsolat",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-mail",
+      "form": {
+        "name": "Teljes név",
+        "company": "Cégnév",
+        "phone": "Telefon",
+        "email": "E-mail",
+        "message": "Az Ön üzenete / Követelményei",
+        "submit": "Üzenet küldése",
+        "sent": "Köszönjük! Az üzeneted megérkezett, és hamarosan felvesszük Önnel a kapcsolatot."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Hiányzik a megerősítő token.",
+      "invalid": "A megerősítő link érvénytelen vagy lejárt.",
+      "successTitle": "E-mail megerősítve",
+      "successBody": "Az Ön {company} ({username}) fiókját ellenőrizték. Az 1 hónapos ingyenes próbaidőszaka aktív.",
+      "continueSetup": "Folytassa a → beállítását",
+      "errorTitle": "Megerősítés sikertelen"
+    }
+  },
+  "table": {
+    "noViews": "Még nincsenek mentett nézetek.",
+    "updateView": "Aktuális nézet frissítése",
+    "shared": "Nyilvános (megosztott)",
+    "newView": "+ Mentés új nézetként",
+    "viewName": "Név megtekintése",
+    "filter": "Szűrő...",
+    "columns": "Oszlopok",
+    "views": "Nézetek",
+    "sharedTag": "(megosztva)",
+    "personalTag": "(személyes)",
+    "allColumns": "Minden oszlop"
+  },
+  "plugins": {
+    "title": "Bővítmények",
+    "subtitle": "A bal oldali menü minden oldala egy bővítményből származik. Add hozzá azokat, amiket a céged használ, távolítsd el, és válaszd ki, mely widgetek jelennek meg a műszerfalon.",
+    "system": "Rendszer",
+    "tabs": {
+      "plugins": "Bővítmények",
+      "widgets": "Irányítópult widgetek"
+    },
+    "readOnly": "Csak egy rendszergazda adhat hozzá vagy távolíthat el bővítményeket. Saját irányítópult widgeteket is beállíthatsz.",
+    "search": "Keresési bővítmények",
+    "filters": {
+      "all": "Mind",
+      "installed": "Telepítve",
+      "available": "Nincs telepítve"
+    },
+    "noMatches": "Semmi sem egyezik a kereséseddel.",
+    "sections": {
+      "core": "Mag",
+      "packages": "Csomagok"
+    },
+    "status": {
+      "installed": "Telepítve",
+      "notInstalled": "Nincs telepítve",
+      "notLicensed": "Nincs az előfizetésedben"
+    },
+    "widgetCount": "Nincsenek irányítópult widgetek | {count} irányítópult widget | {count} irányítópult widgetek",
+    "actions": {
+      "add": "Hozzáadás",
+      "remove": "Eltávolítás"
+    },
+    "removeNote": "Egy bővítmény eltávolítása elrejti az oldalait és irányítópult widgetjeit a céged minden tagja előtt. Semmilyen adat nem törlődik, és ha visszaadod, minden visszaáll a régi állapotába.",
+    "errors": {
+      "toggle": "A bővítmény nem módosítható. Próbálja újra.",
+      "layout": "A műszerfal elrendezése nem menthető el. Próbálja újra."
+    },
+    "widgets": {
+      "intro": "Ezek a beállítások kizárólag a tiéd. Húzd át a sorrendhez, vagy használd a nyilakat. Widgetek csak telepített bővítményekhez érhetők el.",
+      "saving": "Mentés...",
+      "saved": "Minden mentési változás",
+      "reset": "Visszaállítás alapértelmezettekre",
+      "viewPanel": "Irányítópult megtekintése",
+      "onPanel": "A műszerfalon",
+      "panelEmpty": "Még semmi nincs a műszerfaladon. Adj hozzá widgeteket az alábbi listából.",
+      "size": "Widget szélessége",
+      "sizes": {
+        "sm": "Kicsi: a sor negyede",
+        "md": "Közepes: a sor fele",
+        "lg": "Nagy: a teljes sor"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Előrébb",
+      "moveDown": "Mozogj lefelé",
+      "remove": "Eltávolítás a műszerfalról",
+      "available": "Hozzáadható",
+      "search": "Kereső widgetek",
+      "allAdded": "Minden widget már a műszerfalon van.",
+      "pluginRemoved": "Bővítmény nincs telepítve"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Cégek",
+        "description": "Kezeld azokat a jogi személyeket, akik saját könyveléseket vezetnek a fiókodban."
+      },
+      "general_ledger": {
+        "name": "Főkönyv",
+        "description": "Számlajegy, naplóbejegyzések és a próbaegyenleg."
+      },
+      "receivables_payables": {
+        "name": "Követelések és tartozások",
+        "description": "Ügyfelek és beszállítók, értékesítési számlák, beszállítói számlák, fizetések és öregedés."
+      },
+      "item_catalog": {
+        "name": "Tételkatalógus",
+        "description": "A termékeket és szolgáltatásokat, amelyeket vásárolsz, készletezel, gyártasz és értékesítesz."
+      },
+      "inventory": {
+        "name": "Készlet",
+        "description": "Raktárak és készletszintek, minden nyugtával, átvétellel és átutalással frissülve."
+      },
+      "purchasing": {
+        "name": "Vásárlás",
+        "description": "Megrendelések jóváhagyással és áruk raktárra vételével."
+      },
+      "sales_crm": {
+        "name": "Értékesítés és CRM",
+        "description": "Leadek az első kapcsolatfelvételtől a nyereményig, valamint értékesítési megrendelések teljesítésen keresztül."
+      },
+      "manufacturing": {
+        "name": "Gyártás",
+        "description": "Anyagjegyzékek és munkamegrendelések, amelyek alkatrészeket fogyasztanak és készletet termelnek."
+      },
+      "hr_payroll": {
+        "name": "HR és bérszámfejtés",
+        "description": "Munkavállalói nyilvántartások, szabadságkérelmek és havi bérszámfejtési folyamatok."
+      },
+      "pos": {
+        "name": "Kiskereskedelem (POS)",
+        "description": "Fizetés, műszakok napvégi jelentésekkel, visszaküldések, valamint tárolás és pénztár beállítása."
+      },
+      "ecommerce": {
+        "name": "E-kereskedelem",
+        "description": "Kapcsold össze a piactereket, hogy bevond a megrendeléseket és kiprésszd a készletszinteket."
+      },
+      "bi_analytics": {
+        "name": "Fejlett BI",
+        "description": "Építsd el saját jelentéseidet és irányítópultjaidat ugyanazokból az adatokból, amelyeket az alkalmazás többi része használ."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI asszisztens",
+    "intro": "Kérj bármit, amit egyébként megkeresnél vagy átkattintanálnál. Meg tudom mutatni a rekordokat táblázatként, rajzolni diagramokat, és előkészíteni a módosításokat, amiket jóváhagyhatsz. Pontosan azt tudom tenni, amit megengednek.",
+    "newChat": "Új beszélgetés",
+    "noConversations": "Még nem volt beszélgetés.",
+    "delete": "Beszélgetés törlése",
+    "confirmDelete": "Kattintson újra a törléshez",
+    "placeholder": "Tegyél fel egy kérdést, vagy írd le, mit szeretnél, hogy elvégezzék...",
+    "send": "Küldés",
+    "thinking": "Dolgozom rajta...",
+    "sources": "Források:",
+    "footnote": "Semmi sem változik, amíg nem hagyja jóvá. Minden, amit jóváhagy, rögzítésre kerül az auditnaplóban.",
+    "errors": {
+      "send": "Valami félresikerült, és az üzenetedre nem válaszoltak. Kérlek, próbáld újra.",
+      "resolve": "Ez nem sikerült befejezni. Kérjük, próbálja újra."
+    },
+    "values": {
+      "yes": "Igen",
+      "no": "Nem",
+      "items": "Nincsenek tételek | {count} tétel | {count} tétel",
+      "count": "Count"
+    },
+    "series": {
+      "monthly_revenue": "Havi bevétel",
+      "revenue_by_customer": "Bevétel ügyfélenként",
+      "spend_by_vendor": "Költés szolgáltatónként"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Várjuk az Ön jóváhagyását",
+        "executed": "Kész",
+        "failed": "Jóváhagyták, de nem lehetett végrehajtani",
+        "rejected": "Elutasítva"
+      },
+      "approve": "Jóváhagyás",
+      "reject": "Elutasítás",
+      "nothingYet": "Még semmi sem változott.",
+      "noPermission": "Nincs engedélyed erre a jóváhagyásra. Aki igen, az jóváhagyhatja.",
+      "failedBecause": "Semmi sem változott. Ok:",
+      "doneBy": "Végrehajtotta: {user}.",
+      "seeAudit": "Tekintse meg az auditnaplóban"
+    },
+    "examples": {
+      "overdue": "Mely ügyfélszámlák késnek?",
+      "cash": "Mennyi a készpénzünk és bankszámlánk?",
+      "topCustomers": "A számlázott összeg alapján legjobb ügyfeleink megjelenítése diagramon",
+      "accounts": "Hány fiókunk van mindegyik típusból? Rajzolj egy diagramot",
+      "newItem": "Új elem hozzáadása a katalógushoz",
+      "newInvoice": "Számlák létrehozása ügyfélnek",
+      "lowStock": "Mely termékek fogynak ki a készletből?",
+      "leave": "A döntésre váró szabadságkérelmek megjelenítése"
+    },
+    "progress": {
+      "describe": "Annak ellenőrzése, hogy a {resource} hogyan vannak felépítve",
+      "query": "Felnézve a {resource}",
+      "record": "Lemez megnyitása {resource}",
+      "summarize": "Összefoglalva {resource}",
+      "propose": "Javaslat előkészítése: {action}",
+      "metric": "{name} kiszámítása",
+      "series": "Diagram építése: {name}",
+      "reading": "Az eredmények olvasása"
+    }
+  }
+}

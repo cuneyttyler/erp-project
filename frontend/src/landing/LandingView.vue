@@ -20,11 +20,15 @@ import {
   UserGroupIcon,
   UserPlusIcon,
 } from '@heroicons/vue/24/outline'
-import { computed } from 'vue'
+import { computed, onMounted, reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useRouter } from 'vue-router'
 
 import AppLogo from '@/shared/components/AppLogo.vue'
-import { setLocale } from '@/shared/i18n'
+import AppModal from '@/shared/components/AppModal.vue'
+import { initGeoLocale, pricingRegion, setLocale, SUPPORTED_LOCALES } from '@/shared/i18n'
+import { useAuthStore } from '@/shared/stores/auth'
+import PublicFooter from './PublicFooter.vue'
 
 import ScreenFrame from './ScreenFrame.vue'
 import assistantEn from './images/assistant-en.webp'
@@ -81,23 +85,99 @@ interface Titled {
   body: string
 }
 interface Tier {
+  key?: string
   name: string
   audience: string
   price: string
   features: string[]
 }
+const router = useRouter()
+const auth = useAuthStore()
+
+const showSignupModal = ref(false)
+const signupForm = reactive({
+  company_name: '',
+  username: '',
+  email: '',
+  password: '',
+  password_confirm: '',
+  plan: 'starter',
+})
+const signupError = ref('')
+const signingUp = ref(false)
+const signupDone = ref(false)
+const signupEmailSent = ref(false)
+
+function openSignup(planKey = 'starter') {
+  signupError.value = ''
+  signupDone.value = false
+  signupEmailSent.value = false
+  signupForm.plan = planKey
+  showSignupModal.value = true
+}
+
+async function submitSignup() {
+  signupError.value = ''
+  if (signupForm.password !== signupForm.password_confirm) {
+    signupError.value = t('landing.signup.passwordMismatch')
+    return
+  }
+  signingUp.value = true
+  try {
+    const res = await auth.signup({
+      company_name: signupForm.company_name,
+      username: signupForm.username,
+      email: signupForm.email,
+      password: signupForm.password,
+      plan: signupForm.plan,
+    })
+    signupDone.value = true
+    signupEmailSent.value = Boolean(res.email_sent)
+  } catch (e: any) {
+    const data = e?.response?.data
+    signupError.value =
+      data?.company_name?.[0] ??
+      data?.username?.[0] ??
+      data?.email?.[0] ??
+      data?.password?.[0] ??
+      data?.detail ??
+      t('landing.signup.error')
+  } finally {
+    signingUp.value = false
+  }
+}
+
+function proceedToSetup() {
+  showSignupModal.value = false
+  router.push({ name: 'setup' })
+}
 const facts = computed(() => tm('landing.facts') as { value: string; label: string }[])
 const assistantPoints = computed(() => tm('landing.assistant.points') as Titled[])
 const assistantExamples = computed(() => tm('landing.assistant.examples') as string[])
 const safetySteps = computed(() => tm('landing.safety.steps') as Titled[])
+const migrationSources = computed(() => tm('landing.migration.sources') as string[])
+const migrationSteps = computed(() => tm('landing.migration.steps') as Titled[])
 const tiers = computed(() => tm('landing.plans.tiers') as Tier[])
+
+const REGIONAL_PRICES: Record<'tr' | 'eu' | 'global', readonly string[]> = {
+  tr: ['9.500 TL', '18.620 TL', '47.500 TL', '98.800 TL'],
+  eu: ['€299', '€650', '€1,490', '€2,990'],
+  global: ['$250', '$490', '$1,250', '$2,600'],
+}
+
+function tierPrice(tier: Tier, index: number): string {
+  return REGIONAL_PRICES[pricingRegion.value][index] ?? rt(tier.price)
+}
+
+onMounted(() => {
+  void initGeoLocale()
+})
 const todayItems = computed(() => tm('landing.roadmap.today.items') as string[])
 const nextItems = computed(() => tm('landing.roadmap.next.items') as string[])
 const faqItems = computed(() => tm('landing.faq.items') as { q: string; a: string }[])
 
-// The plan most companies in the target range land on (15-75 people).
-const HIGHLIGHTED_TIER = 1
-const year = new Date().getFullYear()
+// The plan most OSB factories land on (Category 2: 15-40 users).
+const HIGHLIGHTED_TIER = 2
 
 const container = 'mx-auto w-full max-w-6xl px-5 sm:px-8'
 // Side-by-side sections give the screenshot the wider column: it's a full
@@ -129,19 +209,18 @@ const secondaryButton =
           </a>
         </nav>
         <div class="flex items-center gap-3">
-          <div class="flex rounded-lg border border-neutral-300 p-0.5 text-xs font-semibold dark:border-neutral-700" role="group" aria-label="Language">
-            <button
-              v-for="option in ['tr', 'en'] as const"
-              :key="option"
-              class="rounded-md px-2 py-1 uppercase"
-              :class="locale === option ? 'bg-neutral-900 text-white dark:bg-neutral-100 dark:text-neutral-900' : 'text-neutral-600 dark:text-neutral-400'"
-              :aria-pressed="locale === option"
-              @click="setLocale(option)"
-            >
-              {{ option }}
-            </button>
-          </div>
-          <RouterLink :to="{ name: 'login' }" :class="[primaryButton, '!px-4 !py-2']">{{ t('landing.nav.signIn') }}</RouterLink>
+          <select
+            aria-label="Language"
+            class="rounded-lg border border-neutral-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-neutral-700 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200"
+            :value="locale"
+            @change="setLocale(($event.target as HTMLSelectElement).value)"
+          >
+            <option v-for="opt in SUPPORTED_LOCALES" :key="opt.code" :value="opt.code">
+              {{ opt.label }}
+            </option>
+          </select>
+          <RouterLink :to="{ name: 'login' }" :class="[secondaryButton, '!px-4 !py-2']">{{ t('landing.nav.signIn') }}</RouterLink>
+          <button type="button" :class="[primaryButton, '!px-4 !py-2']" @click="openSignup('starter')">{{ t('landing.nav.signUp') }}</button>
         </div>
       </div>
     </header>
@@ -157,7 +236,7 @@ const secondaryButton =
             </h1>
             <p class="mt-5 text-lg text-neutral-600 sm:text-xl dark:text-neutral-400">{{ t('landing.hero.body') }}</p>
             <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
-              <RouterLink :to="{ name: 'login' }" :class="primaryButton">{{ t('landing.hero.primary') }}</RouterLink>
+              <button type="button" :class="primaryButton" @click="openSignup('starter')">{{ t('landing.hero.primary') }}</button>
               <a href="#plans" :class="secondaryButton">{{ t('landing.hero.secondary') }}</a>
             </div>
           </div>
@@ -293,6 +372,37 @@ const secondaryButton =
         </div>
       </section>
 
+      <!-- ====================================================== Data Import -->
+      <section id="migration" class="scroll-mt-16 border-b border-neutral-200 bg-neutral-50 py-20 dark:border-neutral-800 dark:bg-neutral-900/40">
+        <div :class="container">
+          <div class="mx-auto max-w-3xl text-center">
+            <p :class="eyebrow">{{ t('landing.migration.eyebrow') }}</p>
+            <h2 :class="heading">{{ t('landing.migration.title') }}</h2>
+            <p :class="lead">{{ t('landing.migration.body') }}</p>
+            <div class="mt-6 flex flex-wrap justify-center gap-2">
+              <span
+                v-for="src in migrationSources"
+                :key="rt(src)"
+                class="rounded-full border border-neutral-200 bg-white px-3.5 py-1 text-xs font-semibold text-neutral-700 shadow-sm dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200"
+              >
+                {{ rt(src) }}
+              </span>
+            </div>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+            <div
+              v-for="step in migrationSteps"
+              :key="rt(step.title)"
+              class="rounded-xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900"
+            >
+              <h3 class="text-base font-semibold text-neutral-900 dark:text-neutral-100">{{ rt(step.title) }}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{{ rt(step.body) }}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- ============================================================ Plans -->
       <section id="plans" class="scroll-mt-16 py-20">
         <div :class="container">
@@ -313,15 +423,22 @@ const secondaryButton =
               </span>
               <h3 class="text-lg font-semibold text-neutral-900 dark:text-neutral-100">{{ rt(tier.name) }}</h3>
               <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{{ rt(tier.audience) }}</p>
-              <p class="mt-5 text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50">{{ rt(tier.price) }}</p>
-              <!-- The last tier is quoted, not priced per user. -->
-              <p class="mt-1 h-5 text-sm text-neutral-500">{{ index < tiers.length - 1 ? t('landing.plans.perUser') : '' }}</p>
-              <ul class="mt-6 space-y-3 border-t border-neutral-200 pt-6 text-sm dark:border-neutral-800">
+              <p class="mt-5 text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50">{{ tierPrice(tier, index) }}</p>
+              <p class="mt-1 h-5 text-xs text-neutral-500">{{ t('landing.plans.perUser') }}</p>
+              <ul class="mt-6 flex-1 space-y-3 border-t border-neutral-200 pt-6 text-sm dark:border-neutral-800">
                 <li v-for="feature in tier.features" :key="rt(feature)" class="flex gap-2.5">
                   <CheckIcon class="mt-0.5 h-4 w-4 shrink-0 text-blue-600 dark:text-blue-400" />
                   <span class="text-neutral-700 dark:text-neutral-300">{{ rt(feature) }}</span>
                 </li>
               </ul>
+              <button
+                type="button"
+                class="mt-6 w-full"
+                :class="index === HIGHLIGHTED_TIER ? primaryButton : secondaryButton"
+                @click="openSignup(tier.key ? rt(tier.key) : 'starter')"
+              >
+                {{ t('landing.plans.cta') }}
+              </button>
             </li>
           </ul>
           <p class="mt-8 text-center text-sm text-neutral-600 dark:text-neutral-400">{{ t('landing.plans.addOn') }}</p>
@@ -377,27 +494,67 @@ const secondaryButton =
           </div>
         </div>
       </section>
-
-      <!-- ============================================================== CTA -->
-      <section class="border-t border-neutral-200 bg-blue-600 py-16 dark:border-neutral-800">
-        <div :class="[container, 'flex flex-col items-center gap-5 text-center']">
-          <h2 class="text-3xl font-semibold tracking-tight text-white">{{ t('landing.cta.title') }}</h2>
-          <p class="text-lg text-blue-100">{{ t('landing.cta.body') }}</p>
-          <RouterLink :to="{ name: 'login' }" class="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-sm font-semibold text-blue-700 shadow-sm hover:bg-blue-50">
-            {{ t('landing.cta.primary') }}
-          </RouterLink>
-        </div>
-      </section>
     </main>
 
-    <footer class="py-10">
-      <div :class="[container, 'flex flex-col items-center justify-between gap-4 text-sm text-neutral-500 sm:flex-row']">
-        <div class="flex flex-col items-center gap-2 sm:flex-row sm:gap-4">
-          <AppLogo />
-          <span>{{ t('landing.footer.tagline') }}</span>
+    <PublicFooter />
+
+    <AppModal v-if="showSignupModal" :title="t('landing.signup.title')" @close="showSignupModal = false">
+      <div v-if="signupDone" class="space-y-4">
+        <div class="rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200">
+          <p class="font-semibold">{{ t('landing.signup.createdTitle') }}</p>
+          <p class="mt-1 text-xs">
+            {{ t('landing.signup.emailSentNotice', { email: signupForm.email }) }}
+          </p>
         </div>
-        <span>© {{ year }} ERPIntel. {{ t('landing.footer.rights') }}</span>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" class="rounded bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700" @click="proceedToSetup">
+            {{ t('landing.signup.continueSetup') }}
+          </button>
+        </div>
       </div>
-    </footer>
+
+      <form v-else class="space-y-3" @submit.prevent="submitSignup">
+        <p class="text-xs text-neutral-500">{{ t('landing.signup.subtitle') }}</p>
+        <div>
+          <label class="mb-1 block text-xs text-neutral-500">{{ t('landing.signup.companyName') }}</label>
+          <input v-model="signupForm.company_name" required class="w-full rounded border border-neutral-300 px-2.5 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('landing.signup.username') }}</label>
+            <input v-model="signupForm.username" required class="w-full rounded border border-neutral-300 px-2.5 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('landing.signup.email') }}</label>
+            <input v-model="signupForm.email" type="email" required class="w-full rounded border border-neutral-300 px-2.5 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('landing.signup.password') }}</label>
+            <input v-model="signupForm.password" type="password" minlength="6" required class="w-full rounded border border-neutral-300 px-2.5 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('landing.signup.passwordConfirm') }}</label>
+            <input v-model="signupForm.password_confirm" type="password" minlength="6" required class="w-full rounded border border-neutral-300 px-2.5 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+        </div>
+        <div>
+          <label class="mb-1 block text-xs text-neutral-500">{{ t('landing.signup.plan') }}</label>
+          <select v-model="signupForm.plan" class="w-full rounded border border-neutral-300 px-2.5 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800">
+            <option v-for="tier in tiers" :key="rt(tier.name)" :value="tier.key ? rt(tier.key) : 'starter'">
+              {{ rt(tier.name) }}
+            </option>
+          </select>
+        </div>
+        <p v-if="signupError" class="text-sm text-red-600">{{ signupError }}</p>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" class="rounded border border-neutral-300 px-3 py-1.5 text-sm dark:border-neutral-700" @click="showSignupModal = false">{{ t('common.cancel') }}</button>
+          <button type="submit" :disabled="signingUp" class="rounded bg-blue-600 px-4 py-1.5 text-sm font-semibold text-white hover:bg-blue-700 disabled:opacity-50">
+            {{ signingUp ? t('landing.signup.submitting') : t('landing.signup.submit') }}
+          </button>
+        </div>
+      </form>
+    </AppModal>
   </div>
 </template>

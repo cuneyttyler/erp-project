@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Informācijas panelis",
+    "plugins": "Spraudņi",
+    "settings": "Vides",
+    "entities": "Vienības",
+    "accounts": "Kontu plāns",
+    "journalEntries": "Dienasgrāmatas ieraksti",
+    "trialBalance": "Izmēģinājuma līdzsvars",
+    "parties": "Klienti/Piegādātāji",
+    "invoices": "Rēķini",
+    "bills": "Rēķini",
+    "aging": "Novecošana",
+    "items": "Preču katalogs",
+    "warehouses": "Noliktavas",
+    "stockLevels": "Krājumu līmenis",
+    "purchaseOrders": "Pirkuma pasūtījumi",
+    "leads": "Potenciālie klienti",
+    "salesOrders": "Pārdošanas pasūtījumi",
+    "boms": "Materiālu saraksti",
+    "workOrders": "Darba uzdevumi",
+    "employees": "Darbinieki",
+    "leaveRequests": "Atvaļinājuma pieprasījumi",
+    "payrollRuns": "Algu aprēķina skrējieni",
+    "posCheckout": "Izņemšana",
+    "posShifts": "Maiņas",
+    "posSetup": "Noliktavas/kases uzstādīšana",
+    "ecommerceAccounts": "Tirgus savienojumi",
+    "ecommerceOrders": "Tirgus pasūtījumi",
+    "biReports": "Ziņojumi",
+    "biDashboards": "Informācijas paneļi",
+    "groups": {
+      "finance": "Finanses",
+      "inventory": "Krājumi un pirkumi",
+      "sales": "Pārdošana un CRM",
+      "manufacturing": "Ražošana",
+      "hr": "Personāldaļa un algas",
+      "pos": "Mazumtirdzniecība (POS)",
+      "ecommerce": "E-komercija",
+      "bi": "Advanced BI"
+    },
+    "assistant": "Mākslīgā intelekta asistents",
+    "auditLog": "Revīzijas žurnāls",
+    "users": "Lietotāji un lomas"
+  },
+  "dashboard": {
+    "welcome": "Laipni lūdzam, {name}",
+    "refresh": "Atsvaidzināt",
+    "customize": "Pielāgot",
+    "emptyTitle": "Jūsu informācijas panelī nav logrīku",
+    "emptyBody": "Izvēlies, ko vēlies redzēt, pieslēdzoties.",
+    "addWidgets": "Pievienot logrīkus"
+  },
+  "header": {
+    "newEntity": "Pievienot uzņēmumu",
+    "entityCode": "Kods (piemēram, B)",
+    "entityName": "Uzņēmuma nosaukums"
+  },
+  "common": {
+    "create": "Izveidot",
+    "close": "Aizvērt",
+    "noData": "Nav datu.",
+    "label": "Etiķete",
+    "value": "Vērtība",
+    "noRecords": "Nav ierakstu.",
+    "save": "Saglabāt",
+    "no": "Nē",
+    "yes": "Jā",
+    "delete": "Dzēst",
+    "balance": "Līdzsvars",
+    "dueDate": "Dzemdību datums",
+    "lineDescription": "Līnijas apraksts",
+    "selectVendor": "Izvēlieties piegādātāju",
+    "createDraft": "Izveidot melnrakstu",
+    "addLine": "+ Pievienot rindu",
+    "unitPrice": "Vienības cena",
+    "vendor": "Pārdevējs",
+    "description": "Apraksts",
+    "send": "Sūtīt",
+    "quantity": "Daudzums",
+    "total": "Kopumā",
+    "status": "Statuss",
+    "selectCustomer": "Izvēlieties klientu",
+    "customer": "Klients",
+    "accountName": "Konta vārds",
+    "code": "Kods",
+    "type": "Tips",
+    "currency": "Valūta",
+    "active": "Aktīva",
+    "add": "Pievienot",
+    "unit": "Vienība",
+    "sku": "SKU",
+    "name": "Nosaukums",
+    "selectAccount": "Izvēlieties kontu",
+    "credit": "Atzinība",
+    "date": "Datums",
+    "debit": "Debets",
+    "email": "E-pasts",
+    "loading": "Ielādē...",
+    "select": "Select",
+    "platform": "Platforma",
+    "company": "Uzņēmums",
+    "warehouse": "Noliktava",
+    "item": "Vienība",
+    "createdAt": "Izveidots",
+    "error": "Kļūda",
+    "selectEmployee": "Izvēlieties darbinieku",
+    "start": "Sākums",
+    "employee": "Darbinieks",
+    "approve": "Apstiprini",
+    "reject": "Noraidīt",
+    "end": "Beigas",
+    "days": "Dienas",
+    "selectWarehouse": "Izvēlieties noliktavu",
+    "selectItem": "Izvēlieties preci",
+    "store": "Veikals",
+    "till": "Till",
+    "selectTill": "Izvēlieties kasi",
+    "ordered": "Sakārtots",
+    "remaining": "Atlikšana",
+    "confirm": "Apstiprini",
+    "edit": "Rediģēt",
+    "addNew": "Pievienot jaunu",
+    "cancel": "Atcelt",
+    "amount": "Summa"
+  },
+  "login": {
+    "invalid": "Nepareizs lietotājvārds/e-pasts vai parole.",
+    "username": "Lietotājvārds vai e-pasts",
+    "submit": "Pieslēgties",
+    "password": "Parole",
+    "forgotLink": "Aizmirsāt paroli?",
+    "forgotTitle": "Atiestatiet paroli",
+    "forgotSubtitle": "Ievadiet savu lietotājvārdu vai e-pasta adresi, un mēs nosūtīsim jums paroles atiestatīšanas saiti.",
+    "forgotSubmit": "Nosūtīt paroles atiestatīšanas saiti",
+    "forgotSent": "Ja pastāv aktīvs konts ar saskaņotu e-pastu, paroles atiestatīšanas saite ir nosūtīta.",
+    "backToLogin": "Atpakaļ uz pieteikšanos",
+    "resetTitle": "Iestatīt jaunu paroli",
+    "resetNewPassword": "Jaunā parole",
+    "resetConfirmPassword": "Apstipriniet jauno paroli",
+    "resetSubmit": "Atjaunināt paroli",
+    "resetMismatch": "Paroles nesakrīt.",
+    "resetTooShort": "Parolei jābūt vismaz 6 rakstzīmju garai.",
+    "resetSuccess": "Jūsu parole ir atjaunināta. Tagad varat pieteikties.",
+    "resetInvalid": "Šī atiestatīšanas saite ir nederīga vai ir beidzies tās derīguma termiņš."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Moduļi",
+      "assistant": "AI asistents",
+      "control": "Kontrole",
+      "plans": "Plāni",
+      "roadmap": "Darba plāns",
+      "faq": "BUJ",
+      "signIn": "Pierakstīties",
+      "signUp": "Reģistrēties"
+    },
+    "hero": {
+      "eyebrow": "ERP mazām un vidējām uzņēmumiem",
+      "title": "Vadiet visu uzņēmumu no vienas vietas, un vienkārši jautājiet par to, kas jums nepieciešams.",
+      "body": "ERPIntel apvieno finanses, krājumus, iepirkumus, pārdošanu, ražošanu, personāla vadību un mazumtirdzniecību vienā sistēmā. Mākslīgā intelekta asistents ir iebūvēts visā sistēmā: tas meklē datus, zīmē diagrammu un sagatavo darbu, lai jūs to apstiprinātu.",
+      "primary": "Sāciet 1 mēneša bezmaksas izmēģinājumu",
+      "secondary": "Skatīt plānus",
+      "imageAlt": "ERPIntel informācijas panelis: nauda, ieņēmumi, debitoru un kreditoru parādi kā skaitļi, ieņēmumu un izdevumu tabula, kā arī saraksts ar posteņiem, kuriem jāpievērš uzmanība.",
+      "imageNote": "Šīs lapas ekrāni rāda paraugdatus."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "Spraudņi, kurus var pievienot vai noņemt"
+      },
+      {
+        "value": "130+",
+        "label": "darbības, katru no tām var izmantot asistents"
+      },
+      {
+        "value": "47",
+        "label": "Informācijas paneļa logrīki, no kuriem izvēlēties"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turku un angļu valodā visā valodā"
+      }
+    ],
+    "modules": {
+      "title": "Viss, uz kā darbojas augošs uzņēmums",
+      "body": "Katra joma ir spraudnis. Instalē tās, ko izmanto, noņem tās, ko neizmanto, un pievieno vēl, kad uzņēmums aug. Visām ir kopīgs grāmatu komplekts un viens ierakstu komplekts.",
+      "items": {
+        "ledger": {
+          "title": "Vispārējā grāmata",
+          "body": "Kontu plāns, balstīts uz Tekdüzen Hesap Planı, žurnāla ieraksti, izmēģinājuma bilance un vairāku uzņēmumu konsolidācija."
+        },
+        "receivables": {
+          "title": "Debitoru un kreditoru parādi",
+          "body": "Klienti un piegādātāji, rēķini un rēķini, daļēja apmaksa un novecošana par vairākām dienām."
+        },
+        "inventory": {
+          "title": "Inventārs",
+          "body": "Vairāki noliktavas, krājumu līmeņi, kas seko katram čekam, paņemšana un nodošana, un brīdinājumi par zemu krājumu."
+        },
+        "purchasing": {
+          "title": "Iegāde",
+          "body": "Iegādājieties pasūtījumus ar apstiprinājuma slieksni, preču kvīti noliktavā un piegādātāja rēķinu, kas izveidots jums."
+        },
+        "sales": {
+          "title": "Pārdošana un CRM",
+          "body": "Potenciālie klienti no pirmā kontakta līdz won, un pārdošanas pasūtījumi no apstiprinājuma līdz piegādei."
+        },
+        "manufacturing": {
+          "title": "Ražošana",
+          "body": "Materiālu saraksti un darba uzdevumi, kas patērē komponentus un liek gatavos izstrādājumus noliktavā."
+        },
+        "hr": {
+          "title": "Personāldaļa un algu aprēķins",
+          "body": "Darbinieku ieraksti, atvaļinājuma pieprasījumi un ikmēneša algas ar SGK prēmijām, ienākuma nodokli un zīmoga nodevu aprēķinātas."
+        },
+        "pos": {
+          "title": "Mazumtirdzniecība (POS)",
+          "body": "Norēķināšanās ar sadalītiem maksājumiem, maiņām un dienas beigu pārskatiem, atgriešanām un pārdošanu caur zaudētu savienojumu."
+        },
+        "ecommerce": {
+          "title": "E-komercija",
+          "body": "Savienojiet tirgu, lai pasūtījumus ievadītu kā pārdošanas pasūtījumus un nosūtītu krājumu līmeni."
+        },
+        "bi": {
+          "title": "Ziņojumi un BI",
+          "body": "Izveido savas diagrammas un informācijas paneļus no tiem pašiem skaitļiem, ko izmanto pārējā sistēma."
+        },
+        "companies": {
+          "title": "Uzņēmumi",
+          "body": "Vadiet vairākas juridiskas personas zem viena konta, katrai ar savām grāmatām, un pārslēdzieties starp tām ar vienu klikšķi."
+        },
+        "catalog": {
+          "title": "Preču katalogs",
+          "body": "Viens saraksts ar produktiem un pakalpojumiem, ko jūs pērkat, uzglabājat, ražojat un pārdodat, un to dalāt visās citās jomās."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "Mākslīgā intelekta asistents",
+      "title": "Lūdz to, nevis klikšķini",
+      "body": "Asistents var darīt to, ko jūs varat izdarīt ekrānos, aprakstīts vienkāršā valodā, turku vai angļu valodā.",
+      "points": [
+        {
+          "title": "Atbildes, kuras vari pārbaudīt",
+          "body": "Skaitļi nāk no taviem ierakstiem un tiek attēloti kā tabula vai diagramma blakus atbildei, ar saiti uz ekrānu, no kura tie nākuši."
+        },
+        {
+          "title": "Darbs, sagatavots tev",
+          "body": "Lūdziet izveidot rēķinu, apstiprināt vai labot ierakstu. Tas sagatavo izmaiņas un precīzi parāda, ko tas darīs."
+        },
+        {
+          "title": "Bez tevis nekas nenotiek",
+          "body": "Katra izmaiņa gaida jūsu apstiprinājumu. Tad tā darbojas zem jūsu vārda un jūsu atļaujām, un parādās audita žurnālā."
+        }
+      ],
+      "examplesTitle": "Lietas, ko cilvēki jautā",
+      "examples": [
+        "Kuri klientu rēķini ir nokavēti?",
+        "Parādiet šī gada ieņēmumus pa mēnešiem kā diagrammu",
+        "Izveidojiet rēķinu Anadolu Yapı par 12 paletēm",
+        "Kuri priekšmeti izbeigsies šonedēļ?"
+      ],
+      "imageAlt": "Saruna ar palīgu: jautājums par kavētajiem rēķiniem atbildēts ar tabulu, ieņēmumu diagrammu un priekšlikumu rēķinu, kas gaida apstiprinājumu."
+    },
+    "control": {
+      "eyebrow": "Kontrole",
+      "title": "Jūs izlemjat, kas var darīt ko, un varat redzēt, kas ir izdarīts",
+      "permissions": {
+        "title": "Atļaujas, kas atbilst jūsu darbam",
+        "body": "Katru darbību sistēmā, sākot no pārskata skatīšanas līdz žurnāla ieraksta publicēšanai, var piešķirt vai liegt. Darbības apvienojiet atļaujās, atļaujas lomās, un lomas piešķiriet cilvēkiem. Palīgu attiecas tās pašas noteikumi."
+      },
+      "audit": {
+        "title": "Pilns audita žurnāls ar atcelšanas funkciju",
+        "body": "Katras izmaiņas tiek reģistrētas: kas to veica, kad, manuāli vai caur palīgu, un kā ieraksts izskatījās pirms un pēc. Kļūdas var atcelt no žurnāla, un arī atcelšana tiek reģistrēta.",
+        "imageAlt": "Audita žurnāls: darbību saraksts ar personu, kanālu (manuālu vai mākslīgā intelekta asistentu), ierakstu un pogu Atsaukt."
+      },
+      "plugins": {
+        "title": "Tikai tie ekrāni, kas tev vajadzīgi",
+        "body": "Pievieno vai noņem spraudni, un tā lapas, paneļa logrīki un asistenta iespējas parādās vai pazūd kopā. Tavi dati paliek nemainīgi jebkurā gadījumā.",
+        "imageAlt": "Spraudņu lapa: kartīte katram spraudnim ar lapām un pogu Pievienot vai Noņemt."
+      }
+    },
+    "safety": {
+      "title": "Kā pieprasījums asistentam pārvēršas par izmaiņām",
+      "steps": [
+        {
+          "title": "Tu jautā",
+          "body": "Tavos vārdos, valodā, kurā strādā."
+        },
+        {
+          "title": "Tas pārbauda",
+          "body": "Tas atrod īstos ierakstus un apstiprina izmaiņas saskaņā ar tiem pašiem noteikumiem kā ekrāni."
+        },
+        {
+          "title": "Tu apstiprini",
+          "body": "Tu redzi darbību, ierakstu un katru vērtību, kas mainīsies, un izvēlies Apstiprināt vai Noraidīt."
+        },
+        {
+          "title": "Tas ir oficiāli",
+          "body": "Izmaiņas tiek veiktas uz jūsu vārda un reģistrētas, un tās var atsaukt."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Plāni un iekļautie spraudņi",
+      "title": "Caurspīdīgi plāni ar iekļautiem spraudņiem",
+      "body": "Katrs plāns ietver pamatgrāmatvedību, Turcijas GİB atbilstību, bāzes AI asistentu un 1 dienas datu importu. Sāciet ar 1 mēneša bezmaksas izmēģinājumu.",
+      "perUser": "mēnesī (+ PVN) • 1 mēneša bezmaksas izmēģinājums",
+      "indicative": "TRY rādītāji ir ilustratīvi – 1 USD = 38.00 TRY; gada priekšapmaksa dod 12 mēnešus par cenu 10.",
+      "addOn": "Nepieciešams papildu modulis (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Pievieno to par fiksētu likmi uz lietotāju.",
+      "popular": "Populārākie",
+      "cta": "Sāciet 1 mēneša bezmaksas izmēģinājumu",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Sākums: Mikro darbnīca",
+          "audience": "1–5 lietotāji • CNC, lāzers un darbnīcas",
+          "price": "$250 mēnesī",
+          "features": [
+            "Pamatfinanses un Turcijas GİB komplekts",
+            "Bāzes AI asistents",
+            "1 Izvēlētais spraudnis (inventārs vai darba uzdevumi)",
+            "1 dienas datu imports"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "1. kategorija: KOBð / Darba veikals",
+          "audience": "5–15 lietotāji • Pasūtījumu bāzēta ražošana",
+          "price": "$490 mēnesī",
+          "features": [
+            "Viss Starter",
+            "Iekļauts: Ražošana (BOM un metāllūžņu izmaksas)",
+            "Iekļauts: Iepirkumi / Iepirkumi",
+            "Iekļauts: Pamata WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "2. kategorija: OSB vidēja izmēra lidmašīnas",
+          "audience": "15–40 lietotāji • Sērijveida ražošanas rūpnīcas",
+          "price": "$1,250 / mēnesī",
+          "features": [
+            "Viss 1. kategorijā",
+            "Iekļauts: daudzlīniju MRP un pilna svītrkoda WMS",
+            "Iekļauts: Pārdošana & CRM + HR & Algu aprēķins (SGK)",
+            "Iekļauti: 2 500 ikmēneša AI darbības kredīti",
+            "KOSGEB Digitālās transformācijas programma ir piemērota"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "3. kategorija: Uzņēmējdarbība",
+          "audience": "40+ lietotāji • Daudzstaciju un partiju izsekošana",
+          "price": "$2,600 mēnesī",
+          "features": [
+            "Visi iekļautie spraudņi (projekti un uzlabotā BI)",
+            "Iekļauts: Neierobežoti mākslīgā intelekta aģenti",
+            "Iekļauts: partija/derīguma termiņš un vairāku augu sinhronizācija",
+            "Pielāgota EDI/API un lokāla GPU opcija"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Ceļvedis",
+      "title": "Kas šodien ir šeit un kas būs nākamais",
+      "body": "Mēs labāk pateiksim tev tieši, nekā tu uzzināsi vēlāk.",
+      "today": {
+        "title": "Pieejams šodien",
+        "items": [
+          "Vispārējā virsgrāmata, debitoru un kreditoru parādi, daudzuzņēmumu",
+          "Krājumi, iepirkumi, pārdošana un CRM, ražošana",
+          "Personāldaļa un algu aprēķins, mazumtirdzniecības posts, tirgus sinhronizācija",
+          "AI asistents ar tabulām, diagrammām un apstiprinājumiem",
+          "Lomas un atļaujas, audita žurnāls ar atsaukšanu",
+          "Konfigurējams informācijas panelis un spraudņi"
+        ]
+      },
+      "next": {
+        "title": "Nākamais",
+        "items": [
+          "Turcijas e-dokumenti: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge un KDV deklarācijas",
+          "Migrācija no Logo un Mikro",
+          "Ieplānoti mākslīgā intelekta aģenti, kas darbojas patstāvīgi",
+          "Projektu vadība",
+          "Vienreizēja pieslēgšanās"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Jautājumi, ko cilvēki uzdod vispirms",
+      "items": [
+        {
+          "q": "Vai mākslīgais intelekts pats var mainīt manus datus?",
+          "a": "Nē. Tas var nolasīt to, ko drīksti lasīt, un sagatavot izmaiņas, ko drīksti veikt, bet katra izmaiņa gaida, kad to apstiprina kāds cits. Apstiprinātās izmaiņas tiek reģistrētas uz šīs personas vārda un ierakstītas audita žurnālā."
+        },
+        {
+          "q": "Vai mākslīgais intelekts izdomā skaitļus?",
+          "a": "Datus un diagrammas aprēķina sistēma no jūsu ierakstiem, nevis raksta mākslīgais intelekts, un katra atbilde rāda tabulu vai diagrammu, uz kuras tā balstās. Jums joprojām vajadzētu to uztvert kā palīgu: pārbaudiet tabulu blakus atbildei pirms rīkošanās."
+        },
+        {
+          "q": "Vai man jāizmanto visi moduli?",
+          "a": "Nē. Katra joma ir spraudnis. Sāc ar finansēm un pievieno inventāru, pārdošanu vai algu aprēķinu, kad tas nepieciešams. Spraudņa noņemšana paslēpj tā ekrānus, neizdzēšot datus."
+        },
+        {
+          "q": "Vai tas ir gatavs Turcijas e-Fatura un e-Defter lietošanai?",
+          "a": "Vēl ne. Grāmatvedība seko Tekdüzen Hesap Planı, un algu sistēma – pēc Turcijas noteikumiem, taču tieša e-dokumentu iesniegšana GİB joprojām tiek veidota. Tas ir pirmais punkts ceļvedī."
+        },
+        {
+          "q": "Vai es varu labot kļūdu?",
+          "a": "Parasti jā. Ierakstu izveidi, rediģēšanu un dzēšanu var atsaukt no audita žurnāla, tāpat kā tādus soļus kā rēķina izsūtīšana vai pieprasījuma apstiprināšana. Darbības, kas pārvieto krājumus vai naudu, piemēram, preču saņemšana vai POS pārdošana, tiek labotas ar deklarāciju vai labojuma ierakstu."
+        },
+        {
+          "q": "Kas ko redz?",
+          "a": "Jūs izlemjat, soli pa solim. Cilvēks bez atļaujas skatīt rēķinus tos nevar redzēt ekrānos, informācijas panelī, audita žurnālā vai caur asistentu."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Skaties to ar savu kompāniju",
+      "body": "Piesakieties, lai izpētītu sistēmu.",
+      "primary": "Pieslēgties"
+    },
+    "footer": {
+      "tagline": "Viena sistēma visam uzņēmumam, ar iebūvētu asistentu.",
+      "rights": "Visas tiesības aizsargātas."
+    },
+    "signup": {
+      "title": "Izveido savu 1 mēneša bezmaksas izmēģinājuma kontu",
+      "subtitle": "Visi spraudņi ir atbloķēti uz 30 dienām. Kredītkarte nav nepieciešama.",
+      "companyName": "Uzņēmuma nosaukums",
+      "username": "Lietotājvārds",
+      "email": "E-pasts",
+      "password": "Parole (min 6 rakstzīmes)",
+      "plan": "Izvēlētais plāns",
+      "submit": "Izveidot kontu un sākt",
+      "submitting": "Sagatavot savu izolēto darba vietu (15–30 gadi)...",
+      "error": "Neizdevās izveidot kontu.",
+      "passwordConfirm": "Apstiprināt paroli",
+      "passwordMismatch": "Paroles nesakrīt.",
+      "createdTitle": "Jūsu konts ir izveidots!",
+      "emailSentNotice": "Apstiprinājuma e-pasts ir nosūtīts uz {email}.",
+      "linkNotice": "Jūs varat noklikšķināt uz apstiprinājuma saites zemāk, lai apstiprinātu savu e-pastu.",
+      "confirmationLinkLabel": "Apstiprinājuma saite:",
+      "continueSetup": "Turpiniet uzstādīt →"
+    },
+    "migration": {
+      "eyebrow": "1 dienas datu imports",
+      "title": "Vienkārši iegūstiet datus no esošās programmatūras",
+      "body": "Importējiet klientus, piegādātājus, preču katalogus un kontu diagrammas no Logo, Netsis, Mikro, SAP Business One vai Excel/CSV dažu minūšu laikā — bez mēnešiem ilgas konsultācijas.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Skriet / Lēkt / Lidot)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Augšupielādē vai ielīmē savu sarakstu",
+          "body": "Izmetiet Excel, CSV vai JSON eksportu tieši no pašreizējās ERP vai izklājlapas."
+        },
+        {
+          "title": "2. Automātiskā lauku kartēšana",
+          "body": "ERPIntel automātiski atpazīst Logo, Netsis, Mikro un SAP B1 kolonnas un pārbauda nodokļu ID, SKU un vienības."
+        },
+        {
+          "title": "3. Dzīvo vienā dienā",
+          "body": "Jūsu vēsturiskie klienti, piegādātāji, produkti un konti tiek importēti tīri, lai jūsu komanda sāktu darbu tajā pašā dienā."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "{current} posms no {total}",
+    "nextStep": "Nākamais solis",
+    "back": "Atpakaļ",
+    "finishSetup": "Finiša sagatavošana un palaišana",
+    "errorSaving": "Neizdevās saglabāt uzņemšanas iestatījumus.",
+    "step1": {
+      "eyebrow": "Sākotnējā uzstādīšana • Spraudņu izvēle",
+      "title": "Kurus spraudņus mums vajadzētu aktivizēt jūsu biznesam?",
+      "description": "Pamata grāmatvedība, Turcijas GİB atbilstība un AI asistents vienmēr ir iekļauti. Izvēlieties zemāk vajadzīgos moduļus un noklikšķiniet uz bultiņas, lai turpinātu.",
+      "inputPlaceholder": "Meklēt vai filtrēt spraudņus (piemēram, Manufacturing, Inventory, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Sākotnējā uzstādīšana • Datu imports",
+      "title": "Importējiet datus no esošās programmatūras",
+      "description": "Ielīmē rindas vai augšupielādē eksportu no Logo, Netsis, Mikro, SAP Business One vai Excel/CSV. Vēlāk vari arī izlaist un importēt."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Krājums un WMS",
+        "desc": "Daudznoliktavu krājumi, svītrkodi un pārvietošanas"
+      },
+      "purchasing": {
+        "title": "Iegāde",
+        "desc": "Pārdevēji, pirkuma pasūtījumi un apstiprinājumi"
+      },
+      "sales_crm": {
+        "title": "Pārdošana un CRM",
+        "desc": "Potenciālie klienti, piedāvājumi un pārdošanas pasūtījumi"
+      },
+      "manufacturing": {
+        "title": "Ražošana (MRP)",
+        "desc": "Materiālu rēķini, darba uzdevumi un metāllūžņi"
+      },
+      "hr_payroll": {
+        "title": "Personāldaļa un algas",
+        "desc": "Darbinieki, atvaļinājuma pieprasījumi un SGK algas"
+      },
+      "pos": {
+        "title": "POS / Mazumtirdzniecība",
+        "desc": "Izrakstīšanās, maiņas un noturība bezsaistē"
+      },
+      "ecommerce": {
+        "title": "E-komercija",
+        "desc": "Tirgus un veikala pasūtījumu sinhronizācija"
+      },
+      "bi_analytics": {
+        "title": "Uzlabotā BI un analītika",
+        "desc": "Pielāgotas atskaites, informācijas paneļi un prognozēšana"
+      }
+    },
+    "trialBanner": "1 mēneša bezmaksas izmēģinājums • visi spraudņi atbloķēti",
+    "trialHeaderBadge": "Tiesas process (Beigas: {date})"
+  },
+  "settings": {
+    "title": "Vides",
+    "subtitle": "Pārvaldiet sava profila informāciju, paroli un uzņēmuma datu importu.",
+    "tabs": {
+      "profile": "Profila informācija",
+      "billing": "Abonements un maksājumi",
+      "dataImport": "Datu imports"
+    },
+    "profile": {
+      "heading": "Profila informācija",
+      "subheading": "Atjauniniet savu vārdu, e-pasta adresi un saskarnes valodu.",
+      "username": "Lietotājvārds",
+      "email": "E-pasts",
+      "firstName": "Vārds",
+      "lastName": "Uzvārds",
+      "language": "Vēlamā valoda",
+      "trialUntil": "Tiesas process līdz {date}",
+      "saveBtn": "Saglabāt profilu",
+      "saved": "Profils atjaunināts.",
+      "saveError": "Neizdevās atjaunināt profilu."
+    },
+    "password": {
+      "heading": "Paroles maiņa",
+      "subheading": "Atstājiet tukšu, ja nevēlaties mainīt paroli.",
+      "current": "Pašreizējā parole",
+      "new": "Jauna parole",
+      "confirm": "Apstiprināt jauno paroli",
+      "required": "Lūdzu, ievadiet savu pašreizējo un jauno paroli.",
+      "mismatch": "Jaunās paroles nesakrīt.",
+      "tooShort": "Jaunajai parolei jābūt vismaz 6 rakstzīmēm.",
+      "saveBtn": "Atjaunināt paroli",
+      "saved": "Parole atjaunināta.",
+      "saveError": "Neizdevās atjaunināt paroli."
+    },
+    "billing": {
+      "currentHeading": "Pašreizējais abonements",
+      "activePlanLabel": "Aktīvais plāns",
+      "renewsOn": "Menstruācijas beidzas: {date}",
+      "cancelBtn": "Atcelt abonementu",
+      "cancelSuccess": "Abonements atcelts.",
+      "checkoutHeading": "Izvēlies plānu un maksā ar airi",
+      "checkoutSubheading": "Izvēlieties ikmēneša vai gada rēķinu (20% atlaide gada plāniem).",
+      "monthly": "Mēneša izdevums",
+      "annualDiscount": "Gada gads (20% atlaide)",
+      "perMonth": "/ mēnesis",
+      "perYear": "/ gads",
+      "paddleTitle": "Droša airu pārbaude",
+      "paddleDesc": "Card, Apple Pay, Google Pay un automatizētie nodokļu rēķini tiek droši apstrādāti ar Paddle.",
+      "totalLabel": "Kopumā",
+      "payBtn": "Maksā ar airi un aktivizē",
+      "alreadyActiveBtn": "Pašreizējais aktīvais plāns",
+      "processing": "Apstrāde...",
+      "paymentSuccess": "Maksājums izdevās, un jūsu abonements tagad ir aktīvs.",
+      "paymentError": "Maksājumu nevarēja pabeigt.",
+      "historyHeading": "Maksājumu vēsture",
+      "noHistory": "Maksājumi vēl nav reģistrēti.",
+      "colDate": "Datums",
+      "colPlan": "Plāns",
+      "colAmount": "Summa",
+      "colCard": "Karte",
+      "colRef": "Atsauce",
+      "colStatus": "Statuss"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Datu imports (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importējiet savus esošos ERP vai Excel/CSV ierakstus (klienti/piegādātāji, preces, kontu plāns) ERPIntel vienas dienas laikā.",
+    "dataTypeLabel": "Datu tips:",
+    "types": {
+      "auto": "Automātiskā noteikšana",
+      "parties": "Klienti / Piegādātāji (Puses)",
+      "items": "Preces / Produkti",
+      "accounts": "Kontu plāns"
+    },
+    "loadSample": "Pamēģini ar Sample Data",
+    "pastePlaceholder": "Ielīmē CSV, semikolu atdalītas, cilņu atdalītas vai JSON rindas šeit (ar kolonnu virsrakstiem pirmajā rindā). \nPiemērs: \nVārds, nodokļu ID, telefons, e-pasts\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Fail / Ielīmē tekstu",
+      "database": "Tieša datubāzes savienojums"
+    },
+    "db": {
+      "urlLabel": "Datubāzes savienojuma URL (pēc izvēles, ja zemāk norādīts kā Host/User)",
+      "urlPlaceholder": "postgresql://user:password{'@'}]host:5432/erp_db",
+      "typeLabel": "Datubāzes tips",
+      "hostLabel": "Vadītājs",
+      "portLabel": "Osta",
+      "nameLabel": "Datubāzes nosaukums",
+      "userLabel": "Lietotājvārds",
+      "passwordLabel": "Parole",
+      "tableLabel": "Tabulas nosaukums (piemēram, LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Vai tikai SELECT vaicājums (pēc izvēles)",
+      "queryPlaceholder": "IZVĒLIETIES CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR NO LG_001_CLCARD",
+      "fetchImportBtn": "Savienot un importēt visu datubāzi",
+      "wholeDbHint": "Visas tabulas pievienotajā datubāzē (klienti, vienības, konti) tiks atklātas un importētas automātiski.",
+      "missingTarget": "Lūdzu, norādiet datubāzes URL vai hostinga savienojuma informāciju."
+    },
+    "uploadFile": "2. Izvēlieties Excel / CSV / JSON failu no sava datora",
+    "importBtn": "Importa dati",
+    "importing": "Importē...",
+    "successSummary": "{type} imports pabeigts: {created} izveidots, {updated} atjaunināts, {skipped} izlaists.",
+    "errors": {
+      "emptyInput": "Lūdzu, ielīmējiet datus vai izvēlieties failu importam.",
+      "failed": "Datu importēšana neizdevās."
+    },
+    "sourceQuestion": "1. Kādā programmatūrā pašlaik ir jūsu ieraksti?",
+    "loadSampleHint": "Aizpilda gatavu parauga eksportu izvēlētajai programmatūrai, lai varētu testēt importēšanu",
+    "orPasteHint": "— vai ielīmējiet savu klientu/preču sarakstu tieši zemāk esošajā lodziņā —",
+    "expectedFieldsLabel": "Atbalstītie lauki (kolonnas):",
+    "fields": {
+      "partyName": "Uzņēmuma / partijas nosaukums",
+      "partyType": "Veids (Klients / Piegādātājs)",
+      "taxId": "Nodokļu ID (VKN / TCKN)",
+      "phone": "Telefons",
+      "email": "E-pasts",
+      "sku": "SKU / Preces kods",
+      "itemName": "Preces nosaukums",
+      "unit": "Vienība (PCS, kg...)",
+      "accountCode": "Konta kods",
+      "accountName": "Konta nosaukums",
+      "accountType": "Konta veids"
+    }
+  },
+  "legal": {
+    "backHome": "Atpakaļ uz mājām",
+    "lastUpdated": "Pēdējo reizi atjaunināts: 2026. gada 30. novembris",
+    "footer": {
+      "product": "Produkts",
+      "legal": "Juridiskā un rēķinu izrakstīšana",
+      "contact": "Kontakti",
+      "privacy": "Privātuma politika un KVKK",
+      "terms": "Lietošanas noteikumi",
+      "payment": "Maksājumu un norēķinu nosacījumi"
+    },
+    "privacy": {
+      "title": "Privātuma politika un KVKK paziņojums",
+      "sections": [
+        {
+          "heading": "1. Datu izolācija un kontrolieris",
+          "body": "ERPIntel (https://erpintel.net) izolē katra klienta finanšu, krājumu, ražošanas un personāla vadības ierakstus īpašā PostgreSQL shēmā (shēma katram nomniekam), ievērojot Turcijas KVKK likumu Nr. 6698."
+        },
+        {
+          "heading": "2. Mākslīgais intelekts un komercnoslēpumu privātums",
+          "body": "AI asistents respektē rindu un lomu līmeņa atļaujas un pieprasa apstiprinājumu mainīgām darbībām. 3. kategorija Uzņēmumu klienti var izvietot uz izolēta vienas nomnieka VPC vai lokāla GPU servera, lai patentētie BOM un cenas nekad neatstātu viņu tīklu."
+        },
+        {
+          "heading": "3. Saglabāšana un jūsu tiesības",
+          "body": "Jūsu dati paliek šifrēti visā abonēšanas laikā. Piekļuves, eksportēšanas vai dzēšanas pieprasījumiem saskaņā ar KVKK 11. pantu sazinieties ar atbalstu{'@'}erpintel.net vai +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Lietošanas noteikumi",
+      "sections": [
+        {
+          "heading": "1. Pakalpojumu apjoms un 30 dienu bezmaksas izmēģinājums",
+          "body": "ERPIntel nodrošina mākoņa SaaS un uzņēmuma ERP pakalpojumus. Katra nesen reģistrētā darba telpa saņem 30 dienu bezmaksas izmēģinājumu ar visiem spraudņiem atbloķētiem."
+        },
+        {
+          "heading": "2. Kontu drošība un atbilstība",
+          "body": "Klienti ir atbildīgi par lietotāju apliecību drošību un likumā noteikto dokumentu precizitāti (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel uztur nemainīgu sistēmas un mākslīgā intelekta darbību audita žurnālu."
+        },
+        {
+          "heading": "3. Īpašumtiesības un pārvaldības tiesības",
+          "body": "ERPIntel saglabā intelektuālo īpašumu platformas programmatūrā; jūs saglabājat 100% īpašumtiesības uz visiem uzņēmuma datiem, ko augšupielādējat vai importējat. Šos noteikumus regulē Turcijas Republikas likumi."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Maksājuma, abonēšanas un atmaksas noteikumi",
+      "sections": [
+        {
+          "heading": "1. Cenas, valūta un rēķinu izrakstīšana",
+          "body": "ERPIntel plāni ir balstīti USD valūtā un rēķini tiek izrakstīti Turcijas lirā (TRY) pēc TCMB pārdošanas likmes rēķina izdošanas dienā (cenas neietver PVN/KDV). Starteris (250 USD/mēnesī) un 1. kategorija (490 USD/mēnesī) ietver 0 TL pašapkalpošanās sistēmu."
+        },
+        {
+          "heading": "2. Gada priekšapmaksas un papildinājumu spraudņi",
+          "body": "Gada priekšapmaksa piedāvā 12 mēnešus par cenu 10 (16,7% ietaupījums). Papildu spraudņi (CRM, HR/SGK, POS, E-Commerce, Advanced BI) var tikt pievienoti par fiksētu maksu katram lietotājam mēnesī."
+        },
+        {
+          "heading": "3. Atcelšana un atmaksas",
+          "body": "Mēneša plānus var atcelt jebkurā laikā pirms nākamā norēķinu cikla. 30 dienu bezmaksas izmēģinājuma laikā netiek piemērotas maksas. Asistētās iepazīšanās vai uzņēmuma GPU uzstādīšanas maksas tiek saskaņotas jau iepriekš."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Contact & Live Demo",
+      "subtitle": "Sazinieties tieši, ja jums ir jautājumi par ERPIntel, vienas dienas datu migrāciju vai KOSGEB atbilstošām ražošanas izvietošanas iespējām.",
+      "ownerLabel": "Kontakti",
+      "phoneLabel": "Telefons",
+      "emailLabel": "E-pasts",
+      "form": {
+        "name": "Pilns vārds",
+        "company": "Uzņēmuma nosaukums",
+        "phone": "Telefons",
+        "email": "E-pasts",
+        "message": "Jūsu vēstījums / prasības",
+        "submit": "Sūtīt ziņu",
+        "sent": "Paldies! Jūsu ziņa ir saņemta, un mēs drīzumā ar jums sazināsimies."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Apstiprinājuma tokens ir pazudis.",
+      "invalid": "Apstiprinājuma saite ir nederīga vai beigusies.",
+      "successTitle": "E-pasts apstiprināts",
+      "successBody": "Jūsu {company} ({username}) konts ir apstiprināts. Jūsu 1 mēneša bezmaksas izmēģinājums ir aktīvs.",
+      "continueSetup": "Turpiniet uzstādīt →",
+      "errorTitle": "Apstiprinājums neizdevās"
+    }
+  },
+  "table": {
+    "noViews": "Vēl nav saglabāto skatījumu.",
+    "updateView": "Atjaunināt pašreizējo skatu",
+    "shared": "Publiski (kopīgi)",
+    "newView": "+ Saglabāt kā jaunu skatu",
+    "viewName": "Skatīt nosaukumu",
+    "filter": "Filtrs...",
+    "columns": "Kolonnas",
+    "views": "Uzskati",
+    "sharedTag": "(kopīgi)",
+    "personalTag": "(personīgi)",
+    "allColumns": "Visas kolonnas"
+  },
+  "plugins": {
+    "title": "Spraudņi",
+    "subtitle": "Katra lapa kreisajā izvēlnē nāk no spraudņa. Pievieno tos, ko izmanto tavs uzņēmums, noņem tos, kurus tas neizmanto, un izvēlies, kuri logrīki parādās savā informācijas panelī.",
+    "system": "Sistēma",
+    "tabs": {
+      "plugins": "Spraudņi",
+      "widgets": "Paneļa logrīki"
+    },
+    "readOnly": "Tikai administrators var pievienot vai noņemt spraudņus. Jūs joprojām varat izveidot savus paneļa logrīkus.",
+    "search": "Meklēšanas spraudņi",
+    "filters": {
+      "all": "Visi",
+      "installed": "Uzstādīšana",
+      "available": "Nav uzstādīts"
+    },
+    "noMatches": "Nekas neatbilst tavam meklējumam.",
+    "sections": {
+      "core": "Kodols",
+      "packages": "Iepakojumi"
+    },
+    "status": {
+      "installed": "Uzstādīšana",
+      "notInstalled": "Nav uzstādīts",
+      "notLicensed": "Ne jūsu abonementā"
+    },
+    "widgetCount": "Nav informācijas paneļa logrīku | {count} paneļa logrīka | {count} paneļa logrīku",
+    "actions": {
+      "add": "Pievienot",
+      "remove": "Noņemt"
+    },
+    "removeNote": "Spraudņa noņemšana paslēpj tā lapas un paneļa logrīkus visiem jūsu uzņēmumā. Dati netiek dzēsti, un, pievienojot to atpakaļ, viss tiek atjaunots kā agrāk.",
+    "errors": {
+      "toggle": "Spraudni nevarēja nomainīt. Mēģiniet vēlreiz.",
+      "layout": "Jūsu paneļa izkārtojumu nevarēja saglabāt. Mēģiniet vēlreiz."
+    },
+    "widgets": {
+      "intro": "Šie iestatījumi ir tikai tavi paši. Velc, lai pārkārtotu, vai izmanto bultas. Logrīki ir pieejami tikai tiem spraudņiem, kas ir instalēti.",
+      "saving": "Taupa...",
+      "saved": "Visas izmaiņas saglabātas",
+      "reset": "Atiestatīt uz noklusējuma iestatījumiem",
+      "viewPanel": "Skatīt informācijas paneli",
+      "onPanel": "Uz jūsu paneļa",
+      "panelEmpty": "Jūsu informācijas panelī vēl nav nekā. Pievienojiet logrīkus no zemāk esošā saraksta.",
+      "size": "Logrīka platums",
+      "sizes": {
+        "sm": "Mazs: ceturtdaļa rindas",
+        "md": "Vidējs: puse no rindas",
+        "lg": "Liels: pilna rinda"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Virzieties uz priekšu",
+      "moveDown": "Pārvietojies lejā",
+      "remove": "Noņemt no paneļa",
+      "available": "Pieejams pievienošanai",
+      "search": "Meklēšanas logrīki",
+      "allAdded": "Katrs logrīks jau ir tavā vadības panelī.",
+      "pluginRemoved": "Spraudnis nav instalēts"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Uzņēmumi",
+        "description": "Pārvaldiet juridiskās personas, kas uztur savas grāmatvedības uzskaites jūsu kontā."
+      },
+      "general_ledger": {
+        "name": "Ģenerālis Ledžers",
+        "description": "Kontu plāns, dienasgrāmatas ieraksti un tiesas atlikums."
+      },
+      "receivables_payables": {
+        "name": "Debitoru un kreditoru parādi",
+        "description": "Klienti un piegādātāji, pārdošanas rēķini, piegādātāju rēķini, maksājumi un novecošana."
+      },
+      "item_catalog": {
+        "name": "Preču katalogs",
+        "description": "Produktus un pakalpojumus, ko jūs pērkat, uzglabājat, ražojat un pārdodat."
+      },
+      "inventory": {
+        "name": "Inventārs",
+        "description": "Noliktavas un krājumu līmeņi, kas tiek atjaunināti ar katru kvīti, izņemšanu un pārsūtīšanu."
+      },
+      "purchasing": {
+        "name": "Iegāde",
+        "description": "Iegādājieties pasūtījumus ar apstiprinājumu un preču kvīti noliktavā."
+      },
+      "sales_crm": {
+        "name": "Pārdošana un CRM",
+        "description": "Potenciālie klienti no pirmā kontakta līdz won, un pārdošanas pasūtījumi caur izpildi."
+      },
+      "manufacturing": {
+        "name": "Ražošana",
+        "description": "Materiālu saraksti un darba uzdevumi, kas patērē komponentus un ražo krājumus."
+      },
+      "hr_payroll": {
+        "name": "Personāldaļa un algas",
+        "description": "Darbinieku ieraksti, atvaļinājuma pieprasījumi un ikmēneša algu aprēķina darbi."
+      },
+      "pos": {
+        "name": "Mazumtirdzniecība (POS)",
+        "description": "Kase, maiņas ar dienas beigu atskaitēm, preču atgriešana un noliktavas un kases uzstādīšana."
+      },
+      "ecommerce": {
+        "name": "E-komercija",
+        "description": "Savienojiet tirgus vietas, lai piesaistītu pasūtījumus un palielinātu akciju līmeni."
+      },
+      "bi_analytics": {
+        "name": "Advanced BI",
+        "description": "Veidojiet savas atskaites un informācijas paneļus no tiem pašiem datiem, ko izmanto pārējā lietotne."
+      }
+    }
+  },
+  "assistant": {
+    "title": "Mākslīgā intelekta asistents",
+    "intro": "Lūdziet jebko, ko citādi meklētu vai pārlūkotu. Es varu rādīt ierakstus kā tabulas, zīmēt diagrammas un sagatavot izmaiņas, ko jūs apstiprināt. Es varu darīt tieši to, kas jums ir atļauts.",
+    "newChat": "Jauna saruna",
+    "noConversations": "Vēl nav sarunu.",
+    "delete": "Dzēst sarunu",
+    "confirmDelete": "Noklikšķiniet vēlreiz, lai dzēstu",
+    "placeholder": "Uzdodiet jautājumu vai aprakstiet, ko vēlaties izdarīt...",
+    "send": "Sūtīt",
+    "thinking": "Strādāju pie tā...",
+    "sources": "Avoti:",
+    "footnote": "Nekas netiek mainīts, kamēr tu to neapstiprini. Viss, ko tu apstiprini, tiek ierakstīts audita žurnālā.",
+    "errors": {
+      "send": "Kaut kas nogāja greizi, un jūsu ziņa netika atbildēta. Lūdzu, mēģiniet vēlreiz.",
+      "resolve": "To nevarēja pabeigt. Lūdzu, mēģiniet vēlreiz."
+    },
+    "values": {
+      "yes": "Jā",
+      "no": "Nē",
+      "items": "Nav vienumu | {count} preces | {count} preces",
+      "count": "Grāfs"
+    },
+    "series": {
+      "monthly_revenue": "Mēneša ieņēmumi",
+      "revenue_by_customer": "Ieņēmumi pa klientiem",
+      "spend_by_vendor": "Izdevumi pēc piegādātāja"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Gaidu tavu apstiprinājumu",
+        "executed": "Gatavs",
+        "failed": "Apstiprināts, bet to nevarēja īstenot",
+        "rejected": "Noraidīts"
+      },
+      "approve": "Apstiprini",
+      "reject": "Noraidīt",
+      "nothingYet": "Vēl nekas nav mainīts.",
+      "noPermission": "Tev nav atļaujas to apstiprināt. Tas, kam ir, var to apstiprināt.",
+      "failedBecause": "Nekas netika mainīts. Iemesls:",
+      "doneBy": "Veica {user}.",
+      "seeAudit": "Skatiet to audita žurnālā"
+    },
+    "examples": {
+      "overdue": "Kuri klientu rēķini ir nokavēti?",
+      "cash": "Kāda ir mūsu skaidra nauda un bankas konta atlikums?",
+      "topCustomers": "Parādiet mūsu galvenos klientus pēc rēķinu summas diagrammā",
+      "accounts": "Cik daudz kontu mums ir katrā tipā? Uzzīmē diagrammu",
+      "newItem": "Pievienot katalogam jaunu preci",
+      "newInvoice": "Izveido rēķinu klientam",
+      "lowStock": "Kuras preces ir izsīkušas?",
+      "leave": "Parādi, ka atvaļinājuma pieprasījumi gaida lēmumu"
+    },
+    "progress": {
+      "describe": "Pārbaudu, kā ir strukturēti {resource}",
+      "query": "Meklējot informāciju {resource}",
+      "record": "Ieraksta atvēršana {resource}",
+      "summarize": "Kopsavilkums: {resource}",
+      "propose": "Priekšlikuma sagatavošana: {action}",
+      "metric": "Aprēķins {name}",
+      "series": "Diagrammas veidošana: {name}",
+      "reading": "Rezultātu lasīšana"
+    }
+  }
+}

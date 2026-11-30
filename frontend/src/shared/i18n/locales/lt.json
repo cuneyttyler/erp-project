@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Prietaisų skydelis",
+    "plugins": "Papildiniai",
+    "settings": "Aplinka",
+    "entities": "Subjektai",
+    "accounts": "Sąskaitų planas",
+    "journalEntries": "Dienoraščio įrašai",
+    "trialBalance": "Bandomasis balansas",
+    "parties": "Klientai/Tiekėjai",
+    "invoices": "Sąskaitos faktūros",
+    "bills": "Sąskaitos",
+    "aging": "Senėjimas",
+    "items": "Prekių katalogas",
+    "warehouses": "Sandėliai",
+    "stockLevels": "Atsargų lygiai",
+    "purchaseOrders": "Pirkimo užsakymai",
+    "leads": "Potencialūs klientai",
+    "salesOrders": "Pardavimų užsakymai",
+    "boms": "Medžiagų sąrašai",
+    "workOrders": "Darbo užsakymai",
+    "employees": "Darbuotojai",
+    "leaveRequests": "Atostogų prašymai",
+    "payrollRuns": "Darbo užmokesčio bėgimai",
+    "posCheckout": "Išsiregistravimas",
+    "posShifts": "Pamainos",
+    "posSetup": "Sandėlio/kasos įrengimas",
+    "ecommerceAccounts": "Prekyvietės ryšiai",
+    "ecommerceOrders": "Prekyvietės užsakymai",
+    "biReports": "Ataskaitos",
+    "biDashboards": "Valdymo skydeliai",
+    "groups": {
+      "finance": "Finansai",
+      "inventory": "Inventorius ir pirkimai",
+      "sales": "Pardavimai ir CRM",
+      "manufacturing": "Gamyba",
+      "hr": "Žmogiškieji ištekliai ir atlyginimai",
+      "pos": "Mažmeninė prekyba (POS)",
+      "ecommerce": "Elektroninė prekyba",
+      "bi": "Advanced BI"
+    },
+    "assistant": "DI asistentas",
+    "auditLog": "Audito žurnalas",
+    "users": "Naudotojai ir vaidmenys"
+  },
+  "dashboard": {
+    "welcome": "Sveiki atvykę, {name}",
+    "refresh": "Atnaujinimas",
+    "customize": "Pritaikyk",
+    "emptyTitle": "Jūsų prietaisų skydelyje nėra valdiklių",
+    "emptyBody": "Pasirinkite, ką norite matyti prisijungę.",
+    "addWidgets": "Pridėti valdiklius"
+  },
+  "header": {
+    "newEntity": "Pridėti įmonę",
+    "entityCode": "Kodas (pvz., B)",
+    "entityName": "Įmonės pavadinimas"
+  },
+  "common": {
+    "create": "Sukurti",
+    "close": "Uždaryti",
+    "noData": "Nėra duomenų.",
+    "label": "Leidykla",
+    "value": "Vertė",
+    "noRecords": "Jokių įrašų.",
+    "save": "Išsaugoti",
+    "no": "Ne",
+    "yes": "Taip",
+    "delete": "Ištrinti",
+    "balance": "Balansas",
+    "dueDate": "Gimdymo data",
+    "lineDescription": "Linijos aprašymas",
+    "selectVendor": "Pasirinkite tiekėją",
+    "createDraft": "Sukurti juodraštį",
+    "addLine": "+ Pridėti eilutę",
+    "unitPrice": "Vieneto kaina",
+    "vendor": "Tiekėjas",
+    "description": "Aprašymas",
+    "send": "Siųsti",
+    "quantity": "Kiekis",
+    "total": "Iš viso",
+    "status": "Statusas",
+    "selectCustomer": "Pasirinkite klientą",
+    "customer": "Klientas",
+    "accountName": "Paskyros vardas",
+    "code": "Kodas",
+    "type": "Tipas",
+    "currency": "Valiuta",
+    "active": "Aktyvus",
+    "add": "Pridėti",
+    "unit": "Padalinys",
+    "sku": "SKU",
+    "name": "Vardas, pavadinimas",
+    "selectAccount": "Pasirinkite paskyrą",
+    "credit": "Kreditas",
+    "date": "Data",
+    "debit": "Debetas",
+    "email": "El paštas",
+    "loading": "Kraunama...",
+    "select": "Select",
+    "platform": "Platforma",
+    "company": "Įmonė",
+    "warehouse": "Sandėlis",
+    "item": "Daiktas",
+    "createdAt": "Sukurta",
+    "error": "Klaida",
+    "selectEmployee": "Pasirinkite darbuotoją",
+    "start": "Startas",
+    "employee": "Darbuotojas",
+    "approve": "Patvirtinti",
+    "reject": "Atmesti",
+    "end": "Pabaiga",
+    "days": "Dienos",
+    "selectWarehouse": "Pasirinkite sandėlį",
+    "selectItem": "Pasirinkite daiktą",
+    "store": "Parduotuvė",
+    "till": "Till",
+    "selectTill": "Pasirinkite kasą",
+    "ordered": "Užsakyta",
+    "remaining": "Likę",
+    "confirm": "Patvirtinkite",
+    "edit": "Redagavimas",
+    "addNew": "Pridėti naują",
+    "cancel": "Atšaukti",
+    "amount": "Suma"
+  },
+  "login": {
+    "invalid": "Neteisingas vartotojo vardas/el. paštas ar slaptažodis.",
+    "username": "Vartotojo vardas arba el. paštas",
+    "submit": "Prisijungti, prisijunk",
+    "password": "Slaptažodis",
+    "forgotLink": "Pamiršote slaptažodį?",
+    "forgotTitle": "Atstatyk slaptažodį",
+    "forgotSubtitle": "Įveskite savo vartotojo vardą arba el. pašto adresą ir mes atsiųsime jums slaptažodžio atstatymo nuorodą.",
+    "forgotSubmit": "Siųsti atstatymo nuorodą",
+    "forgotSent": "Jei aktyvi paskyra su el. paštu sutampa, siunčiama slaptažodžio atstatymo nuoroda.",
+    "backToLogin": "Grįžti į prisijungimą",
+    "resetTitle": "Nustatykite naują slaptažodį",
+    "resetNewPassword": "Naujas slaptažodis",
+    "resetConfirmPassword": "Naujo slaptažodžio patvirtinimas",
+    "resetSubmit": "Atnaujinti slaptažodį",
+    "resetMismatch": "Slaptažodžiai nesutampa.",
+    "resetTooShort": "Slaptažodis turi būti bent 6 simbolių.",
+    "resetSuccess": "Jūsų slaptažodis atnaujintas. Dabar galite prisijungti.",
+    "resetInvalid": "Ši atstatymo nuoroda yra neteisinga arba pasibaigusi."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Moduliai",
+      "assistant": "DI asistentas",
+      "control": "Kontrolė",
+      "plans": "Planai",
+      "roadmap": "Veiksmų planas",
+      "faq": "DUK",
+      "signIn": "Prisijungti, prisijunk",
+      "signUp": "Užsiregistruoti, užsiregistruok"
+    },
+    "hero": {
+      "eyebrow": "ERP mažoms ir vidutinėms įmonėms",
+      "title": "Valdyk visą įmonę iš vienos vietos ir tiesiog prašyk to, ko tau reikia.",
+      "body": "ERPIntel sujungia finansus, atsargas, pirkimus, pardavimus, gamybą, personalo valdymą ir mažmeninę prekybą į vieną sistemą. Visame procese integruotas DI asistentas: jis ieško informacijos, piešia diagramą ir paruošia darbą, kurį galėsite patvirtinti.",
+      "primary": "Pradėkite 1 mėnesio nemokamą bandomąjį laikotarpį",
+      "secondary": "Žr. planus",
+      "imageAlt": "ERPIntel prietaisų skydelis: pinigai, pajamos, gautinos ir mokėtinos sumos kaip skaičiai, pajamų ir išlaidų lentelė bei sąrašas punktų, kuriems reikia dėmesio.",
+      "imageNote": "Šio puslapio ekranuose rodomi pavyzdiniai duomenys."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "Papildiniai, kuriuos galite pridėti arba pašalinti"
+      },
+      {
+        "value": "130+",
+        "label": "veiksmus, kuriuos gali naudoti asistentas"
+      },
+      {
+        "value": "47",
+        "label": "Valdymo skydelio valdikliai pasirinkimui"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turkų ir anglų kalbomis, visur"
+      }
+    ],
+    "modules": {
+      "title": "Viskas, kuo veikia auganti įmonė",
+      "body": "Kiekviena sritis yra papildinys. Įdiekite tuos, kuriuos naudojate, pašalinkite tuos, kurių nenaudojate, ir pridėkite daugiau, kai įmonė auga. Visi jie dalinasi viena apskaitos knyga ir viena įrašų sistema.",
+      "items": {
+        "ledger": {
+          "title": "Bendrasis žurnalas",
+          "body": "Sąskaitų planas pagal Tekdüzen Hesap Planı, žurnalų įrašai, balanso patikrinimas ir kelių įmonių konsolidacija."
+        },
+        "receivables": {
+          "title": "Gautinos ir sumokėtinos sumos",
+          "body": "Klientai ir tiekėjai, sąskaitos faktūros ir sąskaitos, daliniai mokėjimai ir vėlavimų dienų apskaita."
+        },
+        "inventory": {
+          "title": "Inventorius",
+          "body": "Kelios sandėlės, atsargų lygiai, kurie seka kiekvieną gavimą, paėmimą ir perkėlimą, bei atsargų trūkumo įspėjimai."
+        },
+        "purchasing": {
+          "title": "Pirkimai",
+          "body": "Pirkimo užsakymai su patvirtinimo slenksčiu, prekių gavimas į atsargas, ir tiekėjo sąskaita, sukurta jums."
+        },
+        "sales": {
+          "title": "Pardavimai ir CRM",
+          "body": "Kontaktai nuo pirmo susisiekimo iki sėkmingo užbaigimo, ir pardavimų užsakymai nuo patvirtinimo iki siuntimo."
+        },
+        "manufacturing": {
+          "title": "Gamyba",
+          "body": "Medžiagų sąrašai ir darbo užsakymai, kurie sunaudoja komponentus ir paruoštus produktus sandėliuoja."
+        },
+        "hr": {
+          "title": "Žmogiškieji ištekliai ir atlyginimai",
+          "body": "Darbuotojų įrašai, atostogų prašymai ir mėnesinis darbo užmokestis su SGK įmokomis, pajamų mokesčiu ir antspaudo mokesčiu."
+        },
+        "pos": {
+          "title": "Mažmeninė prekyba (POS)",
+          "body": "Atsiskaitymas su padalintais mokėjimais, pamainomis ir dienos pabaigos ataskaitomis, grąžinimais ir pardavimu per prarastą ryšį."
+        },
+        "ecommerce": {
+          "title": "Elektroninė prekyba",
+          "body": "Prijunkite prekyvietę, kad užsakymai būtų pateikti kaip pardavimo užsakymai ir išsiųstumėte prekių lygį."
+        },
+        "bi": {
+          "title": "Ataskaitos ir verslo analizė",
+          "body": "Kurkite savo diagramas ir informacines lenteles iš tų pačių skaičių, kuriuos naudoja likusi sistema."
+        },
+        "companies": {
+          "title": "Įmonės",
+          "body": "Valdykite kelis juridinius asmenis po viena sąskaita, kiekvienas su savo buhalterija, ir perjunkite tarp jų vienu paspaudimu."
+        },
+        "catalog": {
+          "title": "Prekių katalogas",
+          "body": "Vienas sąrašas produktų ir paslaugų, kurias perkate, sandėliuojate, gaminate ir parduodate, dalijatės visose kitose srityse."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "DI asistentas",
+      "title": "Prašyk, o ne spustelėk",
+      "body": "Asistentas gali atlikti tai, ką galite padaryti ekranuose, aprašyta paprasta kalba, turkų arba anglų kalbomis.",
+      "points": [
+        {
+          "title": "Atsakymus, kuriuos galite patikrinti",
+          "body": "Skaičiai paimti iš jūsų įrašų ir pateikiami lentelėje arba diagramoje šalia atsakymo, su nuoroda į ekraną, iš kurio jie atėjo."
+        },
+        {
+          "title": "Darbas, paruoštas tau",
+          "body": "Paprašykite sukurti sąskaitą, patvirtinti leidimą ar pataisyti įrašą. Jis paruošia pakeitimą ir tiksliai parodo, ką darys."
+        },
+        {
+          "title": "Be tavęs niekas nevyksta",
+          "body": "Kiekvienas pakeitimas laukia jūsų patvirtinimo. Tada jis veikia jūsų vardu ir jūsų teisėmis, ir pasirodo audito žurnale."
+        }
+      ],
+      "examplesTitle": "Klausimai, kurių žmonės klausia",
+      "examples": [
+        "Kurios klientų sąskaitos yra pavėluotos?",
+        "Rodykite šių metų pajamas pagal mėnesius kaip grafiką",
+        "Sukurkite sąskaitą Anadolu Yapı už 12 padėklų",
+        "Kurie produktai baigsis šią savaitę?"
+      ],
+      "imageAlt": "Pokalbis su asistentu: klausimas apie vėluojančias sąskaitas, į kurį atsakomas lentelė, pajamų lentelė ir siūloma sąskaita, laukianti patvirtinimo."
+    },
+    "control": {
+      "eyebrow": "Kontrolė",
+      "title": "Jūs nusprendžiate, kas ką gali padaryti, ir matote, kas buvo padaryta",
+      "permissions": {
+        "title": "Leidimai, kurie atitinka jūsų darbo būdą",
+        "body": "Kiekvienas veiksmas sistemoje – nuo ataskaitos peržiūros iki dienoraščio įrašo paskelbimo – gali būti suteiktas arba sulaikytas. Veiksmus suskirstykite į leidimus, leidimus į vaidmenis ir suteikite vaidmenis žmonėms. Asistentas laikosi tų pačių taisyklių."
+      },
+      "audit": {
+        "title": "Pilnas audito žurnalas su atšaukimu",
+        "body": "Kiekvienas pakeitimas fiksuojamas: kas jį padarė, kada, ranka ar per asistentą, ir kaip įrašas atrodė prieš ir po. Klaidos gali būti atšauktos iš žurnalo, o atšaukimas taip pat įrašomas.",
+        "imageAlt": "Audito žurnalas: veiksmų sąrašas su asmeniu, kanalu (rankiniu ar dirbtinio intelekto asistentu), įrašu ir mygtukas \"Atšaukti\"."
+      },
+      "plugins": {
+        "title": "Tik tuos ekranus, kurių reikia",
+        "body": "Pridėjus arba pašalinus įskiepį, jo puslapiai, valdymo skydelio valdikliai ir asistentų galimybės pasirodo arba dingsta kartu. Jūsų duomenys lieka vietoje bet kuriuo atveju.",
+        "imageAlt": "Papildinių puslapis: kortelė kiekvienam papildiniui su jo puslapiais ir mygtuku Pridėti arba Pašalinti."
+      }
+    },
+    "safety": {
+      "title": "Kaip prašymas asistentui tampa pokyčiu",
+      "steps": [
+        {
+          "title": "Tu klausi",
+          "body": "Savo žodžiais, kalba, kuria dirbate."
+        },
+        {
+          "title": "Patikrina",
+          "body": "Jis suranda tikrus įrašus ir patvirtina pakeitimą pagal tas pačias taisykles kaip ir ekranai."
+        },
+        {
+          "title": "Jūs patvirtinate",
+          "body": "Jūs matote veiksmą, įrašą ir kiekvieną reikšmę, kuri pasikeis, ir pasirenkate Patvirtinti arba Atmesti."
+        },
+        {
+          "title": "Tai užfiksuota oficialiai",
+          "body": "Pakeitimas atliekamas jūsų vardu, registruojamas ir gali būti atšauktas."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Planai ir įtraukti papildiniai",
+      "title": "Skaidrūs planai su įtrauktais papildiniais",
+      "body": "Kiekvienas planas apima pagrindinę apskaitą, Turkijos GðB atitiktį, bazinį AI asistentą ir 1 dienos duomenų importą. Pradėkite nuo 1 mėnesio nemokamo bandomojo laikotarpio.",
+      "perUser": "per mėnesį (+ PVM) • 1 mėnesio nemokamas bandomasis laikotarpis",
+      "indicative": "TRY skaičiai iliustruoja: 1 USD = 38.00 TRY; metinis išankstinis grąžinimas suteikia 12 mėnesių už 10 mėnesių.",
+      "addOn": "Reikia papildomo modulio (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Pridėkite jį už fiksuotą mokestį vienam vartotojui.",
+      "popular": "Populiariausi",
+      "cta": "Pradėkite 1 mėnesio nemokamą bandomąjį laikotarpį",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Pradžia: Micro Workshop",
+          "audience": "1–5 naudotojai • CNC, lazeriai ir dirbtuvės",
+          "price": "$250 per mėnesį",
+          "features": [
+            "Pagrindiniai finansai ir turkiškas GİB paketas",
+            "Bazinis DI asistentas",
+            "1 Pasirinktas papildinys (inventorizacijai ar darbo užsakymams)",
+            "1 dienos duomenų importas"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "1 kategorija: KOBİ / Darbo birža",
+          "audience": "5–15 vartotojų • Užsakymų pagrindu vykdoma gamyba",
+          "price": "$490 per mėnesį",
+          "features": [
+            "Viskas Starter programoje",
+            "Įtraukta: gamyba (medžiagų sąrašas ir metalo laužo savikaina)",
+            "Įtraukta: Pirkimas / Pirkimas",
+            "Įtraukta: Pagrindinis WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "2 kategorija: OSB vidutinio dydžio",
+          "audience": "15–40 vartotojų • Serijinės gamyklos",
+          "price": "$1,250 per mėnesį",
+          "features": [
+            "Viskas 1 kategorijoje",
+            "Įtraukta: daugialinis MRP ir pilnas brūkšninis kodas WMS",
+            "Įtraukta: Pardavimai ir CRM + Žmogiškieji ištekliai ir atlyginimų apskaita (SGK)",
+            "Įtraukta: 2 500 mėnesinių AI veiksmo kreditų",
+            "KOSGEB Skaitmeninės transformacijos programos tinkamas"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "3 kategorija: Enterprise",
+          "audience": "40+ naudotojai • Daugiagamyklų ir sklypų sekimas",
+          "price": "$2,600 per mėnesį",
+          "features": [
+            "Visi įtraukti papildiniai (projektai ir pažangi BI)",
+            "Įtraukta: Neriboti dirbtinio intelekto agentai",
+            "Įtraukta: Lot/Galiojimo laikas ir daugiaelektrinė sinchronizacija",
+            "Individuali EDI/API ir vietinė GPU parinktis"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Veiksmų planas",
+      "title": "Kas čia šiandien ir kas laukia toliau",
+      "body": "Verčiau pasakysime tiesiai, nei vėliau sužinosite.",
+      "today": {
+        "title": "Prieinama šiandien",
+        "items": [
+          "Bendroji apskaita, gautinos ir mokėtinos sumos, daugiaįmonė",
+          "Atsargos, pirkimai, pardavimai ir CRM, gamyba",
+          "Žmogiškieji ištekliai ir atlyginimų apskaita, mažmeninės prekybos POS, rinkos sinchronizavimas",
+          "DI asistentas su lentelėmis, diagramomis ir patvirtinimais",
+          "Vaidmenys ir leidimai, audito žurnalas su atšaukimu",
+          "Konfigūruojamas prietaisų skydelis ir papildiniai"
+        ]
+      },
+      "next": {
+        "title": "Toliau",
+        "items": [
+          "Turkijos e-dokumentai: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge ir KDV deklaracijos",
+          "Migracija iš Logo ir Mikro",
+          "Suplanuoti DI agentai, kurie veikia savarankiškai",
+          "Projektų valdymas",
+          "Vienas prisijungimas"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Klausimai, kuriuos žmonės užduoda pirmiausia",
+      "items": [
+        {
+          "q": "Ar DI gali pats pakeisti mano duomenis?",
+          "a": "Ne. Jis gali perskaityti tai, ką leidžiama skaityti, ir paruošti pakeitimus, kuriuos galite atlikti, bet kiekvienas pakeitimas laukia asmens patvirtinimo. Patvirtinti pakeitimai vykdomi to asmens vardu ir įrašomi į audito žurnalą."
+        },
+        {
+          "q": "Ar dirbtinis intelektas sudaro skaičius?",
+          "a": "Skaičius ir diagramas sistema apskaičiuoja pagal jūsų įrašus, o ne rašo dirbtinis intelektas, ir kiekvienas atsakymas rodo lentelę ar diagramą, pagal kurią jis paremtas. Vis tiek turėtumėte jį laikyti asistentu: prieš imdamiesi veiksmų, patikrinkite lentelę šalia atsakymo."
+        },
+        {
+          "q": "Ar turiu naudoti kiekvieną modulį?",
+          "a": "Ne. Kiekviena sritis yra papildinys. Pradėkite nuo finansų ir pridėkite inventorių, pardavimus ar atlyginimus, kai jų reikia. Pašalinus papildinį, jo ekranai paslepiami neištrinant jokių duomenų."
+        },
+        {
+          "q": "Ar ji paruošta Turkijos e-Fatura ir e-Defter?",
+          "a": "Dar ne. Apskaita atitinka Tekdüzen Hesap Planı, o darbo užmokestis – Turkijos taisykles, tačiau tiesioginis elektroninių dokumentų pateikimas GİB vis dar vykdomas. Tai pirmasis žingsnis kelyje."
+        },
+        {
+          "q": "Ar galiu ištaisyti klaidą?",
+          "a": "Dažniausiai taip. Įrašų kūrimą, redagavimą ir ištrynimą galima atšaukti iš audito žurnalo, kaip ir tokius veiksmus kaip sąskaitos išsiuntimas ar užklausos patvirtinimas. Veiksmai, kurie perkelia atsargas ar pinigus, pavyzdžiui, prekių gavimas ar POS pardavimas, yra taisomi deklaracija arba pataisymo įrašu."
+        },
+        {
+          "q": "Kas ką mato?",
+          "a": "Jūs sprendžiate žingsnis po veiksmo. Asmuo, neturintis leidimo peržiūrėti sąskaitas, negali jų matyti ekranuose, prietaisų skydelyje, audito žurnale ar per asistentą."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Pamatyk jį su savo kompanija",
+      "body": "Prisijunkite, kad susipažintumėte su sistema.",
+      "primary": "Prisijungti, prisijunk"
+    },
+    "footer": {
+      "tagline": "Viena sistema visai įmonei, su integruotu asistentu.",
+      "rights": "Visos teisės saugomos."
+    },
+    "signup": {
+      "title": "Sukurkite savo 1 mėnesio nemokamą bandomąją paskyrą",
+      "subtitle": "Visi papildiniai atrakinti 30 dienų. Kreditinės kortelės nereikia.",
+      "companyName": "Įmonės pavadinimas",
+      "username": "Vartotojo vardas",
+      "email": "El paštas",
+      "password": "Slaptažodis (min 6 simboliai)",
+      "plan": "Pasirinktas planas",
+      "submit": "Sukurti paskyrą ir pradėti",
+      "submitting": "Ruošiate savo izoliuotą darbo vietą (15–30 metų)...",
+      "error": "Nepavyko sukurti paskyros.",
+      "passwordConfirm": "Patvirtinti slaptažodį",
+      "passwordMismatch": "Slaptažodžiai nesutampa.",
+      "createdTitle": "Jūsų paskyra sukurta!",
+      "emailSentNotice": "Patvirtinimo el. laiškas išsiųstas adresu {email}.",
+      "linkNotice": "Galite paspausti žemiau esančią patvirtinimo nuorodą, kad patvirtintumėte savo el. paštą.",
+      "confirmationLinkLabel": "Patvirtinimo nuoroda:",
+      "continueSetup": "Tęskite →"
+    },
+    "migration": {
+      "eyebrow": "1 dienos duomenų importas",
+      "title": "Lengvai atsisiųskite savo duomenis iš esamos programinės įrangos",
+      "body": "Importuokite klientus, tiekėjus, prekių katalogus ir sąskaitų planus iš Logo, Netsis, Mikro, SAP Business One ar Excel/CSV per kelias minutes – be mėnesių konsultacijų.",
+      "sources": [
+        "Logotipas (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Bėgimas / Šuolis / Skrydis)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Įkelkite arba įklijuokite savo sąrašą",
+          "body": "Eksportuokite Excel, CSV arba JSON tiesiogiai iš savo dabartinės ERP ar skaičiuoklės."
+        },
+        {
+          "title": "2. Automatinis laukų žemėlapių sudarymas",
+          "body": "ERPIntel automatiškai atpažįsta Logo, Netsis, Mikro ir SAP B1 stulpelius bei tikrina mokesčių ID, SKU ir vienetus."
+        },
+        {
+          "title": "3. Gyventi per vieną dieną",
+          "body": "Jūsų istoriniai klientai, tiekėjai, produktai ir sąskaitos importuojami švariai, kad jūsų komanda pradėtų dirbti tą pačią dieną."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "{current} žingsnis iš {total}",
+    "nextStep": "Kitas žingsnis",
+    "back": "Atgal",
+    "finishSetup": "Finišo paruošimas ir paleidimas",
+    "errorSaving": "Nepavyko išsaugoti įvedimo nustatymų.",
+    "step1": {
+      "eyebrow": "Pradinis nustatymas • Papildinių pasirinkimas",
+      "title": "Kokius papildinius turėtume aktyvuoti jūsų verslui?",
+      "description": "Pagrindinė apskaita, Turkijos GðB atitiktis ir AI asistentas visada įtraukti. Pasirinkite žemiau nurodytus modulius ir spustelėkite rodyklę, kad tęstumėte.",
+      "inputPlaceholder": "Ieškokite arba filtruokite įskiepius (pvz., gamyba, atsargos, žmogiškieji ištekliai)..."
+    },
+    "step2": {
+      "eyebrow": "Pradinis nustatymas • Duomenų importas",
+      "title": "Importuokite duomenis iš savo esamos programinės įrangos",
+      "description": "Įklijuokite eilutes arba įkelkite eksportą iš Logo, Netsis, Mikro, SAP Business One ar Excel/CSV. Taip pat galite praleisti ir importuoti vėliau."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventorius ir WMS",
+        "desc": "Daugiasandėlio atsargos, brūkšniniai kodai ir persikraustymai"
+      },
+      "purchasing": {
+        "title": "Pirkimas",
+        "desc": "Tiekėjai, pirkimo užsakymai ir patvirtinimai"
+      },
+      "sales_crm": {
+        "title": "Pardavimai ir CRM",
+        "desc": "Potencialūs klientai, pasiūlymai ir pardavimų užsakymai"
+      },
+      "manufacturing": {
+        "title": "Gamyba (MRP)",
+        "desc": "Medžiagų sąrašai, darbų užsakymai ir metalo laužas"
+      },
+      "hr_payroll": {
+        "title": "Žmogiškieji ištekliai ir atlyginimai",
+        "desc": "Darbuotojai, atostogų prašymai ir SGK atlyginimai"
+      },
+      "pos": {
+        "title": "POS / Mažmeninė prekyba",
+        "desc": "Atsiskaitymas, pamainos ir atsparumas neprisijungus"
+      },
+      "ecommerce": {
+        "title": "Elektroninė prekyba",
+        "desc": "Prekyvietės ir parduotuvės užsakymų sinchronizavimas"
+      },
+      "bi_analytics": {
+        "title": "Pažangi BI ir analizė",
+        "desc": "Individualios ataskaitos, prietaisų skydeliai ir prognozės"
+      }
+    },
+    "trialBanner": "1 mėnesio nemokamas bandomasis laikotarpis • visi papildiniai atrakinti",
+    "trialHeaderBadge": "Teismas (Baigiasi: {date})"
+  },
+  "settings": {
+    "title": "Aplinka",
+    "subtitle": "Valdykite savo profilio informaciją, slaptažodį ir įmonės duomenų importą.",
+    "tabs": {
+      "profile": "Profilio informacija",
+      "billing": "Prenumerata ir mokėjimai",
+      "dataImport": "Duomenų importas"
+    },
+    "profile": {
+      "heading": "Profilio informacija",
+      "subheading": "Atnaujinkite savo vardą, el. pašto adresą ir sąsajos kalbą.",
+      "username": "Vartotojo vardas",
+      "email": "El paštas",
+      "firstName": "Vardas",
+      "lastName": "Pavardė",
+      "language": "Pageidaujama kalba",
+      "trialUntil": "Bandomasis laikotarpis iki {date}",
+      "saveBtn": "Išsaugoti profilį",
+      "saved": "Profilis atnaujintas.",
+      "saveError": "Nepavyko atnaujinti profilio."
+    },
+    "password": {
+      "heading": "Pakeisti slaptažodį",
+      "subheading": "Palikite tuščią, jei nenorite keisti slaptažodžio.",
+      "current": "Dabartinis slaptažodis",
+      "new": "Naujas slaptažodis",
+      "confirm": "Naujo slaptažodžio patvirtinimas",
+      "required": "Įveskite savo dabartinį ir naują slaptažodį.",
+      "mismatch": "Nauji slaptažodžiai nesutampa.",
+      "tooShort": "Naujas slaptažodis turi būti bent 6 simbolių.",
+      "saveBtn": "Atnaujinti slaptažodį",
+      "saved": "Slaptažodis atnaujintas.",
+      "saveError": "Nepavyko atnaujinti slaptažodžio."
+    },
+    "billing": {
+      "currentHeading": "Dabartinė prenumerata",
+      "activePlanLabel": "Aktyvusis planas",
+      "renewsOn": "Menstruacijos baigiasi: {date}",
+      "cancelBtn": "Atšaukti prenumeratą",
+      "cancelSuccess": "Prenumerata atšaukta.",
+      "checkoutHeading": "Pasirinkite planą ir mokėkite su irklu",
+      "checkoutSubheading": "Pasirinkite mėnesinį arba metinį apmokėjimą (20 % nuolaida metiniams planams).",
+      "monthly": "Mėnesinis",
+      "annualDiscount": "Metinis metinis (20% nuolaida)",
+      "perMonth": "/ mėnuo",
+      "perYear": "/ metai",
+      "paddleTitle": "Saugi irklų patikra",
+      "paddleDesc": "Kortelės, Apple Pay, Google Pay ir automatizuotos mokesčių sąskaitos saugiai tvarkomos Paddle.",
+      "totalLabel": "Iš viso",
+      "payBtn": "Mokėk su irklu ir aktyvuok",
+      "alreadyActiveBtn": "Dabartinis aktyvus planas",
+      "processing": "Apdorojama...",
+      "paymentSuccess": "Mokėjimas pavyko ir jūsų prenumerata dabar aktyvi.",
+      "paymentError": "Mokėjimas nebuvo įvykdytas.",
+      "historyHeading": "Mokėjimų istorija",
+      "noHistory": "Kol kas mokėjimų neužfiksuota.",
+      "colDate": "Data",
+      "colPlan": "Planas",
+      "colAmount": "Suma",
+      "colCard": "Kortelė",
+      "colRef": "Nuoroda",
+      "colStatus": "Statusas"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Duomenų importas (Logotipas / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importuokite savo esamus ERP arba Excel/CSV įrašus (klientai/tiekėjai, prekės, sąskaitų planas) į ERPIntel per vieną dieną.",
+    "dataTypeLabel": "Duomenų tipas:",
+    "types": {
+      "auto": "Automatinis aptikimas",
+      "parties": "Klientai / Tiekėjai (Vakarėliai)",
+      "items": "Prekės / Produktai",
+      "accounts": "Sąskaitų planas"
+    },
+    "loadSample": "Išbandykite su Sample Data",
+    "pastePlaceholder": "Įklijuokite CSV, kabliataškiais atskirtas, skirtukų atskirtas arba JSON eilutes čia (su stulpelių antraštėmis pirmoje eilutėje). \nPavyzdys: \nVardas, mokesčių ID, telefonas, el. paštas\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Archyvuoti / įklijuoti tekstą",
+      "database": "Tiesioginis duomenų bazės ryšys"
+    },
+    "db": {
+      "urlLabel": "Duomenų bazės prisijungimo URL (neprivaloma, jei žemiau nurodytas Host/User)",
+      "urlPlaceholder": "postgresql://user:password{'@'}]host:5432/erp_db",
+      "typeLabel": "Duomenų bazės tipas",
+      "hostLabel": "Vedėjas",
+      "portLabel": "Uostas",
+      "nameLabel": "Duomenų bazės pavadinimas",
+      "userLabel": "Vartotojo vardas",
+      "passwordLabel": "Slaptažodis",
+      "tableLabel": "Lentelės pavadinimas (pvz., LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Arba tik skaitymui skirta SELECT užklausa (pasirinktinai)",
+      "queryPlaceholder": "PASIRINKITE CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR IŠ LG_001_CLCARD",
+      "fetchImportBtn": "Prijungti ir importuoti visą duomenų bazę",
+      "wholeDbHint": "Visos lentelės prijungtoje duomenų bazėje (klientai, elementai, paskyros) bus automatiškai aptiktos ir importuotos.",
+      "missingTarget": "Prašome pateikti duomenų bazės URL arba hostingo ryšio duomenis."
+    },
+    "uploadFile": "2. Pasirinkite Excel / CSV / JSON failą iš savo kompiuterio",
+    "importBtn": "Importo duomenys",
+    "importing": "Importuojame...",
+    "successSummary": "{type} importas baigtas: {created} sukurtas, {updated} atnaujintas, {skipped} praleistas.",
+    "errors": {
+      "emptyInput": "Prašome įklijuoti duomenis arba pasirinkti failą importui.",
+      "failed": "Duomenų importas nepavyko."
+    },
+    "sourceQuestion": "1. Kokia programinė įranga šiuo metu yra jūsų įrašai?",
+    "loadSampleHint": "Užpildo paruoštą pavyzdinį eksportą pasirinktai programinei įrangai, kad galėtumėte išbandyti importavimą",
+    "orPasteHint": "— arba įklijuokite savo klientų/prekių sąrašą tiesiai į žemiau esantį laukelį —",
+    "expectedFieldsLabel": "Palaikomi laukai (stulpeliai):",
+    "fields": {
+      "partyName": "Įmonės / Partijos pavadinimas",
+      "partyType": "Tipas (Klientas / Tiekėjas)",
+      "taxId": "Mokesčių ID (VKN / TCKN)",
+      "phone": "Telefonas",
+      "email": "El paštas",
+      "sku": "SKU / Prekės kodas",
+      "itemName": "Daikto pavadinimas",
+      "unit": "Vienetas (pcs, kg...)",
+      "accountCode": "Sąskaitos kodas",
+      "accountName": "Paskyros pavadinimas",
+      "accountType": "Sąskaitos tipas"
+    }
+  },
+  "legal": {
+    "backHome": "Grįžimas namo",
+    "lastUpdated": "Paskutinį kartą atnaujinta: 2026 m. lapkričio 30 d.",
+    "footer": {
+      "product": "Produktas",
+      "legal": "Teisinė ir sąskaitų išrašymas",
+      "contact": "Kontaktai",
+      "privacy": "Privatumo politika ir KVKK",
+      "terms": "Naudojimo sąlygos",
+      "payment": "Mokėjimo ir atsiskaitymo sąlygos"
+    },
+    "privacy": {
+      "title": "Privatumo politika ir KVKK pranešimas",
+      "sections": [
+        {
+          "heading": "1. Duomenų izoliacija ir valdiklis",
+          "body": "ERPIntel (https://erpintel.net) izoliuoja kiekvieno kliento finansinius, atsargų, gamybos ir žmogiškųjų išteklių įrašus specialioje PostgreSQL schemoje (schema kiekvienam nuomininkui), laikantis Turkijos KVKK įstatymo Nr. 6698."
+        },
+        {
+          "heading": "2. Dirbtinis intelektas ir komercinės paslapties privatumas",
+          "body": "DI asistentas gerbia eilučių ir vaidmenų lygio leidimus ir reikalauja patvirtinimo dėl kintančių veiksmų. 3 kategorija Įmonių klientai gali diegti savo veiklą izoliuotame vieno nuomininko VPC arba vietiniame GPU serveryje, kad patentuoti BOM ir kainos niekada neišeina iš jų tinklo."
+        },
+        {
+          "heading": "3. Išlaikymas ir jūsų teisės",
+          "body": "Jūsų duomenys išlieka užšifruoti visos prenumeratos metu. Dėl prieigos, eksporto ar ištrynimo užklausų pagal KVKK 11 straipsnį kreipkitės į support{'@'}erpintel.net arba +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Naudojimo sąlygos",
+      "sections": [
+        {
+          "heading": "1. Paslaugų apimtis ir 30 dienų nemokamas bandomasis laikotarpis",
+          "body": "ERPIntel teikia debesų SaaS ir įmonių ERP paslaugas. Kiekviena naujai užregistruota darbo erdvė gauna 30 dienų nemokamą bandomąjį laikotarpį su visais atrakintais papildiniais."
+        },
+        {
+          "heading": "2. Paskyros saugumas ir atitiktis",
+          "body": "Klientai atsakingi už vartotojų pažymėjimų saugumą ir teisinių dokumentų tikslumą (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel palaiko nekintamą sistemos ir DI veiksmų audito žurnalą."
+        },
+        {
+          "heading": "3. Nuosavybė ir taikoma teisė",
+          "body": "ERPIntel išlaiko intelektinės nuosavybės teisę platformos programinėje įrangoje; jūs išlaikote 100 % nuosavybės teisę į visus verslo duomenis, kuriuos įkeliate ar importuojate. Šias sąlygas reglamentuoja Turkijos Respublikos įstatymai."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Mokėjimo, prenumeratos ir pinigų grąžinimo sąlygos",
+      "sections": [
+        {
+          "heading": "1. Kainodara, valiuta ir sąskaitų išrašymas",
+          "body": "ERPIntel planai yra pagrįsti JAV doleriais ir išrašomi Turkijos liromis (TRY) pagal TCMB pardavimo kainą sąskaitos išrašymo dieną (kainos neįtraukia PVM/KDV). Pradiniai (250 USD/mėn.) ir 1 kategorija (490 USD/mėn.) apima 0 TL savitarnos sistemą."
+        },
+        {
+          "heading": "2. Metinis išankstinis apmokėjimas ir papildomi papildiniai",
+          "body": "Metinis išankstinis apmokėjimas siūlo 12 mėnesių už 10 mėnesių kainą (16,7 % sutaupymas). Pasirenkami papildiniai (CRM, HR/SGK, POS, E-Commerce, Advanced BI) gali būti pridėti už fiksuotą mėnesinį mokestį vienam vartotojui."
+        },
+        {
+          "heading": "3. Atšaukimas ir grąžinimai",
+          "body": "Mėnesiniai planai gali būti atšaukti bet kada iki kito atsiskaitymo ciklo. Per 30 dienų nemokamą bandomąjį laikotarpį mokesčiai netaikomi. Pagalbinio įvedimo arba įmonės GPU diegimo mokesčiai yra sutarti iš anksto."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Contact & Live Demo",
+      "subtitle": "Kreipkitės tiesiogiai, jei turite klausimų apie ERPIntel, vienos dienos duomenų migraciją ar KOSGEB reikalavimus atitinkančius gamybos diegimus.",
+      "ownerLabel": "Kontaktai",
+      "phoneLabel": "Telefonas",
+      "emailLabel": "El paštas",
+      "form": {
+        "name": "Pilnas vardas",
+        "company": "Įmonės pavadinimas",
+        "phone": "Telefonas",
+        "email": "El paštas",
+        "message": "Jūsų žinutė / reikalavimai",
+        "submit": "Siųsti žinutę",
+        "sent": "Ačiū! Jūsų žinutė gauta ir netrukus su jumis susisieksime."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Patvirtinimo žetonas dingo.",
+      "invalid": "Patvirtinimo nuoroda yra neteisinga arba pasibaigusi.",
+      "successTitle": "El. paštas patvirtintas",
+      "successBody": "Jūsų {company} ({username}) paskyra yra patvirtinta. Jūsų 1 mėnesio nemokamas bandomasis laikotarpis yra aktyvus.",
+      "continueSetup": "Tęskite →",
+      "errorTitle": "Patvirtinimas nepavyko"
+    }
+  },
+  "table": {
+    "noViews": "Dar nėra išsaugotų peržiūrų.",
+    "updateView": "Atnaujinti dabartinį vaizdą",
+    "shared": "Vieša (dalijama)",
+    "newView": "+ Išsaugoti kaip naują vaizdą",
+    "viewName": "Peržiūrėti pavadinimą",
+    "filter": "Filtras...",
+    "columns": "Skiltys",
+    "views": "Pažiūros",
+    "sharedTag": "(dalijamasi)",
+    "personalTag": "(asmeninė patirtis)",
+    "allColumns": "Visos skiltys"
+  },
+  "plugins": {
+    "title": "Papildiniai",
+    "subtitle": "Kiekvienas puslapis kairiajame meniu yra iš papildinio. Pridėkite tuos, kuriuos naudoja jūsų įmonė, pašalinkite tuos, kurių ji nenaudoja, ir pasirinkite, kurie valdikliai bus rodomi jūsų prietaisų skydelyje.",
+    "system": "Sistema",
+    "tabs": {
+      "plugins": "Papildiniai",
+      "widgets": "Valdymo skydelio valdikliai"
+    },
+    "readOnly": "Tik administratorius gali pridėti arba pašalinti papildinius. Vis tiek galite susikurti savo valdymo skydelio valdiklius.",
+    "search": "Paieškos įskiepiai",
+    "filters": {
+      "all": "Visi",
+      "installed": "Įdiegta",
+      "available": "Neįdiegta"
+    },
+    "noMatches": "Nieko neatitinka jūsų paieškos.",
+    "sections": {
+      "core": "Branduolys",
+      "packages": "Paketai"
+    },
+    "status": {
+      "installed": "Įdiegta",
+      "notInstalled": "Neįdiegta",
+      "notLicensed": "Ne jūsų prenumeratoje"
+    },
+    "widgetCount": "Jokių prietaisų skydelio valdiklių | {count} prietaisų skydelio valdiklis | {count} prietaisų skydelio valdikliai",
+    "actions": {
+      "add": "Pridėti",
+      "remove": "Pašalinti"
+    },
+    "removeNote": "Pašalinus papildinį, jo puslapiai ir prietaisų skydelio valdikliai paslepiami visiems jūsų įmonės darbuotojams. Jokie duomenys neištrinami, o pridėjus juos atgal, viskas atkuriama taip, kaip buvo.",
+    "errors": {
+      "toggle": "Įskiepio pakeisti nebuvo įmanoma. Pabandyk dar kartą.",
+      "layout": "Jūsų prietaisų skydelio išdėstymo išsaugoti nepavyko. Pabandyk dar kartą."
+    },
+    "widgets": {
+      "intro": "Šie nustatymai yra tik jūsų. Vilkite, kad perrikikuotum, arba naudokite rodykles. Valdikliai siūlomi tik įdiegtiems papildiniams.",
+      "saving": "Gelbėti...",
+      "saved": "Visi pakeitimai išsaugoti",
+      "reset": "Atstatymas į numatytuosius nustatymus",
+      "viewPanel": "Peržiūrėti informacinį skydelį",
+      "onPanel": "Jūsų prietaisų skydelyje",
+      "panelEmpty": "Jūsų prietaisų skydelyje dar nieko nėra. Pridėkite valdiklius iš žemiau pateikto sąrašo.",
+      "size": "Valdiklio plotis",
+      "sizes": {
+        "sm": "Mažas: ketvirtadalis eilės",
+        "md": "Vidutinė: pusė eilės",
+        "lg": "Didelis: visa eilė"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Judėk aukštyn",
+      "moveDown": "Judėkite žemyn",
+      "remove": "Pašalinti iš prietaisų skydelio",
+      "available": "Galima pridėti",
+      "search": "Paieškos valdikliai",
+      "allAdded": "Kiekvienas valdiklis jau yra jūsų prietaisų skydelyje.",
+      "pluginRemoved": "Papildinys neįdiegtas"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Įmonės",
+        "description": "Valdykite juridinius asmenis, kurie savo apskaitą laiko jūsų sąskaita."
+      },
+      "general_ledger": {
+        "name": "Generolas Ledgeris",
+        "description": "Sąskaitų planas, dienoraščio įrašai ir teismo balansas."
+      },
+      "receivables_payables": {
+        "name": "Gautinos sumos ir mokėtinos sumos",
+        "description": "Klientai ir tiekėjai, pardavimo sąskaitos, tiekėjų sąskaitos, mokėjimai ir senėjimas."
+      },
+      "item_catalog": {
+        "name": "Prekių katalogas",
+        "description": "Produktai ir paslaugos, kurias perkate, sandėliuojate, gaminate ir parduodate."
+      },
+      "inventory": {
+        "name": "Inventorius",
+        "description": "Sandėliai ir atsargų lygiai, atnaujinami kiekvienu kvitu, paėmimu ir perdavimu."
+      },
+      "purchasing": {
+        "name": "Pirkimas",
+        "description": "Pirk užsakymus su patvirtinimu ir prekių priėmimu į sandėlį."
+      },
+      "sales_crm": {
+        "name": "Pardavimai ir CRM",
+        "description": "Veda nuo pirmojo kontakto iki laimėjimo, o pardavimų užsakymus – per vykdymą."
+      },
+      "manufacturing": {
+        "name": "Gamyba",
+        "description": "Medžiagų sąrašai ir darbo užsakymai, kurie sunaudoja komponentus ir gamina atsargas."
+      },
+      "hr_payroll": {
+        "name": "Žmogiškieji ištekliai ir atlyginimai",
+        "description": "Darbuotojų įrašai, atostogų prašymai ir mėnesiniai darbo užmokesčio patikrinimai."
+      },
+      "pos": {
+        "name": "Mažmeninė prekyba (POS)",
+        "description": "Atsiskaitymas, pamainos su dienos pabaigos ataskaitomis, grąžinimai ir parduotuvės bei kasos paruošimas."
+      },
+      "ecommerce": {
+        "name": "Elektroninė prekyba",
+        "description": "Sujunkite prekyvietes, kad pritrauktumėte pavedimus ir skatintumėte akcijų lygį."
+      },
+      "bi_analytics": {
+        "name": "Advanced BI",
+        "description": "Kurkite savo ataskaitas ir informacines lenteles iš tų pačių duomenų, kuriuos naudoja likusi programėlė."
+      }
+    }
+  },
+  "assistant": {
+    "title": "DI asistentas",
+    "intro": "Prašyk bet ko, ką kitaip ieškotum ar paspaustum. Galiu parodyti įrašus kaip lenteles, braižyti diagramas ir paruošti pakeitimus, kuriuos turi patvirtinti. Galiu daryti būtent tai, ką tau leidžiama.",
+    "newChat": "Naujas pokalbis",
+    "noConversations": "Kol kas jokių pokalbių.",
+    "delete": "Ištrinti pokalbį",
+    "confirmDelete": "Spustelėkite dar kartą, kad ištrintumėte",
+    "placeholder": "Užduokite klausimą arba apibūdinkite, ką norite padaryti...",
+    "send": "Siųsti",
+    "thinking": "Dirbu ties tuo...",
+    "sources": "Šaltiniai:",
+    "footnote": "Nieko nesikeičia, kol nepatvirtinate. Viskas, ką patvirtinate, įrašoma į audito žurnalą.",
+    "errors": {
+      "send": "Kažkas nutiko ne taip ir jūsų žinutė nebuvo atsakyta. Prašome bandyti dar kartą.",
+      "resolve": "Tai nebuvo įmanoma. Prašome bandyti dar kartą."
+    },
+    "values": {
+      "yes": "Taip",
+      "no": "Ne",
+      "items": "Nėra daiktų | {count} daiktas | {count} daiktų",
+      "count": "Grafas"
+    },
+    "series": {
+      "monthly_revenue": "Mėnesinės pajamos",
+      "revenue_by_customer": "Pajamos pagal klientus",
+      "spend_by_vendor": "Išlaidos pagal tiekėją"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Laukiu tavo pritarimo",
+        "executed": "Padaryta",
+        "failed": "Patvirtinta, bet nepavyko įgyvendinti",
+        "rejected": "Atmesta"
+      },
+      "approve": "Patvirtinti",
+      "reject": "Atmesti",
+      "nothingYet": "Kol kas niekas nepasikeitė.",
+      "noPermission": "Jūs neturite leidimo to patvirtinti. Tas, kas turi, gali patvirtinti.",
+      "failedBecause": "Nieko nebuvo pakeista. Priežastis:",
+      "doneBy": "Atliko {user}.",
+      "seeAudit": "Žr. tai audito žurnale"
+    },
+    "examples": {
+      "overdue": "Kurios klientų sąskaitos yra pavėluotos?",
+      "cash": "Koks yra mūsų grynieji pinigai ir banko likutis?",
+      "topCustomers": "Rodykite mūsų didžiausius klientus pagal sąskaitų faktūrų sumą diagramoje",
+      "accounts": "Kiek turime sąskaitų kiekvieno tipo? Nupiešk lentelę",
+      "newItem": "Pridėti naują daiktą į katalogą",
+      "newInvoice": "Sukurkite sąskaitą klientui",
+      "lowStock": "Kuriems daiktams trūksta atsargų?",
+      "leave": "Rodykite atostogų prašymus, laukiančius sprendimo"
+    },
+    "progress": {
+      "describe": "Tikrinant, kaip yra struktūruota {resource}",
+      "query": "Ieškau informacijos {resource}",
+      "record": "Plokštelės atidarymas {resource}",
+      "summarize": "Santrauka: {resource}",
+      "propose": "Pasiūlymo rengimas: {action}",
+      "metric": "Skaičiavimas {name}",
+      "series": "Diagramos sudarymas: {name}",
+      "reading": "Rezultatų skaitymas"
+    }
+  }
+}

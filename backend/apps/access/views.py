@@ -86,11 +86,34 @@ class UserViewSet(mixins.CreateModelMixin, mixins.UpdateModelMixin, mixins.ListM
         defaults.ensure_defaults()
         return super().list(request, *args, **kwargs)
 
+    def perform_create(self, serializer):
+        self._enforce_seat_limit(activating=serializer.validated_data.get("is_active", True))
+        serializer.save()
+
     def perform_update(self, serializer):
+        was_active = bool(serializer.instance.is_active)
+        will_be_active = bool(serializer.validated_data.get("is_active", was_active))
+        if not was_active and will_be_active:
+            self._enforce_seat_limit(activating=True)
         user = serializer.save()
         if user.id == self.request.user.id and not user.is_active:
             raise ValidationError({"is_active": "You can't deactivate your own account."})
         self._require_an_admin()
+
+    def _enforce_seat_limit(self, activating: bool) -> None:
+        if not activating:
+            return
+        tenant = getattr(self.request, "tenant", None)
+        if tenant is None or getattr(tenant, "is_in_trial", False):
+            return
+        from apps.core.billing import MAX_USERS_BY_TIER
+
+        tier = getattr(tenant, "subscription_tier", "starter") or "starter"
+        limit = MAX_USERS_BY_TIER.get(tier, 5)
+        if limit is not None and User.objects.filter(is_active=True).count() >= limit:
+            raise ValidationError(
+                {"detail": f"Your '{tier}' plan allows up to {limit} active users. Upgrade in Settings -> Subscription & Payments."}
+            )
 
     def _require_an_admin(self):
         # Checked after the save, inside the request's transaction (the

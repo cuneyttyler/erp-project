@@ -1,21 +1,21 @@
 <script setup lang="ts">
-import { computed, onMounted, reactive, watch } from 'vue'
+import { computed, onMounted, reactive, ref, watch } from 'vue'
+import { useI18n } from 'vue-i18n'
 
 import PageInsights from '@/core/dashboard/PageInsights.vue'
 import { useARAPStore } from '@/core/stores/arap'
+import AppModal from '@/shared/components/AppModal.vue'
 import DataTable, { type ColumnDef } from '@/shared/components/DataTable.vue'
 import { useEntityStore } from '@/shared/stores/entity'
-import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
-
-// REQ-CORE-AR-*/AP-*/REQ-CORE-ENT-001: unified customer/vendor master data,
-// scoped to the current entity.
 const arap = useARAPStore()
 const entity = useEntityStore()
 onMounted(() => arap.fetchParties())
 watch(() => entity.currentEntityId, () => arap.fetchParties())
 
+const showModal = ref(false)
+const editingId = ref<number | null>(null)
 const form = reactive({
   name: '',
   party_type: 'customer' as 'customer' | 'vendor' | 'both',
@@ -23,14 +23,43 @@ const form = reactive({
   email: '',
   phone: '',
 })
+const error = ref('')
 
-async function submit() {
-  if (!form.name.trim()) return
-  await arap.createParty({ ...form })
+function openCreate() {
+  editingId.value = null
   form.name = ''
+  form.party_type = 'customer'
   form.tax_id = ''
   form.email = ''
   form.phone = ''
+  error.value = ''
+  showModal.value = true
+}
+
+function openEdit(row: any) {
+  editingId.value = row.id
+  form.name = row.name ?? ''
+  form.party_type = row.party_type ?? 'customer'
+  form.tax_id = row.tax_id ?? ''
+  form.email = row.email ?? ''
+  form.phone = row.phone ?? ''
+  error.value = ''
+  showModal.value = true
+}
+
+async function submit() {
+  error.value = ''
+  if (!form.name.trim()) return
+  try {
+    if (editingId.value) {
+      await arap.updateParty(editingId.value, { ...form })
+    } else {
+      await arap.createParty({ ...form })
+    }
+    showModal.value = false
+  } catch (e: any) {
+    error.value = e?.response?.data?.detail ?? 'Kayıt başarısız.'
+  }
 }
 
 const columns = computed<ColumnDef[]>(() => [
@@ -48,6 +77,7 @@ const columns = computed<ColumnDef[]>(() => [
   },
   { key: 'tax_id', label: t('parties.taxId'), editable: true },
   { key: 'email', label: t('common.email'), editable: true },
+  { key: 'phone', label: 'Telefon', editable: true },
 ])
 
 async function onCellEdit({ row, column, value }: { row: any; column: string; value: any }) {
@@ -57,40 +87,59 @@ async function onCellEdit({ row, column, value }: { row: any; column: string; va
 
 <template>
   <section class="p-8">
-    <h1 class="text-xl font-semibold text-neutral-900 dark:text-neutral-100">{{ t('parties.title') }}</h1>
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <h1 class="text-xl font-semibold text-neutral-900 dark:text-neutral-100">{{ t('parties.title') }}</h1>
+      <button
+        type="button"
+        class="rounded-lg bg-blue-600 px-3.5 py-2 text-sm font-medium text-white hover:bg-blue-700"
+        @click="openCreate"
+      >
+        + {{ t('common.addNew') }}
+      </button>
+    </div>
+
     <PageInsights screen-key="parties" :widgets="['top_customers','top_vendors']" :follow="arap.parties" />
 
-    <form
-      class="mt-4 flex max-w-3xl flex-wrap items-end gap-2 rounded border border-neutral-200 p-4 dark:border-neutral-800"
-      @submit.prevent="submit"
-    >
-      <div>
-        <label class="mb-1 block text-xs text-neutral-500">{{ t('common.name') }}</label>
-        <input v-model="form.name" required class="rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-      </div>
-      <div>
-        <label class="mb-1 block text-xs text-neutral-500">{{ t('common.type') }}</label>
-        <select v-model="form.party_type" class="rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800">
-          <option value="customer">{{ t('common.customer') }}</option>
-          <option value="vendor">{{ t('common.vendor') }}</option>
-          <option value="both">{{ t('parties.both') }}</option>
-        </select>
-      </div>
-      <div>
-        <label class="mb-1 block text-xs text-neutral-500">{{ t('parties.taxId') }}</label>
-        <input v-model="form.tax_id" class="w-32 rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-      </div>
-      <div>
-        <label class="mb-1 block text-xs text-neutral-500">{{ t('common.email') }}</label>
-        <input v-model="form.email" type="email" class="rounded border border-neutral-300 px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-      </div>
-      <button type="submit" class="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">
-        {{ t('common.add') }}
-      </button>
-    </form>
-
     <div class="mt-6">
-      <DataTable screen-key="parties" :columns="columns" :rows="arap.parties" @cell-edit="onCellEdit" />
+      <DataTable screen-key="parties" :columns="columns" :rows="arap.parties" show-edit @cell-edit="onCellEdit" @edit-row="openEdit" />
     </div>
+
+    <AppModal v-if="showModal" :title="editingId ? t('common.edit') : t('common.addNew')" @close="showModal = false">
+      <form class="space-y-3" @submit.prevent="submit">
+        <div>
+          <label class="mb-1 block text-xs text-neutral-500">{{ t('common.name') }}</label>
+          <input v-model="form.name" required class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('common.type') }}</label>
+            <select v-model="form.party_type" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800">
+              <option value="customer">{{ t('common.customer') }}</option>
+              <option value="vendor">{{ t('common.vendor') }}</option>
+              <option value="both">{{ t('parties.both') }}</option>
+            </select>
+          </div>
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('parties.taxId') }}</label>
+            <input v-model="form.tax_id" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('common.email') }}</label>
+            <input v-model="form.email" type="email" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">Telefon</label>
+            <input v-model="form.phone" class="w-full rounded border border-neutral-300 px-2 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
+          </div>
+        </div>
+        <p v-if="error" class="text-sm text-red-600">{{ error }}</p>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" class="rounded border border-neutral-300 px-3 py-1.5 text-sm dark:border-neutral-700" @click="showModal = false">{{ t('common.cancel') }}</button>
+          <button type="submit" class="rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700">{{ t('common.save') }}</button>
+        </div>
+      </form>
+    </AppModal>
   </section>
 </template>

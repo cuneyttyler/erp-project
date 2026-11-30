@@ -1,0 +1,61 @@
+﻿CODE,DEFINITION_,TAXNR,TELNRS1,EMAILADDR,CARDTYPE
+120.01.001,Ankara Makine 01 Ltd. Şti.,1000000137,+90 212 301 11 00,info@logo001firma.com.tr,customer
+120.01.002,İzmir Otomotiv 02 A.Ş.,1000000274,+90 212 302 12 00,info@logo002firma.com.tr,customer
+320.01.003,Bursa Plastik 03 Sanayi Ticaret Ltd.,1000000411,+90 212 303 13 00,info@logo003firma.com.tr,vendor
+120.01.004,Kocaeli Tekstil 04 San. ve Tic. A.Ş.,1000000548,+90 212 304 14 00,info@logo004firma.com.tr,customer
+120.01.005,Sakarya Gıda 05 Ltd. Şti.,1000000685,+90 212 305 15 00,info@logo005firma.com.tr,customer
+320.01.006,Konya Kimya 06 A.Ş.,1000000822,+90 212 306 16 00,info@logo006firma.com.tr,vendor
+120.01.007,Gaziantep Elektrik 07 Sanayi Ticaret Ltd.,1000000959,+90 212 307 17 00,info@logo007firma.com.tr,customer
+120.01.008,Kayseri Lojistik 08 San. ve Tic. A.Ş.,1000001096,+90 212 308 18 00,info@logo008firma.com.tr,customer
+320.01.009,Adana Ambalaj 09 Ltd. Şti.,1000001233,+90 212 309 19 00,info@logo009firma.com.tr,vendor
+120.01.010,Antalya Mobilya 10 A.Ş.,1000001370,+90 212 310 20 00,info@logo010firma.com.tr,customer
+120.01.011,Mersin İnşaat 11 Sanayi Ticaret Ltd.,1000001507,+90 212 311 21 00,info@logo011firma.com.tr,customer
+320.01.012,Eskişehir Metal 12 San. ve Tic. A.Ş.,1000001644,+90 212 312 22 00,info@logo012firma.com.tr,vendor
+120.01.013,Tekirdağ Makine 13 Ltd. Şti.,1000001781,+90 212 313 23 00,info@logo013firma.com.tr,customer
+120.01.014,Denizli Otomotiv 14 A.Ş.,1000001918,+90 212 314 24 00,info@logo014firma.com.tr,customer
+320.01.015,İstanbul Plastik 15 Sanayi Ticaret Ltd.,1000002055,+90 212 315 25 00,yok,vendor
+120.01.016,Ankara Tekstil 16 San. ve Tic. A.Ş.,1000002192,+90 212 316 26 00,info@logo016firma.com.tr,customer
+120.01.017,İzmir Gıda 17 Ltd. Şti.,1000002329,+90 212 317 27 00,info@logo017firma.com.tr,customer
+320.01.018,Bursa Kimya 18 A.Ş.,1000002466,+90 212 318 28 00,info@logo018firma.com.tr,vendor
+120.01.019,Kocaeli Elektrik 19 Sanayi Ticaret Ltd.,1000002603,+90 212 319 29 00,info@logo019firma.com.tr,customer
+120.01.020,Sakarya Lojistik 20 San. ve Tic. A.Ş.,123-456-7890-EXTRA,+90 212 320 30 00,info@logo020firma.com.tr,customer
+320.01.021,Konya Ambalaj 21 Ltd. Şti.,1000002877,+90 212 321 31 00,info@logo021firma.com.tr,vendor
+120.01.022,Gaziantep Mobilya 22 A.Ş.,1000003014,+90 212 322 32 00,info@logo022firma.com.tr,customer
+120.01.023,Kayseri İnşaat 23 Sanayi Ticaret Ltd.,1000003151,+90 212 323 33 00,info@logo023firma.com.tr,customer
+320.01.024,Adana Metal 24 San. ve Tic. A.Ş.,1000003288,+90 212 324 34 00,info@logo024firma.com.tr,vendor
+120.01.025,Antalya Makine 25 Ltd. Şti.,1000003425,+90 212 325 35 00,info@logo025firma.com.tr,customer
+120.01.026,Mersin Otomotiv 26 A.Ş.,1000003562,+90 212 326 36 00,info@logo026firma.com.tr,customer
+320.01.027,Eskişehir Plastik 27 Sanayi Ticaret Ltd.,1000003699,+90 212 327 37 00,info@logo027firma.com.tr,vendor
+120.01.028,Tekirdağ Tekstil 28 San. ve Tic. A.Ş.,1000003836,+90 212 328 38 00,info@logo028firma.com.tr,customer
+120.01.029,Denizli Gıda 29 Ltd. Şti.,1000003973,+90 212 329 39 00,info@logo029firma.com.tr,customer
+320.01.030,İstanbul Kimya 30 A.Ş.,1000004110,+90 212 330 40 00,info@logo030firma.com.tr,vendor
+120.01.031,Ankara Elektrik 31 Sanayi Ticaret Ltd.,1000004247,+90 212 331 41 00,info@logo031firma.com.tr,customer
+120.01.032,İzmir Lojistik 32 San. ve Tic. A.Ş.,1000004384,+90 212 332 42 00,info@logo032firma.com.tr,customer
+320.01.033,Bursa Ambalaj 33 Ltd. Şti.,1000004521,+90 212 333 43 00,info@logo033firma.com.tr,vendor
+120.01.034,Kocaeli Mobilya 34 A.Ş.,1000004658,+90 212 334 44 00,info@logo034firma.com.tr,customer
+120.01.035,Sakarya İnşaat 35 Sanayi Ticaret Ltd.,1000004795,+90 212 335 45 00,info@logo035firma.com.tr,customer
+320.01.036,Konya Metal 36 San. ve Tic. A.Ş.,1000004932,+90 212 336 46 00,info@logo036firma.com.tr,vendor
+120.01.037,Gaziantep Makine 37 Ltd. Şti.,1000005069,+90 212 337 47 00,info@logo037firma.com.tr,customer
+120.01.038,Kayseri Otomotiv 38 A.Ş.,1000005206,+90 212 338 48 00,info@logo038firma.com.tr,customer
+320.01.039,Adana Plastik 39 Sanayi Ticaret Ltd.,1000005343,+90 212 339 49 00,info@logo039firma.com.tr,vendor
+120.01.040,Antalya Tekstil 40 San. ve Tic. A.Ş.,1000005480,+90 212 340 50 00,info@logo040firma.com.tr,customer
+120.01.041,Mersin Gıda 41 Ltd. Şti.,1000005617,+90 212 341 51 00,info@logo041firma.com.tr,customer
+320.01.042,Eskişehir Kimya 42 A.Ş.,1000005754,+90 212 342 52 00,info@logo042firma.com.tr,vendor
+120.01.043,Tekirdağ Elektrik 43 Sanayi Ticaret Ltd.,1000005891,+90 212 343 53 00,info@logo043firma.com.tr,customer
+120.01.044,Denizli Lojistik 44 San. ve Tic. A.Ş.,1000006028,+90 212 344 54 00,info@logo044firma.com.tr,customer
+320.01.045,İstanbul Ambalaj 45 Ltd. Şti.,1000006165,+90 212 345 55 00,info@logo045firma.com.tr,vendor
+120.01.046,Ankara Mobilya 46 A.Ş.,1000006302,+90 212 346 56 00,info@logo046firma.com.tr,customer
+120.01.047,İzmir İnşaat 47 Sanayi Ticaret Ltd.,1000006439,+90 212 347 57 00,info@logo047firma.com.tr,customer
+320.01.048,Bursa Metal 48 San. ve Tic. A.Ş.,1000006576,+90 212 348 58 00,info@logo048firma.com.tr,vendor
+120.01.049,Kocaeli Makine 49 Ltd. Şti.,1000006713,+90 212 349 59 00,info@logo049firma.com.tr,customer
+120.01.050,Sakarya Otomotiv 50 A.Ş.,1000006850,+90 212 350 60 00,info@logo050firma.com.tr,customer
+320.01.051,Konya Plastik 51 Sanayi Ticaret Ltd.,1000006987,+90 212 351 61 00,info@logo051firma.com.tr,vendor
+120.01.052,Gaziantep Tekstil 52 San. ve Tic. A.Ş.,1000007124,+90 212 352 62 00,info@logo052firma.com.tr,customer
+120.01.053,Kayseri Gıda 53 Ltd. Şti.,1000007261,+90 212 353 63 00,info@logo053firma.com.tr,customer
+320.01.054,Adana Kimya 54 A.Ş.,1000007398,+90 212 354 64 00,info@logo054firma.com.tr,vendor
+120.01.055,Antalya Elektrik 55 Sanayi Ticaret Ltd.,1000007535,+90 212 355 65 00,info@logo055firma.com.tr,customer
+120.01.056,Mersin Lojistik 56 San. ve Tic. A.Ş.,1000007672,+90 212 356 66 00,info@logo056firma.com.tr,customer
+320.01.057,Eskişehir Ambalaj 57 Ltd. Şti.,1000007809,+90 212 357 67 00,info@logo057firma.com.tr,vendor
+120.01.058,Tekirdağ Mobilya 58 A.Ş.,1000007946,+90 212 358 68 00,info@logo058firma.com.tr,customer
+120.01.059,Denizli İnşaat 59 Sanayi Ticaret Ltd.,1000008083,+90 212 359 69 00,info@logo059firma.com.tr,customer
+320.01.060,İstanbul Metal 60 San. ve Tic. A.Ş.,1000008220,+90 212 360 70 00,info@logo060firma.com.tr,vendor

@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Nadzorna plošča",
+    "plugins": "Vtičniki",
+    "settings": "Prizorišča",
+    "entities": "Subjekti",
+    "accounts": "kontni načrt",
+    "journalEntries": "Dnevniški zapisi",
+    "trialBalance": "Preizkusna bilanca",
+    "parties": "Stranke/dobavitelji",
+    "invoices": "Računi",
+    "bills": "Računi",
+    "aging": "Staranje",
+    "items": "Katalog izdelkov",
+    "warehouses": "Skladišča",
+    "stockLevels": "Ravni zalog",
+    "purchaseOrders": "Naročilnice",
+    "leads": "Potencialne stranke",
+    "salesOrders": "Prodajna naročila",
+    "boms": "Materiali",
+    "workOrders": "Delovni nalogi",
+    "employees": "Zaposleni",
+    "leaveRequests": "Prošnje za dopust",
+    "payrollRuns": "Plačilne evidence",
+    "posCheckout": "Nakup",
+    "posShifts": "Izmene",
+    "posSetup": "Nastavitev skladišča/blagajne",
+    "ecommerceAccounts": "Povezave s tržnico",
+    "ecommerceOrders": "Tržna naročila",
+    "biReports": "Poročila",
+    "biDashboards": "Nadzorne plošče",
+    "groups": {
+      "finance": "Finance",
+      "inventory": "Zaloge in nabava",
+      "sales": "Prodaja in CRM",
+      "manufacturing": "Proizvodnja",
+      "hr": "Kadrovska služba in obračun plač",
+      "pos": "Maloprodaja (POS)",
+      "ecommerce": "E-trgovina",
+      "bi": "Napredni BI"
+    },
+    "assistant": "AI pomočnik",
+    "auditLog": "Dnevnik revizije",
+    "users": "Uporabniki in vloge"
+  },
+  "dashboard": {
+    "welcome": "Dobrodošli, {name}",
+    "refresh": "Osveži",
+    "customize": "Prilagodite",
+    "emptyTitle": "Vaša nadzorna plošča nima pripomočkov",
+    "emptyBody": "Izberite, kaj želite videti ob prijavi.",
+    "addWidgets": "Dodajte pripomočke"
+  },
+  "header": {
+    "newEntity": "Dodajte podjetje",
+    "entityCode": "Koda (npr. B)",
+    "entityName": "Ime podjetja"
+  },
+  "common": {
+    "create": "Ustvari",
+    "close": "Zapri",
+    "noData": "Brez podatkov.",
+    "label": "Oznaka",
+    "value": "Vrednost",
+    "noRecords": "Brez zapisov.",
+    "save": "Shrani",
+    "no": "Ne",
+    "yes": "Da",
+    "delete": "Izbriši",
+    "balance": "Ravnotežje",
+    "dueDate": "Rok za porod",
+    "lineDescription": "Opis proge",
+    "selectVendor": "Izberite ponudnika",
+    "createDraft": "Ustvari osnutek",
+    "addLine": "+ Dodaj črto",
+    "unitPrice": "Cena na enoto",
+    "vendor": "Prodajalec",
+    "description": "Opis",
+    "send": "Pošlji",
+    "quantity": "Količina",
+    "total": "Skupaj",
+    "status": "Status",
+    "selectCustomer": "Izberite stranko",
+    "customer": "Stranka",
+    "accountName": "Ime računa",
+    "code": "Koda",
+    "type": "Vrsta",
+    "currency": "Valuta",
+    "active": "Aktivno",
+    "add": "Dodaj",
+    "unit": "Enota",
+    "sku": "SKU",
+    "name": "Ime",
+    "selectAccount": "Izberite račun",
+    "credit": "Zasluge",
+    "date": "Datum",
+    "debit": "Bremenitev",
+    "email": "E-pošta",
+    "loading": "Nalaganje...",
+    "select": "Izberite",
+    "platform": "Platforma",
+    "company": "Podjetje",
+    "warehouse": "Skladišče",
+    "item": "Predmet",
+    "createdAt": "Ustvarjeno",
+    "error": "Napaka",
+    "selectEmployee": "Izberite zaposlenega",
+    "start": "Začetek",
+    "employee": "Zaposleni",
+    "approve": "Odobri",
+    "reject": "Zavrni",
+    "end": "Konec",
+    "days": "Dnevi",
+    "selectWarehouse": "Izberite skladišče",
+    "selectItem": "Izberite element",
+    "store": "Trgovina",
+    "till": "Till",
+    "selectTill": "Izberite blagajno",
+    "ordered": "Naročeno",
+    "remaining": "Preostali",
+    "confirm": "Potrdi",
+    "edit": "Uredi",
+    "addNew": "Dodaj novo",
+    "cancel": "Prekliči",
+    "amount": "Znesek"
+  },
+  "login": {
+    "invalid": "Napačno uporabniško ime/e-pošta ali geslo.",
+    "username": "Uporabniško ime ali e-pošta",
+    "submit": "Prijava",
+    "password": "Geslo",
+    "forgotLink": "Ste pozabili geslo?",
+    "forgotTitle": "Ponastavite geslo",
+    "forgotSubtitle": "Vnesite svoje uporabniško ime ali e-poštni naslov in poslali vam bomo povezavo za ponastavitev gesla.",
+    "forgotSubmit": "Pošlji povezavo za ponastavitev",
+    "forgotSent": "Če se aktivni račun z e-poštnim naslovom ujema, je bila poslana povezava za ponastavitev gesla.",
+    "backToLogin": "Nazaj na prijavo",
+    "resetTitle": "Nastavite novo geslo",
+    "resetNewPassword": "Novo geslo",
+    "resetConfirmPassword": "Potrdite novo geslo",
+    "resetSubmit": "Posodobi geslo",
+    "resetMismatch": "Gesla se ne ujemajo.",
+    "resetTooShort": "Geslo mora imeti vsaj 6 znakov.",
+    "resetSuccess": "Vaše geslo je bilo posodobljeno. Zdaj se lahko prijavite.",
+    "resetInvalid": "Ta povezava za ponastavitev je neveljavna ali potekla."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Moduli",
+      "assistant": "AI asistent",
+      "control": "Nadzor",
+      "plans": "Načrti",
+      "roadmap": "Načrt poti",
+      "faq": "Pogosta vprašanja",
+      "signIn": "Prijava",
+      "signUp": "Prijavite se"
+    },
+    "hero": {
+      "eyebrow": "ERP za mala in srednje velika podjetja",
+      "title": "Vodite celotno podjetje na enem mestu in preprosto vprašajte za tisto, kar potrebujete.",
+      "body": "ERPIntel združuje finance, zaloge, nabavo, prodajo, proizvodnjo, kadrovske zadeve in maloprodajo v en sistem. V vse je vgrajen AI asistent: poišče informacije, nariše graf in pripravi delo za vašo odobritev.",
+      "primary": "Začnite 1-mesečno brezplačno preizkusno obdobje",
+      "secondary": "Oglejte si načrte",
+      "imageAlt": "Nadzorna plošča ERPIntel: gotovina, prihodki, terjatve in obveznosti kot številke, grafikon prihodkov in odhodkov ter seznam postavk, ki zahtevajo pozornost.",
+      "imageNote": "Zasloni na tej strani prikazujejo vzorčne podatke."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "vtičniki, ki jih lahko dodate ali odstranite"
+      },
+      {
+        "value": "130+",
+        "label": "dejanja, ki jih lahko uporabi pomočnik"
+      },
+      {
+        "value": "47",
+        "label": "pripomočki nadzorne plošče za izbiro"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turščina in angleščina, povsod"
+      }
+    ],
+    "modules": {
+      "title": "Vse, na čemer deluje rastoče podjetje",
+      "body": "Vsako področje je vtičnik. Namestite tiste, ki jih uporabljate, odstranite tiste, ki jih ne uporabljate, in dodajajte nove, ko podjetje raste. Vsi si delijo en nabor knjig in en nabor zapisov.",
+      "items": {
+        "ledger": {
+          "title": "Glavna knjiga",
+          "body": "Kontni načrt na podlagi Tekdüzen Hesap Planı, knjižnih zapisov, preizkusnega stanja in konsolidacije več podjetij."
+        },
+        "receivables": {
+          "title": "Terjatve in obveznosti",
+          "body": "Stranke in dobavitelji, računi in računi, delna plačila ter starosti za dneve zamude."
+        },
+        "inventory": {
+          "title": "Inventar",
+          "body": "Več skladišč, zaloge, ki sledijo vsakemu računu, prevzem in prenos ter opozorila o nizki zalogi."
+        },
+        "purchasing": {
+          "title": "Nakup",
+          "body": "Naročilnice z odobritvenim pragom, sprejem blaga na zalogo in račun dobavitelja, ustvarjen za vas."
+        },
+        "sales": {
+          "title": "Prodaja in CRM",
+          "body": "Potencialni kupci od prvega stika do dobitka, prodajna naročila pa od potrditve do pošiljanja."
+        },
+        "manufacturing": {
+          "title": "Proizvodnja",
+          "body": "Materiali in delovni nalogi, ki porabijo komponente in dajo končne izdelke na zalogo."
+        },
+        "hr": {
+          "title": "Kadrovska služba in obračun plač",
+          "body": "Evidenca zaposlenih, prošnje za dopust in mesečna plača z izračunom SGK premij, dohodnine in davka na promet nepremičnin."
+        },
+        "pos": {
+          "title": "Maloprodaja (POS)",
+          "body": "Zaključite blagajno z razdeljenimi plačili, izmenami in poročili ob koncu dneva, vračili ter prodajo prek izgubljene povezave."
+        },
+        "ecommerce": {
+          "title": "E-trgovina",
+          "body": "Povežite tržnico, da prinašate naročila kot prodajna naročila in pošiljate zaloge."
+        },
+        "bi": {
+          "title": "Poročila in BI",
+          "body": "Ustvarite svoje grafikone in nadzorne plošče iz istih podatkov, kot jih uporablja preostali sistem."
+        },
+        "companies": {
+          "title": "Podjetja",
+          "body": "Upravljajte več pravnih oseb pod enim računom, vsaka s svojimi knjigami, in med njimi preklapljajte z enim klikom."
+        },
+        "catalog": {
+          "title": "Katalog izdelkov",
+          "body": "En seznam izdelkov in storitev, ki jih kupujete, skladiščite, izdelujete in prodajate, ki ga delijo vse druge regije."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "AI asistent",
+      "title": "Prosite za to, namesto da kliknete nanj.",
+      "body": "Asistent lahko počne tisto, kar lahko vi na zaslonih, opisano v preprostem jeziku, v turščini ali angleščini.",
+      "points": [
+        {
+          "title": "Odgovori, ki jih lahko preverite",
+          "body": "Številke prihajajo iz vaših zapisov in so prikazane kot tabela ali grafikon poleg odgovora, s povezavo do zaslona, od koder so prišle."
+        },
+        {
+          "title": "Delo, pripravljeno zate",
+          "body": "Prosite ga, naj ustvari račun, odobri dopust ali popravi zapis. Pripravi spremembo in vam natančno pokaže, kaj bo naredila."
+        },
+        {
+          "title": "Brez tebe se nič ne zgodi",
+          "body": "Vsaka sprememba čaka na vašo odobritev. Nato se izvaja pod vašim imenom in dovoljenji ter se prikaže v dnevniku revizije."
+        }
+      ],
+      "examplesTitle": "Stvari, ki jih ljudje sprašujejo",
+      "examples": [
+        "Kateri računi strank so zapadli?",
+        "Prikaži prihodke po mesecih za letos kot graf",
+        "Ustvarite račun za Anadolu Yapı za 12 palet",
+        "Kateri izdelki bodo ta teden razprodani?"
+      ],
+      "imageAlt": "Pogovor s pomočnikom: vprašanje o zapadlih računih, odgovorjeno s tabelo, grafikonom prihodkov in predlaganim računom, ki čaka na odobritev."
+    },
+    "control": {
+      "eyebrow": "Nadzor",
+      "title": "Vi odločate, kdo lahko kaj stori, in vidite, kaj je bilo storjeno",
+      "permissions": {
+        "title": "Dovoljenja, ki ustrezajo vašemu načinu dela",
+        "body": "Vsako dejanje v sistemu, od ogleda poročila do objave dnevniškega zapisa, je mogoče odobriti ali zavrniti. Združite dejanja v dovoljenja, dovoljenja v vloge in dodelite vloge ljudem. Pomočnik velja za enaka pravila."
+      },
+      "audit": {
+        "title": "Popoln dnevnik revizije z možnostjo razveljavitve",
+        "body": "Vsaka sprememba je zabeležena: kdo jo je naredil, kdaj, ročno ali preko pomočnika ter kako je zapis izgledal pred in po njem. Napake je mogoče razveljaviti iz dnevnika, prav tako se zabeleži razveljavitev.",
+        "imageAlt": "Dnevnik revizije: seznam dejanj z osebo, kanalom (ročni ali AI pomočnik), zapisom in gumbom Razveljavi."
+      },
+      "plugins": {
+        "title": "Samo zasloni, ki jih potrebujete",
+        "body": "Dodajte ali odstranite vtičnik in njegove strani, pripomočki nadzorne plošče ter možnosti pomočnika se prikažejo ali izginejo hkrati. Vaši podatki ostanejo nespremenjeni v vsakem primeru.",
+        "imageAlt": "Stran z vtičniki: kartica za vsak vtičnik z njegovimi stranmi in gumbom Dodaj ali odstrani."
+      }
+    },
+    "safety": {
+      "title": "Kako zahteva pomočniku postane sprememba",
+      "steps": [
+        {
+          "title": "Vprašaš",
+          "body": "Z vašimi besedami, v jeziku, v katerem delate."
+        },
+        {
+          "title": "Preverja",
+          "body": "Najde prave zapise in preveri spremembo v skladu z istimi pravili kot zasloni."
+        },
+        {
+          "title": "Odobravate",
+          "body": "Vidite dejanje, zapis in vsako vrednost, ki se bo spremenila, ter izberite Odobri ali Zavrni."
+        },
+        {
+          "title": "To je zapisano",
+          "body": "Sprememba je izvedena na vaše ime in zabeležena, lahko pa jo razveljavite."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Načrti in vključeni vtičniki",
+      "title": "Pregledni načrti z vključenimi vtičniki",
+      "body": "Vsak načrt vključuje osnovno računovodstvo, skladnost s turškim GİB, Base AI Assistant in enodnevni uvoz podatkov. Začnite z enomesečnim brezplačnim preizkusom.",
+      "perUser": "na mesec (+ DDV) • 1-mesečna brezplačna preizkusna doba",
+      "indicative": "Podatki TRY so ilustrativni pri 1 USD = 38,00 TRY; letno predplačilo pomeni 12 mesecev za ceno 10.",
+      "addOn": "Potrebujete dodaten modul (CRM, KADROVSKE ZADEVE/SGK, POS, E-trgovina, napredni poslovni sistem)? Dodajte ga po enotni ceni na uporabnika.",
+      "popular": "Najbolj priljubljeno",
+      "cta": "Začnite 1-mesečno brezplačno preizkusno obdobje",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Začetnik: Mikro delavnica",
+          "audience": "1–5 uporabnikov • CNC, laser in delavnice",
+          "price": "250 $ / mesec",
+          "features": [
+            "Osnovno financiranje in turški GİB paket",
+            "Osnovni AI pomočnik",
+            "1 vtičnik po izbiri (inventar ali delovni nalogi)",
+            "Uvoz podatkov v 1 dnevu"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Kategorija 1: KOBİ / Job-Shop",
+          "audience": "5–15 uporabnikov • Proizvodnja na podlagi naročil",
+          "price": "490 $ / mesec",
+          "features": [
+            "Vse v Starterju",
+            "Vključeno: Proizvodnja (BOM in stroški odpadkov)",
+            "Vključeno: nabava / nabava",
+            "Vključeno: Osnovni WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Kategorija 2: OSB srednje velikosti",
+          "audience": "15–40 uporabnikov • serijske proizvodne obrate",
+          "price": "1.250 $ / mesec",
+          "features": [
+            "Vse v kategoriji 1",
+            "Vključeno: večvrstični MRP in polna črtna koda WMS",
+            "Vključeno: Prodaja in CRM + Kadrovska služba in obračun plač (SGK)",
+            "Vključeno: 2.500 mesečnih AI akcijskih kreditov",
+            "Upravičen do KOSGEB Digital Transformation"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Kategorija 3: Podjetništvo",
+          "audience": "40+ uporabnikov • Sledenje več obratov in serij",
+          "price": "2.600 $ / mesec",
+          "features": [
+            "Vsi vtičniki vključeni (Projects & Advanced BI)",
+            "Vključeno: Neomejeno AI agentov",
+            "Vključeno: Lot/Potek in sinhronizacija več rastlin",
+            "Prilagojena EDI/API in lokalna GPU možnost"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Načrt poti",
+      "title": "Kaj je danes tukaj in kaj sledi",
+      "body": "Raje ti povemo naravnost, kot da bi kasneje izvedeli.",
+      "today": {
+        "title": "Na voljo danes",
+        "items": [
+          "Glavna knjiga, terjatve in obveznosti, večpodjetniška",
+          "Zaloge, nabava, prodaja in CRM, proizvodnja",
+          "Kadrovska služba in obračun plač, maloprodajni POS, sinhronizacija tržnice",
+          "AI asistent s tabelami, grafikoni in odobritvami",
+          "Vloge in dovoljenja, dnevnik revizije z razveljavitvijo",
+          "Nastavljiva nadzorna plošča in vtičniki"
+        ]
+      },
+      "next": {
+        "title": "Sledi naslednje",
+        "items": [
+          "Turški e-dokumenti: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge in KDV deklaracije",
+          "Migracija iz Logo in Mikro",
+          "Načrtovani AI agenti, ki delujejo samostojno",
+          "Vodenje projektov",
+          "Enotna prijava"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Vprašanja, ki jih ljudje postavljajo najprej",
+      "items": [
+        {
+          "q": "Ali lahko umetna inteligenca sama spremeni moje podatke?",
+          "a": "Ne. Lahko prebere, kaj smete prebrati, in pripravi spremembe, ki jih smete narediti, vendar vsaka sprememba čaka, da jo oseba odobri. Odobrene spremembe se izvajajo pod imenom te osebe in se zapišejo v revizijski dnevnik."
+        },
+        {
+          "q": "Ali AI izmišljuje številke?",
+          "a": "Številke in diagrame sistem izračuna na podlagi vaših zapisov, ne pa jih piše AI, vsak odgovor pa prikazuje tabelo ali diagram, na katerem temelji. Še vedno ga morate obravnavati kot pomočnika: pred ukrepanjem preverite tabelo poleg odgovora."
+        },
+        {
+          "q": "Ali moram uporabiti vse module?",
+          "a": "Ne. Vsako področje je vtičnik. Začnite s financami in dodajte zaloge, prodajo ali obračun plač, ko jih potrebujete. Odstranitev vtičnika skrije njegove zaslone brez brisanja podatkov."
+        },
+        {
+          "q": "Je pripravljen na turško e-Faturo in e-Defter?",
+          "a": "Še ne. Računovodstvo sledi Tekdüzen Hesap Planı, plače pa turškim pravilom, vendar se neposredna oddaja elektronskih dokumentov pri GİB še razvija. To je prva točka na načrtu."
+        },
+        {
+          "q": "Ali lahko popravim napako?",
+          "a": "Običajno da. Ustvarjanje, urejanje in brisanje zapisov je mogoče razveljaviti iz dnevnika revizije, prav tako korake, kot so pošiljanje računa ali odobritev zahteve. Dejanja, ki premikajo zaloge ali denar, kot so prejem blaga ali prodaja na POS, se popravijo z vračilom ali popravljalnim vnosom."
+        },
+        {
+          "q": "Kdo lahko vidi kaj?",
+          "a": "Vi odločate, dejanje za dejanjem. Nekdo brez dovoljenja za ogled računov jih ne more videti na zaslonih, nadzorni plošči, v dnevniku revizije ali preko pomočnika."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Oglejte si ga s svojim podjetjem v njem",
+      "body": "Prijavite se, da raziščete sistem.",
+      "primary": "Prijava"
+    },
+    "footer": {
+      "tagline": "En sistem za celotno podjetje, z vgrajenim asistentom.",
+      "rights": "Vse pravice pridržane."
+    },
+    "signup": {
+      "title": "Ustvarite svoj enomesečni brezplačni preizkusni račun",
+      "subtitle": "Vsi vtičniki so odklenjeni za 30 dni. Kreditna kartica ni potrebna.",
+      "companyName": "Ime podjetja",
+      "username": "Uporabniško ime",
+      "email": "E-pošta",
+      "password": "Geslo (najmanj 6 znakov)",
+      "plan": "Izbrani načrt",
+      "submit": "Ustvarite račun in začnite",
+      "submitting": "Priprava vašega izoliranega delovnega prostora (15–30 let)...",
+      "error": "Ni bilo mogoče ustvariti računa.",
+      "passwordConfirm": "Potrdite geslo",
+      "passwordMismatch": "Gesla se ne ujemajo.",
+      "createdTitle": "Vaš račun je bil ustvarjen!",
+      "emailSentNotice": "Potrditveno e-poštno sporočilo je bilo poslano na {email}.",
+      "linkNotice": "Za potrditev e-pošte lahko kliknete spodnjo potrditveno povezavo.",
+      "confirmationLinkLabel": "Povezava za potrditev:",
+      "continueSetup": "Nadaljujte z namestitvijo →"
+    },
+    "migration": {
+      "eyebrow": "Uvoz podatkov v 1 dnevu",
+      "title": "Enostavno prenesite svoje podatke iz obstoječe programske opreme",
+      "body": "Uvozite stranke, dobavitelje, kataloge izdelkov in kontni načrt iz Logo, Netsis, Mikro, SAP Business One ali Excel/CSV v nekaj minutah – brez mesecev svetovanja.",
+      "sources": [
+        "Logotip (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Tek / Skok / Letenje)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Naložite ali prilepite svoj seznam",
+          "body": "Izvoz Excela, CSV ali JSON prenesite neposredno iz svojega trenutnega ERP ali preglednice."
+        },
+        {
+          "title": "2. Samodejna preslikava polj",
+          "body": "ERPIntel samodejno prepozna stolpce Logo, Netsis, Mikro in SAP B1 ter preveri davčne številke, SKU-je in enote."
+        },
+        {
+          "title": "3. Živite v enem dnevu",
+          "body": "Vaši zgodovinski kupci, dobavitelji, izdelki in računi so uvoženi čisto, tako da vaša ekipa začne isti dan."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Korak {current} od {total}",
+    "nextStep": "Naslednji korak",
+    "back": "Nazaj",
+    "finishSetup": "Dokončaj nastavitev in zagon",
+    "errorSaving": "Ni bilo mogoče shraniti nastavitve uvajanja.",
+    "step1": {
+      "eyebrow": "Začetna nastavitev • Izbira vtičnika",
+      "title": "Katere vtičnike naj aktiviramo za vaše podjetje?",
+      "description": "Osnovno računovodstvo, skladnost s turškimi GİB in AI pomočnik so vedno vključeni. Spodaj izberite module, ki jih potrebujete, in kliknite puščico za nadaljevanje.",
+      "inputPlaceholder": "Iskanje ali filtriranje vtičnikov (npr. proizvodnja, zaloge, kadrovska služba)..."
+    },
+    "step2": {
+      "eyebrow": "Začetna nastavitev • Uvoz podatkov",
+      "title": "Uvozite podatke iz obstoječe programske opreme",
+      "description": "Prilepite vrstice ali naložite izvoz iz Logo, Netsis, Mikro, SAP Business One ali Excel/CSV. Kasneje lahko tudi preskočite in uvozite."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventar in WMS",
+        "desc": "Zaloge, črtne kode in premiki za več skladišč"
+      },
+      "purchasing": {
+        "title": "Nakup",
+        "desc": "Dobavitelji, naročilnice in odobritve"
+      },
+      "sales_crm": {
+        "title": "Prodaja in CRM",
+        "desc": "Potencialne stranke, ponudbe in prodajna naročila"
+      },
+      "manufacturing": {
+        "title": "Predelovalna industrija (MRP)",
+        "desc": "Materiali, delovni nalogi in odpadki"
+      },
+      "hr_payroll": {
+        "title": "Kadrovska služba in obračun plač",
+        "desc": "Zaposleni, prošnje za dopust in plače SGK"
+      },
+      "pos": {
+        "title": "POS / maloprodaja",
+        "desc": "Blagajna, izmene in odpornost brez povezave"
+      },
+      "ecommerce": {
+        "title": "E-trgovina",
+        "desc": "Sinhronizacija naročil tržnice in trgovine"
+      },
+      "bi_analytics": {
+        "title": "Napredna BI in analitika",
+        "desc": "Prilagojena poročila, nadzorne plošče in napovedovanje"
+      }
+    },
+    "trialBanner": "1-mesečno brezplačno preizkusno obdobje • Odklenjeni vsi vtičniki",
+    "trialHeaderBadge": "Preizkus (Konča: {date})"
+  },
+  "settings": {
+    "title": "Prizorišča",
+    "subtitle": "Upravljajte podatke o profilu, geslo in uvoz podatkov podjetja.",
+    "tabs": {
+      "profile": "Informacije o profilu",
+      "billing": "Naročnine in plačila",
+      "dataImport": "Uvoz podatkov"
+    },
+    "profile": {
+      "heading": "Informacije o profilu",
+      "subheading": "Posodobite svoje ime, e-poštni naslov in jezik vmesnika.",
+      "username": "Uporabniško ime",
+      "email": "E-pošta",
+      "firstName": "Ime",
+      "lastName": "Priimek",
+      "language": "Prednostni jezik",
+      "trialUntil": "Preizkus do {date}",
+      "saveBtn": "Shrani profil",
+      "saved": "Profil posodobljen.",
+      "saveError": "Profila ni bilo mogoče posodobiti."
+    },
+    "password": {
+      "heading": "Spremeni geslo",
+      "subheading": "Pustite prazno, če ne želite spremeniti gesla.",
+      "current": "Trenutno geslo",
+      "new": "Novo geslo",
+      "confirm": "Potrdite novo geslo",
+      "required": "Prosimo, vnesite svoje trenutno in novo geslo.",
+      "mismatch": "Nova gesla se ne ujemajo.",
+      "tooShort": "Novo geslo mora imeti vsaj 6 znakov.",
+      "saveBtn": "Posodobi geslo",
+      "saved": "Geslo posodobljeno.",
+      "saveError": "Gesla ni bilo mogoče posodobiti."
+    },
+    "billing": {
+      "currentHeading": "Trenutna naročnina",
+      "activePlanLabel": "Aktivni načrt",
+      "renewsOn": "Obdobje se konča: {date}",
+      "cancelBtn": "Prekliči naročnino",
+      "cancelSuccess": "Naročnina preklicana.",
+      "checkoutHeading": "Izberite Načrtuj in plačaj z lopatico",
+      "checkoutSubheading": "Izberite mesečno ali letno obračunavanje (20 % popust na letne načrte).",
+      "monthly": "Mesečno",
+      "annualDiscount": "Letno (20 % popusta)",
+      "perMonth": "/ mesec",
+      "perYear": "/ leto",
+      "paddleTitle": "Varna blagajna z lopatico",
+      "paddleDesc": "Kartica, Apple Pay, Google Pay in avtomatizirani davčni računi so varno obdelani s strani Paddle.",
+      "totalLabel": "Skupaj",
+      "payBtn": "Plačaj s Paddle in aktiviraj",
+      "alreadyActiveBtn": "Trenutni aktivni načrt",
+      "processing": "Obdelava...",
+      "paymentSuccess": "Plačilo je bilo uspešno in vaša naročnina je zdaj aktivna.",
+      "paymentError": "Plačilo ni bilo mogoče dokončati.",
+      "historyHeading": "Zgodovina plačil",
+      "noHistory": "Plačila še niso bila zabeležena.",
+      "colDate": "Datum",
+      "colPlan": "Načrt",
+      "colAmount": "Znesek",
+      "colCard": "Kartica",
+      "colRef": "Viri",
+      "colStatus": "Status"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Uvoz podatkov (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Uvozite svoje obstoječe ERP ali Excel/CSV zapise (stranke/dobavitelji, postavke, kontni načrt) v ERPIntel v enem dnevu.",
+    "dataTypeLabel": "Vrsta podatkov:",
+    "types": {
+      "auto": "Samodejno zaznavanje",
+      "parties": "Stranke / dobavitelji (stranke)",
+      "items": "Izdelki / izdelki",
+      "accounts": "kontni načrt"
+    },
+    "loadSample": "Poskusi z vzorcem podatkov",
+    "pastePlaceholder": "Tukaj prilepite izvožene CSV, podpičja, tabulatorje ali JSON vrstice (z glavami stolpcev v prvi vrstici). \nPrimer: \nIme, davčna številka, telefon, e-pošta\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Datoteka / Prilepi besedilo",
+      "database": "Neposredna povezava z bazo podatkov"
+    },
+    "db": {
+      "urlLabel": "URL povezave z bazo podatkov (neobvezno, če je spodaj izpolnjen gostitelj/uporabnik)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Vrsta baze podatkov",
+      "hostLabel": "Gostitelj",
+      "portLabel": "Pristanišče",
+      "nameLabel": "Ime baze podatkov",
+      "userLabel": "Uporabniško ime",
+      "passwordLabel": "Geslo",
+      "tableLabel": "Ime tabele (npr. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Ali samo za branje SELECT poizvedba (neobvezno)",
+      "queryPlaceholder": "IZBERITE CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR IZ LG_001_CLCARD",
+      "fetchImportBtn": "Povežite in uvozite celotno bazo podatkov",
+      "wholeDbHint": "Vse tabele v povezani bazi podatkov (stranke, postavke, računi) bodo samodejno odkrite in uvožene.",
+      "missingTarget": "Prosimo, navedite URL baze podatkov ali podatke o povezavi z gostiteljem."
+    },
+    "uploadFile": "2. Izberite datoteko Excel / CSV / JSON iz vašega računalnika",
+    "importBtn": "Uvoz podatkov",
+    "importing": "Uvažanje...",
+    "successSummary": "{type} uvoz zaključen: {created} ustvarjen, {updated} posodobljen, {skipped} preskočen.",
+    "errors": {
+      "emptyInput": "Prosimo, prilepite podatke ali izberite datoteko za uvoz.",
+      "failed": "Uvoz podatkov ni uspel."
+    },
+    "sourceQuestion": "1. V kateri programski opremi so trenutno vaši zapisi?",
+    "loadSampleHint": "Izpolni že pripravljen vzorec izvoza za izbrano programsko opremo, da lahko preizkusite uvoz",
+    "orPasteHint": "— ali prilepite svoj seznam strank/izdelkov neposredno v spodnje polje —",
+    "expectedFieldsLabel": "Podprta polja (stolpci):",
+    "fields": {
+      "partyName": "Ime podjetja / stranke",
+      "partyType": "Vrsta (Kupec / Dobavitelj)",
+      "taxId": "Davčna številka (VKN / TCKN)",
+      "phone": "Telefon",
+      "email": "E-pošta",
+      "sku": "SKU / Koda izdelka",
+      "itemName": "Ime predmeta",
+      "unit": "Enota (kos, kg...)",
+      "accountCode": "Koda računa",
+      "accountName": "Ime računa",
+      "accountType": "Vrsta računa"
+    }
+  },
+  "legal": {
+    "backHome": "Nazaj domov",
+    "lastUpdated": "Zadnja posodobitev: 30. november 2026",
+    "footer": {
+      "product": "Izdelek",
+      "legal": "Pravna zadeva in obračunavanje",
+      "contact": "Kontakt",
+      "privacy": "Politika zasebnosti & KVKK",
+      "terms": "Pogoji uporabe",
+      "payment": "Pogoji plačila in obračunavanja"
+    },
+    "privacy": {
+      "title": "Politika zasebnosti in obvestilo KVKK",
+      "sections": [
+        {
+          "heading": "1. Izolacija podatkov in upravljalnik",
+          "body": "ERPIntel (https://erpintel.net) izolira finančne, zalogovne, proizvodne in kadrovske zapise vsake stranke v namenski PostgreSQL shemi (shema na najemnika), v skladu s turškim zakonom KVKK št. 6698."
+        },
+        {
+          "heading": "2. Zasebnost umetne inteligence in poslovnih skrivnosti",
+          "body": "AI asistent spoštuje dovoljenja na ravni vrstic in vlog ter zahteva potrditev za spreminjajoča se dejanja. Stranke kategorije 3 Enterprise lahko namestijo na izoliranem enonajemniškem VPC ali lokalnem GPU strežniku, tako da lastniški BOM-i in cene nikoli ne zapustijo njihovega omrežja."
+        },
+        {
+          "heading": "3. Hramba in vaše pravice",
+          "body": "Vaši podatki ostanejo šifrirani skozi celotno naročnino. Za zahteve za dostop, izvoz ali brisanje po členu 11 KVKK se obrnite na podporo{'@'}erpintel.net ali +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Pogoji uporabe",
+      "sections": [
+        {
+          "heading": "1. Obseg storitve in 30-dnevno brezplačno preizkusno obdobje",
+          "body": "ERPIntel nudi storitve SaaS v oblaku in ERP za podjetja. Vsako novo registrirano delovno okolje prejme 30-dnevno brezplačno preizkusno obdobje z vsemi odklenjenimi vtičniki."
+        },
+        {
+          "heading": "2. Varnost računa in skladnost",
+          "body": "Stranke so odgovorne za varnost uporabniških poverilnic in točnost zakonskih prijav (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel vodi nespremenljiv dnevnik revizij sistemskih in AI dejanj."
+        },
+        {
+          "heading": "3. Lastništvo in veljavno pravo",
+          "body": "ERPIntel ohranja intelektualno lastnino v programski opremi platforme; vi ohranite 100-odstotno lastništvo nad vsemi poslovnimi podatki, ki jih naložite ali uvozite. Te pogoje urejajo zakoni Republike Turčije."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Pogoji plačila, naročnine in vračila denarja",
+      "sections": [
+        {
+          "heading": "1. Cene, valuta in fakturiranje",
+          "body": "ERPIntel načrti so zasidrani v USD in zaračunani v turški liri (TRY) po prodajni ceni TCMB na dan računa (cene ne vključujejo DDV/KDV). Starter (250 $/mesec) in kategorija 1 (490 $/mesec) vključujeta samopostrežno nastavitev za 0 TL."
+        },
+        {
+          "heading": "2. Letno predplačilo in dodatni vtičniki",
+          "body": "Letno predplačilo ponuja 12 mesecev po ceni 10 (16,7 % prihranek). Izbirni vtičniki (CRM, HR/SGK, POS, E-Commerce, Advanced BI) so na voljo za fiksno mesečno naročnino na uporabnika."
+        },
+        {
+          "heading": "3. Preklic in vračila",
+          "body": "Mesečni paketi se lahko prekličejo kadarkoli pred naslednjim obračunskim obdobjem. Med 30-dnevnim brezplačnim preizkusom ni zaračunanih stroškov. Stroški pomoči pri uvajanju ali postavitvi grafične kartice v podjetju so dogovorjeni vnaprej."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Kontakt in predstavitev v živo",
+      "subtitle": "Za vprašanja o ERPIntel, enodnevni migraciji podatkov ali proizvodnih uvedbah, upravičenih do KOSGEB, se obrnite neposredno na njih.",
+      "ownerLabel": "Kontakt",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-pošta",
+      "form": {
+        "name": "Polno ime",
+        "company": "Ime podjetja",
+        "phone": "Telefon",
+        "email": "E-pošta",
+        "message": "Vaše sporočilo / Zahteve",
+        "submit": "Pošlji sporočilo",
+        "sent": "Hvala! Vaše sporočilo je bilo prejeto in kmalu vas bomo kontaktirali."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Potrditveni žeton manjka.",
+      "invalid": "Potrditvena povezava je neveljavna ali potekla.",
+      "successTitle": "E-pošta potrjena",
+      "successBody": "Vaš račun {company} ({username}) je preverjen. Vaša enomesečna brezplačna preizkusna doba je aktivna.",
+      "continueSetup": "Nadaljujte z namestitvijo →",
+      "errorTitle": "Potrditev ni uspela"
+    }
+  },
+  "table": {
+    "noViews": "Še ni shranjenih pogledov.",
+    "updateView": "Posodobi trenutni pogled",
+    "shared": "Javno (deljeno)",
+    "newView": "+ Shrani kot nov pogled",
+    "viewName": "Ogled imena",
+    "filter": "Filter...",
+    "columns": "Stolpci",
+    "views": "Mnenja",
+    "sharedTag": "(deljeno)",
+    "personalTag": "(osebno)",
+    "allColumns": "Vsi stolpci"
+  },
+  "plugins": {
+    "title": "Vtičniki",
+    "subtitle": "Vsaka stran v levem meniju izvira iz vtičnika. Dodajte tiste, ki jih vaše podjetje uporablja, odstranite tiste, ki jih ne uporablja, in izberite, kateri pripomočki se prikažejo na vaši nadzorni plošči.",
+    "system": "Sistem",
+    "tabs": {
+      "plugins": "Vtičniki",
+      "widgets": "Pripomočki nadzorne plošče"
+    },
+    "readOnly": "Vtičnike lahko dodaja ali odstranjuje samo skrbnik. Še vedno lahko sami urejate pripomočke nadzorne plošče.",
+    "search": "Iskalni vtičniki",
+    "filters": {
+      "all": "Vse",
+      "installed": "Nameščeno",
+      "available": "Ni nameščeno"
+    },
+    "noMatches": "Nič se ne ujema z vašim iskanjem.",
+    "sections": {
+      "core": "Jedro",
+      "packages": "Paketi"
+    },
+    "status": {
+      "installed": "Nameščeno",
+      "notInstalled": "Ni nameščeno",
+      "notLicensed": "Ni v vaši naročnini"
+    },
+    "widgetCount": "Brez pripomočkov nadzorne plošče | {count} pripomoček nadzorne plošče | {count} pripomočki nadzorne plošče",
+    "actions": {
+      "add": "Dodaj",
+      "remove": "Odstrani"
+    },
+    "removeNote": "Odstranitev vtičnika skrije njegove strani in pripomočke nadzornih plošč za vse v vašem podjetju. Noben podatek se ne izbriše, dodajanje nato pa povrne vse v prvotno stanje.",
+    "errors": {
+      "toggle": "Vtičnika ni bilo mogoče spremeniti. Poskusite znova.",
+      "layout": "Vaše postavitve nadzorne plošče ni bilo mogoče shraniti. Poskusite znova."
+    },
+    "widgets": {
+      "intro": "Te nastavitve so izključno vaše. Povlecite za spremembo vrstnega reda ali uporabite puščice. Pripomočki so na voljo samo za nameščene vtičnike.",
+      "saving": "Varčevanje...",
+      "saved": "Vse shranjene spremembe",
+      "reset": "Ponastavi na privzete nastavitve",
+      "viewPanel": "Ogled nadzorne plošče",
+      "onPanel": "Na vaši nadzorni plošči",
+      "panelEmpty": "Na vaši nadzorni plošči še ni ničesar. Dodajte pripomočke s spodnjega seznama.",
+      "size": "Širina pripomočka",
+      "sizes": {
+        "sm": "Majhna: četrtina vrste",
+        "md": "Srednje: polovica vrste",
+        "lg": "Veliko: celotna vrsta"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Premakni se naprej",
+      "moveDown": "Premakni se dol",
+      "remove": "Odstrani z nadzorne plošče",
+      "available": "Na voljo za dodajanje",
+      "search": "Iskalni pripomočki",
+      "allAdded": "Vsak pripomoček je že na vaši nadzorni plošči.",
+      "pluginRemoved": "Vtičnik ni nameščen"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Podjetja",
+        "description": "Upravljajte pravne osebe, ki vodijo svoje knjige pod vašim računom."
+      },
+      "general_ledger": {
+        "name": "Glavna knjiga",
+        "description": "Kontni načrt, knjižniške zapise in poskusno stanje."
+      },
+      "receivables_payables": {
+        "name": "Terjatve in obveznosti",
+        "description": "Stranke in dobavitelji, prodajni računi, računi dobaviteljev, plačila in staranje."
+      },
+      "item_catalog": {
+        "name": "Katalog izdelkov",
+        "description": "Izdelki in storitve, ki jih kupujete, skladiščite, izdelujete in prodajate."
+      },
+      "inventory": {
+        "name": "Inventar",
+        "description": "Skladišča in zaloge se posodabljajo z vsakim prejem, prevzemom in prenosom."
+      },
+      "purchasing": {
+        "name": "Nakup",
+        "description": "Naročilnice z odobritvijo in prejemom blaga na zalogo."
+      },
+      "sales_crm": {
+        "name": "Prodaja in CRM",
+        "description": "Potencialni kupci od prvega stika do pridobljenih strank, prodajna naročila pa preko izpolnitve."
+      },
+      "manufacturing": {
+        "name": "Proizvodnja",
+        "description": "Materiali in delovni nalogi, ki porabijo komponente in proizvajajo zaloge."
+      },
+      "hr_payroll": {
+        "name": "Kadrovska služba in obračun plač",
+        "description": "Evidenca zaposlenih, prošnje za dopust in mesečni obračuni plač."
+      },
+      "pos": {
+        "name": "Maloprodaja (POS)",
+        "description": "Blagajna, izmene s poročili ob koncu dneva, vračila ter nastavitev skladišča in blagajne."
+      },
+      "ecommerce": {
+        "name": "E-trgovina",
+        "description": "Povežite trge za privabljanje naročil in razprodajo zalog."
+      },
+      "bi_analytics": {
+        "name": "Napredni BI",
+        "description": "Ustvarite svoja poročila in nadzorne plošče iz istih podatkov, ki jih uporablja preostala aplikacija."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI pomočnik",
+    "intro": "Prosite za karkoli, kar bi sicer poiskali ali kliknili. Lahko pokažem zapise kot tabele, narišem grafikone in pripravim spremembe za vašo odobritev. Lahko naredim točno to, kar vam je dovoljeno.",
+    "newChat": "Nov pogovor",
+    "noConversations": "Še ni pogovorov.",
+    "delete": "Izbriši pogovor",
+    "confirmDelete": "Kliknite znova za brisanje",
+    "placeholder": "Postavite vprašanje ali opišite, kaj želite, da se naredi...",
+    "send": "Pošlji",
+    "thinking": "Delam na tem...",
+    "sources": "Viri:",
+    "footnote": "Nič se ne spremeni, dokler tega ne odobrite. Vse, kar odobrite, je zabeleženo v revizijskem dnevniku.",
+    "errors": {
+      "send": "Nekaj je šlo narobe in vaše sporočilo ni bilo odgovorjeno. Prosimo, poskusite znova.",
+      "resolve": "To ni bilo mogoče dokončati. Prosimo, poskusite znova."
+    },
+    "values": {
+      "yes": "Da",
+      "no": "Ne",
+      "items": "Brez predmetov | {count} predmet | {count} elementi",
+      "count": "Grofi"
+    },
+    "series": {
+      "monthly_revenue": "Mesečni prihodki",
+      "revenue_by_customer": "Prihodki po stranki",
+      "spend_by_vendor": "Poraba po ponudniku"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Čakamo na vašo odobritev",
+        "executed": "Končano",
+        "failed": "Odobreno, vendar ni bilo mogoče izvesti",
+        "rejected": "Zavrnjeno"
+      },
+      "approve": "Odobri",
+      "reject": "Zavrni",
+      "nothingYet": "Še ni bilo nič spremenjeno.",
+      "noPermission": "Nimaš dovoljenja, da to odobriš. Nekdo, ki ga ima, lahko odobri.",
+      "failedBecause": "Nič ni bilo spremenjeno. Razlog:",
+      "doneBy": "Izvedel: {user}.",
+      "seeAudit": "Oglejte si v revizijskem dnevniku"
+    },
+    "examples": {
+      "overdue": "Kateri računi strank so zapadli?",
+      "cash": "Kakšno je stanje našega denarja in bančnega računa?",
+      "topCustomers": "Pokaži naše najboljše stranke po zaračunanem znesku kot graf",
+      "accounts": "Koliko računov imamo vsake vrste? Nariši graf",
+      "newItem": "Dodaj nov izdelek v katalog",
+      "newInvoice": "Ustvari račun za stranko",
+      "lowStock": "Kateri izdelki se iztekajo na zalogi?",
+      "leave": "Pokaži zahteve za dopust, ki čakajo na odločitev"
+    },
+    "progress": {
+      "describe": "Preverjanje, kako so {resource} strukturirani",
+      "query": "Iskanje {resource}",
+      "record": "Odprtje zapisa v {resource}",
+      "summarize": "Povzemanje {resource}",
+      "propose": "Priprava predloga: {action}",
+      "metric": "Izračunavanje {name}",
+      "series": "Gradnja grafa: {name}",
+      "reading": "Branje rezultatov"
+    }
+  }
+}

@@ -8,7 +8,16 @@ from .registry import PLUGINS, Plugin, Widget, all_widgets
 def is_licensed(plugin: Plugin, tenant) -> bool:
     if plugin.package is None:
         return True
-    return plugin.package in ((tenant.active_packages if tenant else None) or [])
+    if tenant is not None and getattr(tenant, "is_in_trial", False):
+        return True
+    if tenant is None:
+        return False
+    if getattr(tenant, "trial_ends_on", None) is not None and getattr(tenant, "billing_status", "trialing") != "active":
+        return False
+    from apps.core.billing import allowed_packages_for_tier
+
+    tier_allowed = allowed_packages_for_tier(getattr(tenant, "subscription_tier", "starter"))
+    return plugin.package in tier_allowed and plugin.package in (tenant.active_packages or [])
 
 
 def plugin_rows(tenant) -> list[dict]:

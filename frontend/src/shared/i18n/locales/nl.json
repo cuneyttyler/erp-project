@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "plugins": "Plugins",
+    "settings": "Instellingen",
+    "entities": "Entiteiten",
+    "accounts": "Rekeningkaart",
+    "journalEntries": "Dagboekvermeldingen",
+    "trialBalance": "Proefbalans",
+    "parties": "Klanten/Leveranciers",
+    "invoices": "Facturen",
+    "bills": "Rekeningen",
+    "aging": "Veroudering",
+    "items": "Artikelcatalogus",
+    "warehouses": "Magazijnen",
+    "stockLevels": "Voorraadniveaus",
+    "purchaseOrders": "Inkooporders",
+    "leads": "Leads",
+    "salesOrders": "Verkooporders",
+    "boms": "Stukjes van materiaal",
+    "workOrders": "Werkorders",
+    "employees": "Werknemers",
+    "leaveRequests": "Verlofverzoeken",
+    "payrollRuns": "Payroll Runs",
+    "posCheckout": "Checkout",
+    "posShifts": "Shifts",
+    "posSetup": "Opbergen/Kassa-installatie",
+    "ecommerceAccounts": "Marktplaatsverbindingen",
+    "ecommerceOrders": "Marktplaatsorders",
+    "biReports": "Rapporten",
+    "biDashboards": "Dashboards",
+    "groups": {
+      "finance": "Financiën",
+      "inventory": "Voorraad & Inkoop",
+      "sales": "Verkoop & CRM",
+      "manufacturing": "Productie",
+      "hr": "HR & Payroll",
+      "pos": "Retail (POS)",
+      "ecommerce": "E-commerce",
+      "bi": "Advanced BI"
+    },
+    "assistant": "AI Assistant",
+    "auditLog": "Auditlogboek",
+    "users": "Gebruikers & Rollen"
+  },
+  "dashboard": {
+    "welcome": "Welkom, {name}",
+    "refresh": "Vernieuwen",
+    "customize": "Aanpassen",
+    "emptyTitle": "Je dashboard heeft geen widgets",
+    "emptyBody": "Kies wat je wilt zien wanneer je inlogt.",
+    "addWidgets": "Widgets toevoegen"
+  },
+  "header": {
+    "newEntity": "Een bedrijf toevoegen",
+    "entityCode": "Code (bijv. B)",
+    "entityName": "Bedrijfsnaam"
+  },
+  "common": {
+    "create": "Aanmaken",
+    "close": "Sluit",
+    "noData": "Geen data.",
+    "label": "Label",
+    "value": "Waarde",
+    "noRecords": "Geen dossiers.",
+    "save": "Opslaan",
+    "no": "Nee",
+    "yes": "Ja",
+    "delete": "Verwijderen",
+    "balance": "Balans",
+    "dueDate": "Vervaldatum",
+    "lineDescription": "Lijnbeschrijving",
+    "selectVendor": "Selecteer een leverancier",
+    "createDraft": "Maak conceptontwerp",
+    "addLine": "+ Regel toevoegen",
+    "unitPrice": "Eenheidsprijs",
+    "vendor": "Leverancier",
+    "description": "Beschrijving",
+    "send": "Verzenden",
+    "quantity": "Hoeveelheid",
+    "total": "Totaal",
+    "status": "Status",
+    "selectCustomer": "Selecteer een klant",
+    "customer": "Klant",
+    "accountName": "Accountnaam",
+    "code": "Code",
+    "type": "Type",
+    "currency": "Valuta",
+    "active": "Actief",
+    "add": "Toevoegen",
+    "unit": "Eenheid",
+    "sku": "SKU",
+    "name": "Naam",
+    "selectAccount": "Selecteer een account",
+    "credit": "Credits",
+    "date": "Datum",
+    "debit": "Debet",
+    "email": "E-mail",
+    "loading": "Laden...",
+    "select": "Selecteer",
+    "platform": "Perron",
+    "company": "Bedrijf",
+    "warehouse": "Magazijn",
+    "item": "Item",
+    "createdAt": "Gemaakt",
+    "error": "Fout",
+    "selectEmployee": "Selecteer een werknemer",
+    "start": "Start",
+    "employee": "Werknemer",
+    "approve": "Goedkeuren",
+    "reject": "Afwijzen",
+    "end": "Einde",
+    "days": "Dagen",
+    "selectWarehouse": "Selecteer een magazijn",
+    "selectItem": "Selecteer een item",
+    "store": "Winkel",
+    "till": "Till",
+    "selectTill": "Selecteer een kassa",
+    "ordered": "Besteld",
+    "remaining": "Overgebleven",
+    "confirm": "Bevestig",
+    "edit": "Edit",
+    "addNew": "Nieuw toevoegen",
+    "cancel": "Annuleren",
+    "amount": "Bedrag"
+  },
+  "login": {
+    "invalid": "Onjuiste gebruikersnaam/e-mailadres of wachtwoord.",
+    "username": "Gebruikersnaam of e-mailadres",
+    "submit": "Aanmeld je",
+    "password": "Wachtwoord",
+    "forgotLink": "Wachtwoord vergeten?",
+    "forgotTitle": "Uw wachtwoord opnieuw instellen",
+    "forgotSubtitle": "Voer uw gebruikersnaam of e-mailadres in en we sturen u een link tot het terugzetten van uw wachtwoord.",
+    "forgotSubmit": "Link versturen reset-link",
+    "forgotSent": "Als een actief account met een e-mailadres overeenkomt, is er een link naar wachtwoordherstel verstuurd.",
+    "backToLogin": "Terug naar aanmelden",
+    "resetTitle": "Stel een nieuw wachtwoord in",
+    "resetNewPassword": "Nieuw wachtwoord",
+    "resetConfirmPassword": "Nieuw wachtwoord bevestigen",
+    "resetSubmit": "Wachtwoord bijwerken",
+    "resetMismatch": "Wachtwoorden komen niet overeen.",
+    "resetTooShort": "Het wachtwoord moet minimaal 6 tekens bevatten.",
+    "resetSuccess": "Uw wachtwoord is bijgewerkt. U kunt nu inloggen.",
+    "resetInvalid": "Deze resetlink is ongeldig of verlopen."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Modules",
+      "assistant": "AI-assistent",
+      "control": "Controle",
+      "plans": "Plannen",
+      "roadmap": "Roadmap",
+      "faq": "FAQ",
+      "signIn": "Aanmeld je",
+      "signUp": "Aanmelden"
+    },
+    "hero": {
+      "eyebrow": "ERP voor kleine en middelgrote bedrijven",
+      "title": "Run het hele bedrijf vanuit één plek en vraag gewoon om wat je nodig hebt.",
+      "body": "ERPIntel brengt financiën, voorraad, inkoop, verkoop, productie, HR en retail samen in één systeem. Een AI-assistent zit in alles ingebouwd: hij zoekt dingen op, tekent het diagram en bereidt het werk voor om door jou goedgekeurd te worden.",
+      "primary": "Start 1 maand gratis proefperiode",
+      "secondary": "Zie plannen",
+      "imageAlt": "Het ERPIntel-dashboard: kas, omzet, vorderingen en crediteuren als cijfers, een grafiek over omzet en onkosten, en een lijst met zaken die aandacht nodig hebben.",
+      "imageNote": "Schermen op deze pagina tonen voorbeeldgegevens."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "plugins die je kunt toevoegen of verwijderen"
+      },
+      {
+        "value": "130+",
+        "label": "acties, elk bruikbaar door de assistent"
+      },
+      {
+        "value": "47",
+        "label": "dashboardwidgets om uit te kiezen"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turks en Engels, door het hele land"
+      }
+    ],
+    "modules": {
+      "title": "Alles waar een groeiend bedrijf op draait",
+      "body": "Elk gebied is een plugin. Installeer de exemplaren die je gebruikt, verwijder de die je niet gebruikt, en voeg er meer toe naarmate het bedrijf groeit. Ze delen allemaal één set boeken en één set records.",
+      "items": {
+        "ledger": {
+          "title": "Grootboek",
+          "body": "Rekeningschema gebaseerd op het Tekdüzen Hesap Planı, dagboekboeken, proefbalans en consolidatie tussen meerdere bedrijven."
+        },
+        "receivables": {
+          "title": "Vorderingen en openen",
+          "body": "Klanten en leveranciers, facturen en facturen, gedeeltelijke betalingen en veroudering met dagen te laat zijn."
+        },
+        "inventory": {
+          "title": "Inventaris",
+          "body": "Meerdere magazijnen, voorraadniveaus die volgen op elke ontvangst, pick-and-transfer, en waarschuwingen voor lage voorraad."
+        },
+        "purchasing": {
+          "title": "Aankopen",
+          "body": "Aankooporders met een goedkeuringsdrempel, ontvangstbewijs van goederen op voorraad en de leveranciersfactuur die voor u is aangemaakt."
+        },
+        "sales": {
+          "title": "Verkoop en CRM",
+          "body": "Leads van eerste contact tot gewonnen, en verkooporders van bevestiging tot verzending."
+        },
+        "manufacturing": {
+          "title": "Productie",
+          "body": "Stuklijsten en werkopdrachten die componenten verbruiken en afgewerkte goederen op voorraad zetten."
+        },
+        "hr": {
+          "title": "HR en salarisadministratie",
+          "body": "Medewerkersgegevens, verlofaanvragen en maandelijkse salarisadministratie met SGK-premies, inkomstenbelasting en stempelrecht berekend."
+        },
+        "pos": {
+          "title": "Detailhandel (POS)",
+          "body": "Afrekenen met gesplitste betalingen, diensten en eindrapporten van de dag, retourzendingen en verkopen bij een verloren verbinding."
+        },
+        "ecommerce": {
+          "title": "E-commerce",
+          "body": "Verbind een marktplaats om bestellingen binnen te halen als verkooporders en voorraadniveaus te verzenden."
+        },
+        "bi": {
+          "title": "Rapporten en BI",
+          "body": "Bouw je eigen grafieken en dashboards van dezelfde cijfers die de rest van het systeem gebruikt."
+        },
+        "companies": {
+          "title": "Bedrijven",
+          "body": "Beheer verschillende rechtspersonen onder één account, elk met een eigen administratie, en wissel daartussen met een klik."
+        },
+        "catalog": {
+          "title": "Artikelcatalogus",
+          "body": "Eén lijst van de producten en diensten die je koopt, op voorraad hebt, maakt en verkoopt, gedeeld door elk ander gebied."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "AI-assistent",
+      "title": "Vraag erom in plaats van erop te klikken",
+      "body": "De assistent kan doen wat jij kunt doen op de schermen, beschreven in gewone taal, in het Turks of Engels.",
+      "points": [
+        {
+          "title": "Antwoorden die je kunt controleren",
+          "body": "Cijfers komen uit je gegevens en worden weergegeven als een tabel of een grafiek naast het antwoord, met een link naar het scherm waar ze vandaan kwamen."
+        },
+        {
+          "title": "Werk, voorbereid voor jou",
+          "body": "Vraag het om een factuur aan te maken, verlof goed te keuren of een registratie te corrigeren. Het bereidt de wijziging voor en laat je precies zien wat het gaat doen."
+        },
+        {
+          "title": "Er gebeurt niets zonder jou",
+          "body": "Elke wijziging wacht op uw goedkeuring. Vervolgens wordt deze uitgevoerd onder uw naam en uw machtigingen, en verschijnt in het auditlogboek."
+        }
+      ],
+      "examplesTitle": "Dingen die mensen vragen",
+      "examples": [
+        "Welke klantenfacturen zijn achterstallig?",
+        "Toon omzet per maand voor dit jaar als grafiek",
+        "Maak een factuur aan voor Anadolu Yapı voor 12 pallets",
+        "Welke items raken deze week op?"
+      ],
+      "imageAlt": "Een gesprek met de assistent: een vraag over achterstallige facturen, beantwoord met een tabel, een omzetgrafiek en een voorgestelde factuur die wacht op goedkeuring."
+    },
+    "control": {
+      "eyebrow": "Controle",
+      "title": "Jij beslist wie wat kan doen, en je kunt zien wat er gedaan is",
+      "permissions": {
+        "title": "Permissies die overeenkomen met hoe u werkt",
+        "body": "Elke actie in het systeem, van het bekijken van een rapport tot het plaatsen van een dagboekvermelding, kan worden toegekend of ingehouden. Bundel acties in machtigingen, machtigingen in rollen en geef rollen aan mensen. De assistent is aan dezelfde regels gebonden."
+      },
+      "audit": {
+        "title": "Een volledig auditlogboek, met ongedaan maken",
+        "body": "Elke wijziging wordt geregistreerd: wie het heeft gemaakt, wanneer, met de hand of via de assistent, en hoe het verslag ervoor en na het verslag eruitzag. Fouten kunnen uit het logboek worden teruggezet, en het ongedaan maken wordt ook geregistreerd.",
+        "imageAlt": "Het auditlogboek: een lijst met acties met de persoon, het kanaal (handmatige of AI-assistent), het record en een ongedaan maken-knop."
+      },
+      "plugins": {
+        "title": "Alleen de schermen die je nodig hebt",
+        "body": "Voeg een plugin toe of verwijder en de pagina's, dashboardwidgets en assistentfuncties verschijnen of verdwijnen tegelijk. Je data blijft hoe dan ook.",
+        "imageAlt": "De plugins-pagina: een kaart voor elke plugin met zijn pagina's en een knop Toevoegen of Verwijderen."
+      }
+    },
+    "safety": {
+      "title": "Hoe een verzoek aan de assistent verandert",
+      "steps": [
+        {
+          "title": "Je vraagt",
+          "body": "In je eigen woorden, in de taal waarin je werkt."
+        },
+        {
+          "title": "Het controleert",
+          "body": "Het vindt de echte gegevens en valideert de wijziging aan de hand van dezelfde regels als de schermen."
+        },
+        {
+          "title": "Je keurt het goed",
+          "body": "Je ziet de actie, het record en elke waarde die verandert, en kiest Goedkeuren of Afwijzen."
+        },
+        {
+          "title": "Het staat op het record",
+          "body": "De wijziging wordt op jouw naam gedaan en geregistreerd, en kan ongedaan worden gemaakt."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Plannen & Inbegrepen Plugins",
+      "title": "Transparante plannen met inbegrepen plugins",
+      "body": "Elk plan bevat Core Accounting, Turkse GİB-compliance, Base AI Assistant en 1-Day Data Import. Begin met een gratis proefperiode van 1 maand.",
+      "perUser": "per maand (+ btw) • 1 maand gratis proefperiode",
+      "indicative": "TRY-cijfers zijn illustratief bij 1 USD = 38,00 TRY; de jaarlijkse vooraflossing geeft 12 maanden tegen de prijs van 10.",
+      "addOn": "Heb je een extra module nodig (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Voeg het toe tegen een vast tarief per gebruiker.",
+      "popular": "Populairste",
+      "cta": "Start 1 maand gratis proefperiode",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Starter: Micro Workshop",
+          "audience": "1–5 gebruikers • CNC, laser & werkplaatsen",
+          "price": "$250 / maand",
+          "features": [
+            "Core Finance & Turkse GİB Pack",
+            "Basis AI-assistent",
+            "1 plugin naar keuze (voorraad of werkorders)",
+            "1-daagse gegevensimport"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Categorie 1: KOBİ / Jobshop",
+          "audience": "5–15 gebruikers • Ordergebaseerde productie",
+          "price": "$490 / maand",
+          "features": [
+            "Alles in Starter",
+            "Inbegrepen: Productie (BOM & Schrootkosten)",
+            "Inbegrepen: Inkoop / Inkoop",
+            "Inbegrepen: Basic WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Categorie 2: OSB Middelgroot",
+          "audience": "15–40 gebruikers • Serieproductiefabrieken",
+          "price": "$1.250 / maand",
+          "features": [
+            "Alles in categorie 1",
+            "Inbegrepen: Multi-Line MRP & Full Barcode WMS",
+            "Inbegrepen: Sales & CRM + HR & Payroll (SGK)",
+            "Inbegrepen: 2.500 maandelijkse AI Action Credits",
+            "KOSGEB Digital Transformation in aanmerking"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Categorie 3: Onderneming",
+          "audience": "40+ gebruikers • Multi-installatie- & lottracking",
+          "price": "$2.600 / maand",
+          "features": [
+            "Alle plugins inbegrepen (Projecten & geavanceerde BI)",
+            "Inbegrepen: Onbeperkte AI-agenten",
+            "Inbegrepen: Lot/Vervaldatum & Multi-Plant Sync",
+            "Aangepaste EDI/API & On-Premise GPU-optie"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Roadmap",
+      "title": "Wat er vandaag is, en wat komt hierna",
+      "body": "We zeggen het je liever duidelijk dan dat je het later te weten komt.",
+      "today": {
+        "title": "Vandaag beschikbaar",
+        "items": [
+          "Grootboek, vorderingen en crediteuren, multibedrijf",
+          "Voorraad, inkoop, verkoop en CRM, productie",
+          "HR en payroll, retail POS, marketplace synchronisatie",
+          "AI-assistent met tabellen, grafieken en goedkeuringen",
+          "Rollen en machtigingen, auditlog met ongedaan maken",
+          "Configureerbaar dashboard en plugins"
+        ]
+      },
+      "next": {
+        "title": "Komt als volgende",
+        "items": [
+          "Turkse e-documenten: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge en KDV-verklaringen",
+          "Migratie van Logo en Mikro",
+          "Geplande AI-agenten die zelfstandig werken",
+          "Projectmanagement",
+          "Single sign-on"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Vragen die mensen eerst stellen",
+      "items": [
+        {
+          "q": "Kan de AI mijn data zelf aanpassen?",
+          "a": "Nee. Het kan lezen wat je mag lezen en voorbereide wijzigingen uitvoeren die je mag aanbrengen, maar elke wijziging wacht op goedkeuring door een persoon. Goedgekeurde wijzigingen worden uitgevoerd onder de naam van die persoon en worden vastgelegd in het auditlogboek."
+        },
+        {
+          "q": "Maakt de AI cijfers op?",
+          "a": "Cijfers en grafieken worden door het systeem berekend op basis van jouw gegevens, niet geschreven door de AI, en elk antwoord toont de tabel of grafiek waarop het is gebaseerd. Je moet het nog steeds als een assistent behandelen: controleer de tabel naast een antwoord voordat je erop handelt."
+        },
+        {
+          "q": "Moet ik elke module gebruiken?",
+          "a": "Nee. Elk gebied is een plugin. Begin met financiën en voeg voorraad, verkoop of payroll toe wanneer je ze nodig hebt. Het verwijderen van een plugin verbergt de schermen zonder gegevens te verwijderen."
+        },
+        {
+          "q": "Is het klaar voor Turkse e-Fatura en e-Defter?",
+          "a": "Nog niet. De boekhouding volgt het Tekdüzen Hesap Planı en de loonadministratie volgt de Turkse regels, maar directe elektronische indiening bij GİB wordt nog opgebouwd. Het is het eerste item op de roadmap."
+        },
+        {
+          "q": "Kan ik een fout ongedaan maken?",
+          "a": "Gewoonlijk, ja. Het aanmaken, bewerken en verwijderen van records kan worden teruggedraaid vanuit het auditlogboek, net zoals stappen zoals het verzenden van een factuur of het goedkeuren van een aanvraag. Acties die voorraad of geld verplaatsen, zoals het ontvangen van goederen of een POS-verkoop, worden in plaats daarvan gecorrigeerd met een retour of een correctieboeking."
+        },
+        {
+          "q": "Wie kan wat zien?",
+          "a": "U beslist, actie voor actie. Iemand zonder toestemming om facturen te bekijken, kan ze niet zien op de schermen, in het dashboard, in het auditlogboek of via de assistent."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Zie het met uw eigen bedrijf erin",
+      "body": "Meld u aan om het systeem te verkennen.",
+      "primary": "Aanmelden"
+    },
+    "footer": {
+      "tagline": "Één systeem voor het hele bedrijf, met een ingebouwde assistent.",
+      "rights": "Alle rechten voorbehouden."
+    },
+    "signup": {
+      "title": "Maak uw 1-maand gratis proefaccount aan",
+      "subtitle": "Alle plugins zijn 30 dagen ontgrendeld. Geen creditcard vereist.",
+      "companyName": "Bedrijfsnaam",
+      "username": "Gebruikersnaam",
+      "email": "E-mail",
+      "password": "Wachtwoord (minimaal 6 tekens)",
+      "plan": "Geselecteerd plan",
+      "submit": "Account aanmaken & starten",
+      "submitting": "Uw geïsoleerde werkruimte voorbereiden (15–30s)...",
+      "error": "Kon account niet aanmaken.",
+      "passwordConfirm": "Bevestig wachtwoord",
+      "passwordMismatch": "Wachtwoorden komen niet overeen.",
+      "createdTitle": "Uw account is aangemaakt!",
+      "emailSentNotice": "Een bevestigingsmail is verzonden naar {email}.",
+      "linkNotice": "U kunt op de onderstaande bevestigingslink klikken om uw e-mail te verifiëren.",
+      "confirmationLinkLabel": "Bevestigingslink:",
+      "continueSetup": "Doorgaan naar setup →"
+    },
+    "migration": {
+      "eyebrow": "1-daagse gegevensimport",
+      "title": "Breng eenvoudig uw gegevens over vanuit uw bestaande software",
+      "body": "Importeer klanten, leveranciers, productcatalogi en grootboekrekeningen van Logo, Netsis, Mikro, SAP Business One of Excel/CSV in enkele minuten—zonder maandenlange consultancy.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Run / Jump / Fly)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Upload of plak uw lijst",
+          "body": "Sleep een Excel-, CSV- of JSON-export direct van uw huidige ERP of spreadsheet."
+        },
+        {
+          "title": "2. Automatische veldmapping",
+          "body": "ERPIntel herkent automatisch Logo-, Netsis-, Mikro- en SAP B1-kolommen en controleert belastingnummers, SKU's en eenheden."
+        },
+        {
+          "title": "3. Live in één dag",
+          "body": "Uw historische klanten, leveranciers, producten en rekeningen worden netjes geïmporteerd zodat uw team dezelfde dag kan beginnen."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Stap {current} van {total}",
+    "nextStep": "Volgende stap",
+    "back": "Terug",
+    "finishSetup": "Setup afronden & starten",
+    "errorSaving": "Onboarding-setup kon niet worden opgeslagen.",
+    "step1": {
+      "eyebrow": "Initiële installatie • Plugin-selectie",
+      "title": "Welke plugins moeten we voor jouw bedrijf activeren?",
+      "description": "Kernaccounting, naleving van de Turkse GİB en de AI Assistant zijn altijd inbegrepen. Selecteer hieronder de modules die je nodig hebt en klik op het pijltje om verder te gaan.",
+      "inputPlaceholder": "Zoek- of filterplugins (bijv. Productie, Voorraad, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Initiële installatie • Gegevensimport",
+      "title": "Importeer gegevens uit uw bestaande software",
+      "description": "Plak rijen of upload een export vanuit Logo, Netsis, Mikro, SAP Business One of Excel/CSV. U kunt ook later overslaan en importeren."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Voorraad & WMS",
+        "desc": "Multi-magazijnvoorraad, barcode en verhuizingen"
+      },
+      "purchasing": {
+        "title": "Aankopen",
+        "desc": "Leveranciers, inkooporders en goedkeuringen"
+      },
+      "sales_crm": {
+        "title": "Verkoop & CRM",
+        "desc": "Leads, offertes en verkooporders"
+      },
+      "manufacturing": {
+        "title": "Productie (MRP)",
+        "desc": "Stukken, werkorders en schroot"
+      },
+      "hr_payroll": {
+        "title": "HR & Payroll",
+        "desc": "Medewerkers, verlofaanvragen en SGK-loonadministratie"
+      },
+      "pos": {
+        "title": "POS / Retail",
+        "desc": "Checkout, diensten en offline veerkracht"
+      },
+      "ecommerce": {
+        "title": "E-commerce",
+        "desc": "Marketplace- en winkelordersynchronisatie"
+      },
+      "bi_analytics": {
+        "title": "Geavanceerde BI & Analytics",
+        "desc": "Aangepaste rapporten, dashboards en prognoses"
+      }
+    },
+    "trialBanner": "1 maand gratis proefperiode • Alle plugins ontgrendeld",
+    "trialHeaderBadge": "Trial (Einde: {date})"
+  },
+  "settings": {
+    "title": "Instellingen",
+    "subtitle": "Beheer uw profielinformatie, wachtwoord en bedrijfsgegevensimport.",
+    "tabs": {
+      "profile": "Profielinformatie",
+      "billing": "Abonnement & Betalingen",
+      "dataImport": "Gegevensimport"
+    },
+    "profile": {
+      "heading": "Profielinformatie",
+      "subheading": "Werk je naam, e-mailadres en interfacetaal bij.",
+      "username": "Gebruikersnaam",
+      "email": "E-mail",
+      "firstName": "Voornaam",
+      "lastName": "Achternaam",
+      "language": "Voorkeurstaal",
+      "trialUntil": "Proefperiode tot {date}",
+      "saveBtn": "Profiel opslaan",
+      "saved": "Profiel bijgewerkt.",
+      "saveError": "Kon mijn profiel niet bijwerken."
+    },
+    "password": {
+      "heading": "Wachtwoord wijzigen",
+      "subheading": "Laat leeg als je je wachtwoord niet wilt wijzigen.",
+      "current": "Huidig wachtwoord",
+      "new": "Nieuw wachtwoord",
+      "confirm": "Nieuw wachtwoord bevestigen",
+      "required": "Voer uw huidige en nieuwe wachtwoord in.",
+      "mismatch": "Nieuwe wachtwoorden komen niet overeen.",
+      "tooShort": "Het nieuwe wachtwoord moet minimaal 6 tekens bevatten.",
+      "saveBtn": "Wachtwoord bijwerken",
+      "saved": "Wachtwoord bijgewerkt.",
+      "saveError": "Wachtwoord kon niet worden bijgewerkt."
+    },
+    "billing": {
+      "currentHeading": "Huidig abonnement",
+      "activePlanLabel": "Actief plan",
+      "renewsOn": "Periode-einde: {date}",
+      "cancelBtn": "Abonnement annuleren",
+      "cancelSuccess": "Abonnement geannuleerd.",
+      "checkoutHeading": "Kies Plan & Betalen met Paddle",
+      "checkoutSubheading": "Selecteer maandelijkse of jaarlijkse facturatie (20% korting op jaarabonnementen).",
+      "monthly": "Maandelijks",
+      "annualDiscount": "Jaarlijks (20% korting)",
+      "perMonth": "/ maand",
+      "perYear": "/ jaar",
+      "paddleTitle": "Paddle Secure Checkout",
+      "paddleDesc": "Kaart, Apple Pay, Google Pay en geautomatiseerde belastingfacturatie worden veilig afgehandeld door Paddle.",
+      "totalLabel": "Totaal",
+      "payBtn": "Betalen met Paddle & Activeren",
+      "alreadyActiveBtn": "Huidig actief plan",
+      "processing": "Verwerken...",
+      "paymentSuccess": "Betaling geslaagd en uw abonnement is nu actief.",
+      "paymentError": "De betaling kon niet worden afgerond.",
+      "historyHeading": "Betalingsgeschiedenis",
+      "noHistory": "Nog geen betalingen geregistreerd.",
+      "colDate": "Datum",
+      "colPlan": "Plan",
+      "colAmount": "Bedrag",
+      "colCard": "Kaart",
+      "colRef": "Referentie",
+      "colStatus": "Status"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Gegevensimport (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importeer je bestaande ERP- of Excel/CSV-records (klanten/leveranciers, items, rekeningenschema) in één dag in ERPIntel.",
+    "dataTypeLabel": "Gegevenstype:",
+    "types": {
+      "auto": "Auto-detectie",
+      "parties": "Klanten / Leveranciers (Partijen)",
+      "items": "Artikelen / Producten",
+      "accounts": "Rekeningkaart"
+    },
+    "loadSample": "Probeer met voorbeeldgegevens",
+    "pastePlaceholder": "Plak hier geëxporteerde CSV-, puntkomma-gescheiden, tabgescheiden of JSON-rijen (met kolomkoppen in de eerste rij). \nVoorbeeld: \nNaam, belasting-ID, telefoon, e-mail\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Bestand / Plak tekst",
+      "database": "Directe databaseverbinding"
+    },
+    "db": {
+      "urlLabel": "Database Connection URL (optioneel als Host/User hieronder is ingevuld)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Databasetype",
+      "hostLabel": "Host",
+      "portLabel": "Haven",
+      "nameLabel": "Databasenaam",
+      "userLabel": "Gebruikersnaam",
+      "passwordLabel": "Wachtwoord",
+      "tableLabel": "Tabelnaam (bijv. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Of Read-Only SELECT-query (optioneel)",
+      "queryPlaceholder": "SELECTEER CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR VAN LG_001_CLCARD",
+      "fetchImportBtn": "Verbinden & Volledige database importeren",
+      "wholeDbHint": "Alle tabellen in de verbonden database (klanten, items, accounts) worden automatisch ontdekt en geïmporteerd.",
+      "missingTarget": "Geef een database-URL of hostverbindingsgegevens op."
+    },
+    "uploadFile": "2. Kies een Excel / CSV / JSON-bestand van uw computer",
+    "importBtn": "Gegevens importeren",
+    "importing": "Importeren...",
+    "successSummary": "{type} import voltooid: {created} aangemaakt, {updated} bijgewerkt, {skipped} overgeslagen.",
+    "errors": {
+      "emptyInput": "Plak gegevens of selecteer een bestand om te importeren.",
+      "failed": "Gegevensimport is mislukt."
+    },
+    "sourceQuestion": "1. In welke software bevinden je records zich momenteel?",
+    "loadSampleHint": "Vult een kant-en-klare voorbeeldexport in voor de geselecteerde software zodat u het importeren kunt testen",
+    "orPasteHint": "— of plak uw klanten-/artikelenlijst direct in het onderstaande vak —",
+    "expectedFieldsLabel": "Ondersteunde velden (kolommen):",
+    "fields": {
+      "partyName": "Naam van bedrijf / partij",
+      "partyType": "Type (Klant / Leverancier)",
+      "taxId": "Belasting-ID (VKN / TCKN)",
+      "phone": "Telefoon",
+      "email": "E-mail",
+      "sku": "SKU / Itemcode",
+      "itemName": "Itemnaam",
+      "unit": "Eenheid (pcs, kg...)",
+      "accountCode": "Accountcode",
+      "accountName": "Accountnaam",
+      "accountType": "Accounttype"
+    }
+  },
+  "legal": {
+    "backHome": "Terug naar huis",
+    "lastUpdated": "Laatst bijgewerkt: 30 november 2026",
+    "footer": {
+      "product": "Product",
+      "legal": "Juridisch & Facturering",
+      "contact": "Contact",
+      "privacy": "Privacybeleid & KVKK",
+      "terms": "Gebruiksvoorwaarden",
+      "payment": "Betalings- en factureringsvoorwaarden"
+    },
+    "privacy": {
+      "title": "Privacybeleid & KVKK-kennisgeving",
+      "sections": [
+        {
+          "heading": "1. Data-isolatie & Controller",
+          "body": "ERPIntel (https://erpintel.net) isoleert de financiële, voorraad-, productie- en HR-records van elke klant in een speciaal PostgreSQL-schema (schema-per-tenant), in overeenstemming met de Turkse KVKK-wet nr. 6698."
+        },
+        {
+          "heading": "2. AI & Bedrijfsgeheimprivacy",
+          "body": "De AI-assistent respecteert rij- en rolniveau-machtigingen en vereist bevestiging voor mutatie-acties. Categorie 3 Enterprise-klanten kunnen zich uitrollen op een geïsoleerde single-tenant VPC of on-premise GPU-server, zodat propriëtaire BOM's en prijzen hun netwerk nooit verlaten."
+        },
+        {
+          "heading": "3. Behoud & Uw Rechten",
+          "body": "Uw gegevens blijven gedurende uw abonnement versleuteld. Voor verzoeken om toegang, export of verwijdering onder KVKK Artikel 11, neem contact op met support{'@'}erpintel.net of +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Gebruiksvoorwaarden",
+      "sections": [
+        {
+          "heading": "1. Servicescope & 30-dagen gratis proefperiode",
+          "body": "ERPIntel biedt cloud-SaaS en enterprise ERP-diensten. Elke nieuw geregistreerde workspace krijgt een gratis proefperiode van 30 dagen waarbij alle plugins zijn ontgrendeld."
+        },
+        {
+          "heading": "2. Accountbeveiliging & Compliance",
+          "body": "Klanten zijn verantwoordelijk voor de beveiliging van gebruikersgegevens en de nauwkeurigheid van wettelijke indieningen (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel houdt een onveranderlijk auditlogboek bij van systeem- en AI-acties."
+        },
+        {
+          "heading": "3. Eigendom & Geldend Recht",
+          "body": "ERPIntel behoudt intellectueel eigendom in de platformsoftware; u behoudt 100% eigendom van alle bedrijfsgegevens die u uploadt of importeert. Deze voorwaarden worden beheerst door de wetten van de Republiek Turkije."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Betalings-, Abonnement- en Terugbetalingsvoorwaarden",
+      "sections": [
+        {
+          "heading": "1. Prijzen, Valuta en Facturatie",
+          "body": "ERPIntel-plannen zijn gekoppeld aan USD en worden gefactureerd in Turkse Lira (TRY) tegen de verkoopkoers van TCMB op de factuurdatum (prijzen exclusief BTW/KDV). Starter ($250/maand) en Categorie 1 ($490/maand) bevatten 0 TL self-service setup."
+        },
+        {
+          "heading": "2. Jaarlijkse Vooruitbetaling & Extra Plugins",
+          "body": "Jaarlijkse vooruitbetaling biedt 12 maanden voor de prijs van 10 (16,7% besparing). Optionele plugins (CRM, HR/SGK, POS, E-Commerce, Advanced BI) kunnen worden toegevoegd tegen een vast maandelijks bedrag per gebruiker."
+        },
+        {
+          "heading": "3. Annulering & Terugbetalingen",
+          "body": "Maandabonnementen kunnen op elk moment vóór de volgende facturatiecyclus worden opgezegd. Tijdens de 30-daagse gratis proefperiode worden geen kosten van rekening gebracht. Kosten voor geassisteerde onboarding of enterprise GPU-installatiekosten worden vooraf overeengekomen."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Contact & Live Demo",
+      "subtitle": "Neem rechtstreeks contact op met ons voor vragen over ERPIntel, 1-daagse datamigratie of KOSGEB-geschikte productieimplementaties.",
+      "ownerLabel": "Contact",
+      "phoneLabel": "Telefoon",
+      "emailLabel": "E-mail",
+      "form": {
+        "name": "Volledige naam",
+        "company": "Bedrijfsnaam",
+        "phone": "Telefoon",
+        "email": "E-mail",
+        "message": "Uw bericht / vereisten",
+        "submit": "Bericht verzenden",
+        "sent": "Dank u wel! Uw bericht is ontvangen en we nemen binnenkort contact met u op."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Bevestigingstoken ontbreekt.",
+      "invalid": "De bevestigingslink is ongeldig of verlopen.",
+      "successTitle": "E-mail bevestigd",
+      "successBody": "Je {company} ({username}) account is geverifieerd. Je gratis proefperiode van 1 maand is actief.",
+      "continueSetup": "Ga door met het instellen van →",
+      "errorTitle": "Bevestiging mislukt"
+    }
+  },
+  "table": {
+    "noViews": "Nog geen opgeslagen weergaven.",
+    "updateView": "Update de huidige weergave",
+    "shared": "Openbaar (gedeeld)",
+    "newView": "+ Opslaan als nieuwe weergave",
+    "viewName": "Naam bekijken",
+    "filter": "Filter...",
+    "columns": "Columns",
+    "views": "Opzichten",
+    "sharedTag": "(gedeeld)",
+    "personalTag": "(persoonlijk)",
+    "allColumns": "Alle kolommen"
+  },
+  "plugins": {
+    "title": "Plugins",
+    "subtitle": "Elke pagina in het linkermenu komt van een plugin. Voeg de widgets toe die je bedrijf gebruikt, verwijder de widgets die het niet gebruikt, en kies welke widgets op je dashboard verschijnen.",
+    "system": "Systeem",
+    "tabs": {
+      "plugins": "Plugins",
+      "widgets": "Dashboardwidgets"
+    },
+    "readOnly": "Alleen een beheerder kan plugins toevoegen of verwijderen. Je kunt nog steeds je eigen dashboardwidgets inrichten.",
+    "search": "Zoekplugins",
+    "filters": {
+      "all": "Alles",
+      "installed": "Geïnstalleerd",
+      "available": "Niet geïnstalleerd"
+    },
+    "noMatches": "Niets komt overeen met je zoekopdracht.",
+    "sections": {
+      "core": "Kern",
+      "packages": "Pakketten"
+    },
+    "status": {
+      "installed": "Geïnstalleerd",
+      "notInstalled": "Niet geïnstalleerd",
+      "notLicensed": "Niet in uw abonnement"
+    },
+    "widgetCount": "Geen dashboardwidgets | {count} dashboardwidget | {count} dashboardwidgets",
+    "actions": {
+      "add": "Toevoegen",
+      "remove": "Verwijderen"
+    },
+    "removeNote": "Het verwijderen van een plugin verbergt de pagina's en dashboardwidgets voor iedereen in je bedrijf. Er wordt geen data verwijderd, en het terugvoegen ervan herstelt alles zoals het was.",
+    "errors": {
+      "toggle": "De plugin kon niet worden gewijzigd. Probeer het opnieuw.",
+      "layout": "Uw dashboardindeling kon niet worden opgeslagen. Probeer het opnieuw."
+    },
+    "widgets": {
+      "intro": "Deze instellingen zijn volledig van jou. Sleep om te herschikken, of gebruik de pijltjes. Widgets worden alleen aangeboden voor plugins die geïnstalleerd zijn.",
+      "saving": "Sparen...",
+      "saved": "Alle opgeslagen wijzigingen",
+      "reset": "Reset naar standaardinstellingen",
+      "viewPanel": "Dashboard bekijken",
+      "onPanel": "Op uw dashboard",
+      "panelEmpty": "Nog niets op je dashboard. Voeg widgets toe uit de onderstaande lijst.",
+      "size": "Widgetbreedte",
+      "sizes": {
+        "sm": "Klein: een kwart van de rij",
+        "md": "Medium: de helft van de rij",
+        "lg": "Groot: de volledige rij"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Ga omhoog",
+      "moveDown": "Ga naar beneden",
+      "remove": "Verwijderen uit dashboard",
+      "available": "Beschikbaar om toe te voegen",
+      "search": "Zoekwidgets",
+      "allAdded": "Elke widget staat al op je dashboard.",
+      "pluginRemoved": "Plugin niet geïnstalleerd"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Bedrijven",
+        "description": "Beheer de juridische entiteiten die hun eigen boekhouding onder jouw rekening bijhouden."
+      },
+      "general_ledger": {
+        "name": "Algemeen Grootboek",
+        "description": "Rekeningschema, journaalboekingen en proefbalans."
+      },
+      "receivables_payables": {
+        "name": "Vorderingen & Credits",
+        "description": "Klanten en leveranciers, verkoopfacturen, leveranciersrekeningen, betalingen en veroudering."
+      },
+      "item_catalog": {
+        "name": "Artikelcatalogus",
+        "description": "De producten en diensten die je koopt, op voorraad zet, maakt en verkoopt."
+      },
+      "inventory": {
+        "name": "Inventaris",
+        "description": "Magazijnen en voorraadniveaus, bijgewerkt door elke ontvangst, pick- en overboeking."
+      },
+      "purchasing": {
+        "name": "Aankopen",
+        "description": "Aankooporders met goedkeuring en ontvangst van goederen in voorraad."
+      },
+      "sales_crm": {
+        "name": "Verkoop & CRM",
+        "description": "Leads van eerste contact tot gewonnen, en verkooporders via afhandeling."
+      },
+      "manufacturing": {
+        "name": "Productie",
+        "description": "Stukjes van materialen en werkopdrachten die onderdelen verbruiken en voorraad produceren."
+      },
+      "hr_payroll": {
+        "name": "HR & Payroll",
+        "description": "Werknemersdossiers, verlofaanvragen en maandelijkse loonafrondingen."
+      },
+      "pos": {
+        "name": "Retail (POS)",
+        "description": "Checkout, diensten met einde-van-dagrapporten, retouren en het opzetten van winkel en kassa."
+      },
+      "ecommerce": {
+        "name": "E-commerce",
+        "description": "Verbind marktplaatsen om orders binnen te halen en voorraadniveaus naar buiten te duwen."
+      },
+      "bi_analytics": {
+        "name": "Advanced BI",
+        "description": "Bouw je eigen rapporten en dashboards op basis van dezelfde cijfers die de rest van de app gebruikt."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI Assistant",
+    "intro": "Vraag om alles wat je anders zou opzoeken of doorklikken. Ik kan dossiers als tabellen tonen, grafieken tekenen en wijzigingen voorbereiden zodat je ze goedkeuren. Ik kan precies doen wat je mag doen.",
+    "newChat": "Nieuw gesprek",
+    "noConversations": "Nog geen gesprekken.",
+    "delete": "Gesprek verwijderen",
+    "confirmDelete": "Klik nogmaals om te verwijderen",
+    "placeholder": "Stel een vraag of beschrijf wat je gedaan wilt hebben...",
+    "send": "Verzenden",
+    "thinking": "Werk eraan...",
+    "sources": "Bronnen:",
+    "footnote": "Er wordt niets veranderd totdat je het goedkeurt. Alles wat je goedkeurt, wordt in het auditlogboek opgenomen.",
+    "errors": {
+      "send": "Er ging iets mis en je bericht werd niet beantwoord. Probeer het opnieuw.",
+      "resolve": "Dit kon niet worden voltooid. Probeer het opnieuw."
+    },
+    "values": {
+      "yes": "Ja",
+      "no": "Nee",
+      "items": "Geen items | {count}-item | {count}-items",
+      "count": "Tellen"
+    },
+    "series": {
+      "monthly_revenue": "Maandelijkse inkomsten",
+      "revenue_by_customer": "Inkomsten per klant",
+      "spend_by_vendor": "Uitgaven per leverancier"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Wachten op uw goedkeuring",
+        "executed": "Klaar",
+        "failed": "Goedgekeurd, maar kon niet worden uitgevoerd",
+        "rejected": "Afgewezen"
+      },
+      "approve": "Goedkeuren",
+      "reject": "Afwijzen",
+      "nothingYet": "Er is nog niets veranderd.",
+      "noPermission": "U heeft geen toestemming om dit goed te keuren. Iemand die dat wel heeft, kan het goedkeuren.",
+      "failedBecause": "Er is niets veranderd. Reden:",
+      "doneBy": "Uitgevoerd door {user}.",
+      "seeAudit": "Zie het in het auditlogboek"
+    },
+    "examples": {
+      "overdue": "Welke klantenfacturen zijn achterstallig?",
+      "cash": "Wat is ons contant geld en ons banksaldo?",
+      "topCustomers": "Toon onze belangrijkste klanten per gefactureerd bedrag als een grafiek",
+      "accounts": "Hoeveel rekeningen hebben we van elk type? Teken een grafiek",
+      "newItem": "Voeg een nieuw item toe aan de catalogus",
+      "newInvoice": "Maak een factuur voor een klant",
+      "lowStock": "Welke artikelen raken bijna op voorraad?",
+      "leave": "Toon de verlofverzoeken die wachten op een beslissing"
+    },
+    "progress": {
+      "describe": "Controleren hoe {resource} zijn gestructureerd",
+      "query": "Zoeken naar {resource}",
+      "record": "Een record openen in {resource}",
+      "summarize": "Samenvatting van {resource}",
+      "propose": "Een voorstel voorbereiden: {action}",
+      "metric": "Berekenen van {name}",
+      "series": "Een grafiek bouwen: {name}",
+      "reading": "De resultaten lezen"
+    }
+  }
+}

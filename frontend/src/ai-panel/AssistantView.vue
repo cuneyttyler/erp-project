@@ -131,9 +131,9 @@ async function remove(id: number) {
 </script>
 
 <template>
-  <section class="flex h-full">
+  <section class="flex h-full min-h-0 overflow-hidden">
     <!-- Conversations -->
-    <aside class="hidden w-64 shrink-0 flex-col border-r border-neutral-200 bg-white lg:flex dark:border-neutral-800 dark:bg-neutral-900">
+    <aside class="hidden min-h-0 w-64 shrink-0 flex-col border-r border-neutral-200 bg-white lg:flex dark:border-neutral-800 dark:bg-neutral-900">
       <div class="p-3">
         <button
           class="flex w-full items-center justify-center gap-1.5 rounded border border-neutral-300 px-3 py-1.5 text-sm font-medium text-neutral-800 hover:bg-neutral-50 dark:border-neutral-700 dark:text-neutral-200 dark:hover:bg-neutral-800"
@@ -172,8 +172,8 @@ async function remove(id: number) {
     </aside>
 
     <!-- Thread -->
-    <div class="flex min-w-0 flex-1 flex-col">
-      <div ref="thread" class="flex-1 overflow-y-auto">
+    <div class="flex min-h-0 min-w-0 flex-1 flex-col">
+      <div ref="thread" class="min-h-0 flex-1 overflow-y-auto">
         <div class="mx-auto max-w-4xl px-4 py-6 lg:px-8">
           <!-- Empty state -->
           <div v-if="ai.messages.length === 0 && !ai.isLoadingConversation" class="pt-10 text-center">

@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Hallintapaneeli",
+    "plugins": "Lisäosat",
+    "settings": "Asetukset",
+    "entities": "Yksiköt",
+    "accounts": "tilinkartta",
+    "journalEntries": "Päiväkirjamerkinnät",
+    "trialBalance": "Kokeilutasapaino",
+    "parties": "Asiakkaat/Toimittajat",
+    "invoices": "Laskut",
+    "bills": "Laskut",
+    "aging": "Ikääntyminen",
+    "items": "Tuoteluettelo",
+    "warehouses": "Varastot",
+    "stockLevels": "Varastotasot",
+    "purchaseOrders": "Ostotilaukset",
+    "leads": "Johtolangat",
+    "salesOrders": "Myyntitilaukset",
+    "boms": "Materiaaliluettelot",
+    "workOrders": "Työmääräykset",
+    "employees": "Työntekijät",
+    "leaveRequests": "Lomapyynnöt",
+    "payrollRuns": "Palkanlaskennan kulut",
+    "posCheckout": "Kassa",
+    "posShifts": "Vuorot",
+    "posSetup": "Varaston/kassan asennus",
+    "ecommerceAccounts": "Markkinapaikkayhteydet",
+    "ecommerceOrders": "Markkinapaikkatilaukset",
+    "biReports": "Raportit",
+    "biDashboards": "Hallintapaneelit",
+    "groups": {
+      "finance": "Rahoitus",
+      "inventory": "Varasto ja ostot",
+      "sales": "Myynti ja CRM",
+      "manufacturing": "Valmistus",
+      "hr": "HR ja palkanlaskenta",
+      "pos": "Vähittäiskauppa (POS)",
+      "ecommerce": "Verkkokauppa",
+      "bi": "Edistynyt BI"
+    },
+    "assistant": "AI Assistant",
+    "auditLog": "Tarkastusloki",
+    "users": "Käyttäjät ja roolit"
+  },
+  "dashboard": {
+    "welcome": "Tervetuloa, {name}",
+    "refresh": "Päivitä",
+    "customize": "Mukauta",
+    "emptyTitle": "Hallintapaneelissasi ei ole widgettejä",
+    "emptyBody": "Valitse, mitä haluat nähdä kirjautuessasi sisään.",
+    "addWidgets": "Lisää widgettejä"
+  },
+  "header": {
+    "newEntity": "Lisää yritys",
+    "entityCode": "Koodi (esim. B)",
+    "entityName": "Yrityksen nimi"
+  },
+  "common": {
+    "create": "Luo",
+    "close": "Sulje",
+    "noData": "Ei dataa.",
+    "label": "Etiketti",
+    "value": "Arvo",
+    "noRecords": "Ei tietoja.",
+    "save": "Tallenna",
+    "no": "Ei",
+    "yes": "Kyllä",
+    "delete": "Poista",
+    "balance": "Tasapaino",
+    "dueDate": "Eräpäivä",
+    "lineDescription": "Linjan kuvaus",
+    "selectVendor": "Valitse toimittaja",
+    "createDraft": "Luo luonnos",
+    "addLine": "+ Lisää rivi",
+    "unitPrice": "Yksikköhinta",
+    "vendor": "Toimittaja",
+    "description": "Kuvaus",
+    "send": "Lähetä",
+    "quantity": "Määrä",
+    "total": "Yhteensä",
+    "status": "Tila",
+    "selectCustomer": "Valitse asiakas",
+    "customer": "Asiakas",
+    "accountName": "Tilin nimi",
+    "code": "Koodi",
+    "type": "Tyyppi",
+    "currency": "Valuutta",
+    "active": "Aktiivinen",
+    "add": "Lisää",
+    "unit": "Yksikkö",
+    "sku": "SKU",
+    "name": "Nimi",
+    "selectAccount": "Valitse tili",
+    "credit": "Krediitti",
+    "date": "Päivämäärä",
+    "debit": "Debit",
+    "email": "Sähköposti",
+    "loading": "Ladataan...",
+    "select": "Valitse",
+    "platform": "Alusta",
+    "company": "Yritys",
+    "warehouse": "Varasto",
+    "item": "Tuote",
+    "createdAt": "Luotu",
+    "error": "Virhe",
+    "selectEmployee": "Valitse työntekijä",
+    "start": "Aloita",
+    "employee": "Työntekijä",
+    "approve": "Hyväksy",
+    "reject": "Hylkää",
+    "end": "Loppu",
+    "days": "Päivää",
+    "selectWarehouse": "Valitse varasto",
+    "selectItem": "Valitse kohde",
+    "store": "Kauppa",
+    "till": "Till",
+    "selectTill": "Valitse kassa",
+    "ordered": "Tilattu",
+    "remaining": "Jäljellä olevat",
+    "confirm": "Vahvista",
+    "edit": "Muokkaus",
+    "addNew": "Lisää uusi",
+    "cancel": "Peruuta",
+    "amount": "Määrä"
+  },
+  "login": {
+    "invalid": "Väärä käyttäjätunnus/sähköposti tai salasana.",
+    "username": "Käyttäjätunnus tai sähköposti",
+    "submit": "Kirjaudu sisään",
+    "password": "Salasana",
+    "forgotLink": "Unohditko salasanan?",
+    "forgotTitle": "Nollaa salasanasi",
+    "forgotSubtitle": "Syötä käyttäjätunnuksesi tai sähköpostiosoitteesi, niin lähetämme sinulle salasanan palautuslinkin.",
+    "forgotSubmit": "Lähetä nollauslinkki",
+    "forgotSent": "Jos aktiivinen tili sähköpostin kanssa täsmää, salasanan palautuslinkki on lähetetty.",
+    "backToLogin": "Takaisin Kirjaudu sisään",
+    "resetTitle": "Aseta uusi salasana",
+    "resetNewPassword": "Uusi salasana",
+    "resetConfirmPassword": "Vahvista uusi salasana",
+    "resetSubmit": "Päivitä salasana",
+    "resetMismatch": "Salasanat eivät täsmää.",
+    "resetTooShort": "Salasanan on oltava vähintään 6 merkkiä pitkä.",
+    "resetSuccess": "Salasanasi on päivitetty. Voit nyt kirjautua sisään.",
+    "resetInvalid": "Tämä nollauslinkki on virheellinen tai vanhentunut."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Moduulit",
+      "assistant": "Tekoälyavustaja",
+      "control": "Ohjaus",
+      "plans": "Suunnitelmat",
+      "roadmap": "Tiekartta",
+      "faq": "UKK",
+      "signIn": "Kirjaudu sisään",
+      "signUp": "Kiinnittää"
+    },
+    "hero": {
+      "eyebrow": "ERP pienille ja keskisuurille yrityksille",
+      "title": "Johda koko yritystä yhdestä paikasta käsin ja pyydä vain mitä tarvitset.",
+      "body": "ERPIntel yhdistää rahoituksen, varaston, hankinnan, myynnin, tuotannon, HR:n ja vähittäiskaupan yhteen järjestelmään. Tekoälyavustaja on sisäänrakennettu kaikkeen: se tarkistaa asiat, piirtää kaavion ja valmistelee työn hyväksyttäväksi.",
+      "primary": "Aloita 1 kuukauden ilmainen kokeilu",
+      "secondary": "Katso suunnitelmat",
+      "imageAlt": "ERPIntel-hallintapaneeli: käteinen, tulot, saamiset ja velat lukuina, tulo- ja kulukaavio sekä lista huomioitavia kohteita.",
+      "imageNote": "Tämän sivun näytöt näyttävät esimerkkidataa."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "lisäosat, joita voit lisätä tai poistaa"
+      },
+      {
+        "value": "130+",
+        "label": "toiminnot, joista jokainen on avustajan käytettävissä"
+      },
+      {
+        "value": "47",
+        "label": "Hallintapaneelien widgetit valittavaksi"
+      },
+      {
+        "value": "TR / EN",
+        "label": "Turkkia ja englantia, läpi koko ajan."
+      }
+    ],
+    "modules": {
+      "title": "Kaikki, mitä kasvava yritys pyörittää",
+      "body": "Jokainen alue on lisäosa. Asenna ne, joita käytät, poista ne, joita et käytä, ja lisää lisää yrityksen kasvaessa. Ne kaikki jakavat yhden kirjasarjan ja yhden tietuesarjan.",
+      "items": {
+        "ledger": {
+          "title": "Pääkirja",
+          "body": "Tilikartta, joka perustuu Tekdüzen Hesap Planı, päiväkirjamerkintöihin, koetilitasapainoon ja moniyrityksen konsolidointiin."
+        },
+        "receivables": {
+          "title": "Saamiset ja maksut",
+          "body": "Asiakkaat ja toimittajat, laskut ja laskut, osittaiset maksut sekä ikääntyminen myöhästyneillä päivillä."
+        },
+        "inventory": {
+          "title": "Varasto",
+          "body": "Useita varastoja, varastotasot jotka seuraavat jokaista kuittia, noutoa ja siirtoa sekä vähäisen varaston varoitukset."
+        },
+        "purchasing": {
+          "title": "Ostaminen",
+          "body": "Ostotilaukset, joilla on hyväksymiskynnys, tavaroiden vastaanotto varastoon ja sinulle luotu toimittajalasku."
+        },
+        "sales": {
+          "title": "Myynti ja CRM",
+          "body": "Liidit ensimmäisestä yhteydenotosta voittoon sekä myyntitilaukset vahvistuksesta lähetykseen."
+        },
+        "manufacturing": {
+          "title": "Valmistus",
+          "body": "Materiaaliluettelot ja työtilaukset, jotka kuluttavat komponentteja ja asettavat valmiit tuotteet varastoon."
+        },
+        "hr": {
+          "title": "HR ja palkanlaskenta",
+          "body": "Työntekijöiden tiedot, lomapyynnöt ja kuukausipalkka, johon sisältyy SGK-vakuutusmaksut, tulovero ja leimavero laskettuna."
+        },
+        "pos": {
+          "title": "Vähittäiskauppa (POS)",
+          "body": "Kassa jaetuilla maksuilla, vuorojen ja päivän lopun raporteilla, palautuksilla ja myynnillä menetetyn yhteyden kautta."
+        },
+        "ecommerce": {
+          "title": "Verkkokauppa",
+          "body": "Yhdistä markkinapaikka tuodaksesi tilaukset myyntitilauksina ja lähettääksesi varastotasot."
+        },
+        "bi": {
+          "title": "Raportit ja BI",
+          "body": "Rakenna omat kaaviosi ja hallintapaneelisi samoista kuvioista, joita muu järjestelmä käyttää."
+        },
+        "companies": {
+          "title": "Yritykset",
+          "body": "Pyöritä useita oikeushenkilöitä yhden tilin alla, jokaisella omat kirjansa, ja vaihda niiden välillä yhdellä klikkauksella."
+        },
+        "catalog": {
+          "title": "Tuoteluettelo",
+          "body": "Yksi lista tuotteista ja palveluista, joita ostat, varastoit, valmistat ja myyt, jaettu kaikille muille alueille."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "AI-avustaja",
+      "title": "Pyydä sitä sen sijaan, että klikkaat sitä",
+      "body": "Avustaja voi tehdä sen, mitä voit tehdä näytöissä, kuvattuna yksinkertaisella kielellä, turkiksi tai englanniksi.",
+      "points": [
+        {
+          "title": "Vastauksia, jotka voit tarkistaa",
+          "body": "Numerot tulevat tietueistasi ja näytetään taulukossa tai kaaviossa vastauksen vieressä, linkillä näytölle, josta ne tulivat."
+        },
+        {
+          "title": "Työtä, valmisteltu sinulle",
+          "body": "Pyydä sitä luomaan lasku, hyväksymään vapaan tai korjaamaan tietue. Se valmistaa muutoksen ja näyttää sinulle tarkalleen, mitä se tekee."
+        },
+        {
+          "title": "Mikään ei tapahdu ilman sinua",
+          "body": "Jokainen muutos odottaa hyväksyntääsi. Sitten se suoritetaan sinun nimesi ja oikeuksiesi alla ja näkyy tarkastuslokissa."
+        }
+      ],
+      "examplesTitle": "Asioita, joita ihmiset kysyvät",
+      "examples": [
+        "Mitkä asiakaslaskut ovat erääntyneet?",
+        "Näytä tämän vuoden kuukausittainen liikevaihto kaaviona",
+        "Luo lasku Anadolu Yapílle 12 lavalle",
+        "Mitkä tuotteet loppuvat tällä viikolla?"
+      ],
+      "imageAlt": "Keskustelu avustajan kanssa: kysymys erääntyneistä laskuista, johon vastataan taulukolla, tulokaaviolla ja ehdotetulla laskulla, joka odottaa hyväksyntää."
+    },
+    "control": {
+      "eyebrow": "Ohjaus",
+      "title": "Sinä päätät, kuka voi tehdä mitäkin, ja voit nähdä, mitä on tehty",
+      "permissions": {
+        "title": "Käyttöoikeudet, jotka vastaavat työskentelytapaasi",
+        "body": "Jokainen järjestelmän toiminto, raportin katselusta päiväkirjamerkinnän julkaisemiseen, voidaan myöntää tai evätä. Niputa toiminnot käyttöoikeuksiin, käyttöoikeudet rooleihin ja anna roolit ihmisille. Avustajaa noudatetaan samoja sääntöjä."
+      },
+      "audit": {
+        "title": "Täydellinen tarkastusloki, jossa kumoa",
+        "body": "Jokainen muutos tallennetaan: kuka sen teki, milloin, käsin tai avustajan kautta, ja miltä tietue näytti ennen ja jälkeen. Virheet voidaan korjata lokista, ja peruutus tallennetaan myös.",
+        "imageAlt": "Tarkastusloki: lista toiminnoista henkilön, kanavan (manuaalinen tai tekoälyavustaja), tietueen ja Kumoa-painikkeen kanssa."
+      },
+      "plugins": {
+        "title": "Vain tarvitsemasi näytöt",
+        "body": "Lisää tai poista lisäosa, ja sen sivut, hallintapaneelien widgetit ja avustajatoiminnot ilmestyvät tai katoavat yhdessä. Tietosi pysyvät paikoillaan joka tapauksessa.",
+        "imageAlt": "Lisäosasivu: jokaiselle lisäosalle on kortti sivuineen sekä Lisää tai poista -painike."
+      }
+    },
+    "safety": {
+      "title": "Miten pyyntö assistentille muuttuu",
+      "steps": [
+        {
+          "title": "Kysyt",
+          "body": "Omilla sanoillasi, sillä kielellä, jolla työskentelet."
+        },
+        {
+          "title": "Se tarkistaa",
+          "body": "Se löytää todelliset tietueet ja vahvistaa muutoksen samoilla säännöillä kuin näytöt."
+        },
+        {
+          "title": "Hyväksyt",
+          "body": "Näet toiminnon, tietueen ja kaikki muuttuvat arvot, ja valitset Hyväksy tai Hylkää."
+        },
+        {
+          "title": "Se on virallisesti",
+          "body": "Muutos tehdään nimelläsi ja kirjataan kirjatuksi, ja se voidaan peruuttaa."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Suunnitelmat ja mukana tulevat lisäosat",
+      "title": "Läpinäkyvät suunnitelmat mukana tulevilla lisäosilla",
+      "body": "Jokainen suunnitelma sisältää Core Accountingin, Turkish GİB:n vaatimustenmukaisuuden, Base AI Assistantin ja 1-Day Data Importin. Aloita kuukauden ilmaisella kokeilujaksolla.",
+      "perUser": "kuukaudessa (+ ALV) • 1 kuukauden ilmainen kokeilu",
+      "indicative": "TRY-luvut ovat havainnollistavia: 1 USD = 38,00 TRY; vuosittainen ennakkomaksu antaa 12 kuukautta hintaan 10.",
+      "addOn": "Tarvitsetko lisämoduulin (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Lisää se kiinteällä käyttäjämaksulla.",
+      "popular": "Suosituin",
+      "cta": "Aloita 1 kuukauden ilmainen kokeilu",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Aloitus: Micro Workshop",
+          "audience": "1–5 käyttäjää • CNC, laser ja työpajat",
+          "price": "250 $ / kk",
+          "features": [
+            "Core Finance & turkkilainen GİB-paketti",
+            "Base AI Assistant",
+            "1 valittu lisäosa (varasto tai työtilaukset)",
+            "1 päivän tietojen tuonti"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Kategoria 1: KOBİ / Työpaikka",
+          "audience": "5–15 käyttäjää • Tilauspohjainen valmistus",
+          "price": "490 $ / kk",
+          "features": [
+            "Kaikki Starterissa",
+            "Sisältää: Valmistus (BOM ja romukustannuslaskenta)",
+            "Sisältää: Hankinta / hankinta",
+            "Sisältää: Perus-WMS"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Kategoria 2: OSB keskikokoinen",
+          "audience": "15–40 käyttäjää • Sarjatuotantolaitokset",
+          "price": "1 250 $ / kk",
+          "features": [
+            "Kaikki kategoriassa 1",
+            "Sisältää: Monilinjainen MRP ja täysi viivakoodi WMS",
+            "Sisältää: Myynti & CRM + HR ja palkanlaskenta (SGK)",
+            "Sisältää: 2 500 kuukausittaista tekoälytoimintakrediittiä",
+            "KOSGEB Digital Transformation -kelpoisuus"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Kategoria 3: Yritys",
+          "audience": "40+ käyttäjää • Monitehtaan ja erän seuranta",
+          "price": "2 600 $ / kk",
+          "features": [
+            "Kaikki lisäosat sisältyvät (projektit ja edistynyt BI)",
+            "Sisältää: Rajattomasti tekoälyagentteja",
+            "Sisältää: Erä/Vanheneminen ja Monilaitossynkronointi",
+            "Mukautettu EDI/API & paikallinen GPU-vaihtoehto"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Tiekartta",
+      "title": "Mitä tänään on täällä ja mitä seuraavaksi",
+      "body": "Haluamme mieluummin kertoa suoraan kuin antaa sinun tietää myöhemmin.",
+      "today": {
+        "title": "Saatavilla tänään",
+        "items": [
+          "Pääkirja, myyntisaamiset ja velat, moniyritys",
+          "Varastointi, hankinta, myynti ja CRM, valmistus",
+          "HR ja palkanlaskenta, vähittäismyyntikassa, markkinapaikan synkronointi",
+          "AI-avustaja taulukoilla, kaavioilla ja hyväksynnöillä",
+          "Roolit ja käyttöoikeudet, tarkastusloki kumoamalla",
+          "Konfiguroitava koontinäyttö ja lisäosat"
+        ]
+      },
+      "next": {
+        "title": "Seuraavaksi",
+        "items": [
+          "Turkkilaiset sähköiset asiakirjat: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "SGK e-Bildirge- ja KDV-julistukset",
+          "Siirtyminen Logosta ja Mikrosta",
+          "Aikataulutetut tekoälyagentit, jotka toimivat itsenäisesti",
+          "Projektinhallinta",
+          "Kertakirjautuminen"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Kysymykset, joita ihmiset esittävät ensin",
+      "items": [
+        {
+          "q": "Voiko tekoäly muuttaa tietojani itse?",
+          "a": "Ei. Se voi lukea sen, mitä sinulla on luettava, ja valmistella muutokset, joita voit tehdä, mutta jokainen muutos odottaa henkilön hyväksyntää. Hyväksytyt muutokset suoritetaan kyseisen henkilön nimissä ja kirjoitetaan auditointilokiin."
+        },
+        {
+          "q": "Keksikö tekoäly numeroita?",
+          "a": "Kaaviot ja kaaviot lasketaan järjestelmän toimesta tietueistasi, eivät tekoälyn kirjoittamia, ja jokainen vastaus näyttää taulukon tai kaavion, johon se perustuu. Sinun tulisi silti kohdella sitä avustajana: tarkista taulu vastauksen vieressä ennen kuin toimit sen pohjalta."
+        },
+        {
+          "q": "Täytyykö minun käyttää kaikkia moduuleja?",
+          "a": "Ei. Jokainen alue on lisäosa. Aloita taloudesta ja lisää varasto, myynti tai palkanlaskenta tarpeen mukaan. Lisäosan poistaminen piilottaa sen näytöt poistamatta tietoja."
+        },
+        {
+          "q": "Onko se valmis turkkilaisille e-Faturalle ja e-Defterille?",
+          "a": "Ei vielä. Kirjanpito noudattaa Tekdüzen Hesap Planıa ja palkanlaskenta Turkin sääntöjä, mutta suora sähköinen asiakirja GİB:lle on vielä työn alla. Se on tiekartan ensimmäinen kohta."
+        },
+        {
+          "q": "Voinko korjata virheen?",
+          "a": "Yleensä kyllä. Tietueiden luominen, muokkaaminen ja poistaminen voidaan peruuttaa tarkastuslokista, samoin kuin vaiheet kuten laskun lähettäminen tai pyynnön hyväksyminen. Toimintoja, jotka siirtävät varastoa tai rahaa, kuten tavaroiden vastaanottaminen tai myyntimyynti, korjataan palautuksella tai korjausmerkinnällä."
+        },
+        {
+          "q": "Kuka voi nähdä mitä?",
+          "a": "Sinä päätät, toiminto kerrallaan. Joku, jolla ei ole oikeutta tarkastella laskuja, ei näe niitä näytöillä, hallintapaneelissa, tarkastuslokissa tai avustajan kautta."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Näe se omalla yritykselläsi mukana",
+      "body": "Kirjaudu sisään tutkiaksesi järjestelmää.",
+      "primary": "Kirjaudu sisään"
+    },
+    "footer": {
+      "tagline": "Yksi järjestelmä koko yritykselle, jossa on sisäänrakennettu avustaja.",
+      "rights": "Kaikki oikeudet pidätetään."
+    },
+    "signup": {
+      "title": "Luo 1 kuukauden ilmainen kokeilutili",
+      "subtitle": "Kaikki lisäosat ovat lukittamattomina 30 päiväksi. Luottokorttia ei tarvita.",
+      "companyName": "Yrityksen nimi",
+      "username": "Käyttäjätunnus",
+      "email": "Sähköposti",
+      "password": "Salasana (vähintään 6 merkkiä)",
+      "plan": "Valittu suunnitelma",
+      "submit": "Luo tili & Aloita",
+      "submitting": "Valmistele eristetty työtilasi (15–30-vuotiaat)...",
+      "error": "Tiliä ei voitu luoda.",
+      "passwordConfirm": "Vahvista salasana",
+      "passwordMismatch": "Salasanat eivät täsmää.",
+      "createdTitle": "Tilisi on luotu!",
+      "emailSentNotice": "Vahvistussähköposti on lähetetty osoitteeseen {email}.",
+      "linkNotice": "Voit klikata alla olevaa vahvistuslinkkiä vahvistaaksesi sähköpostiosoitteesi.",
+      "confirmationLinkLabel": "Vahvistuslinkki:",
+      "continueSetup": "Jatka asennukseen →"
+    },
+    "migration": {
+      "eyebrow": "1 päivän tietojen tuonti",
+      "title": "Tuo tietosi helposti olemassa olevasta ohjelmistostasi",
+      "body": "Tuo asiakkaat, toimittajat, tuotekatalogit ja tilikartat Logosta, Netsisistä, Mikrosta, SAP Business Onesta tai Excel/CSV:stä minuuteissa – ilman kuukausien konsultointia.",
+      "sources": [
+        "Logo (Tiger / GO / Netsis)",
+        "Netsis",
+        "Mikro (Juokse / Hyppää / Lennä)",
+        "SAP Business One",
+        "Excel / CSV / JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Lataa tai liitä listasi",
+          "body": "Poista Excel-, CSV- tai JSON-vienti suoraan nykyisestä ERP:stäsi tai taulukostasi."
+        },
+        {
+          "title": "2. Automaattinen kenttäkartoitus",
+          "body": "ERPIntel tunnistaa automaattisesti Logo-, Netsis-, Mikro- ja SAP B1 -sarakkeet sekä vahvistaa verotunnukset, SKU:t ja yksiköt."
+        },
+        {
+          "title": "3. Elä yhdessä päivässä",
+          "body": "Historialliset asiakkaasi, toimittajasi, tuotteesi ja tilisi tuodaan puhtaasti, jotta tiimisi aloittaa samana päivänä."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "{total} vaihe {current}",
+    "nextStep": "Seuraava askel",
+    "back": "Takaisin",
+    "finishSetup": "Viimeistele asennus ja käynnistä",
+    "errorSaving": "Käyttöönotto-asetuksia ei voitu tallentaa.",
+    "step1": {
+      "eyebrow": "Alkuasennus • Lisäosan valinta",
+      "title": "Mitä lisäosia meidän tulisi aktivoida yrityksellesi?",
+      "description": "Ydinkirjanpito, Turkin GİB-vaatimustenmukaisuus ja AI Assistant sisältyvät aina. Valitse alta tarvitsemasi moduulit ja napsauta nuolta jatkaaksesi.",
+      "inputPlaceholder": "Etsi tai suodata lisäosia (esim. valmistus, varasto, HR)..."
+    },
+    "step2": {
+      "eyebrow": "Alkuasetukset • Tietojen tuonti",
+      "title": "Tuo tietoja olemassa olevasta ohjelmistostasi",
+      "description": "Liitä rivejä tai lataa vienti Logosta, Netsisistä, Mikrosta, SAP Business Onesta tai Excel/CSV:stä. Voit myös ohittaa ja tuoda myöhemmin."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Varasto & WMS",
+        "desc": "Monivarastovarasto, viivakoodit ja liikkeet"
+      },
+      "purchasing": {
+        "title": "Ostaminen",
+        "desc": "Toimittajat, ostotilaukset ja hyväksynnät"
+      },
+      "sales_crm": {
+        "title": "Myynti ja CRM",
+        "desc": "Liidit, tarjoukset ja myyntitilaukset"
+      },
+      "manufacturing": {
+        "title": "Valmistus (MRP)",
+        "desc": "Materiaaliluettelot, työtilaukset ja romu"
+      },
+      "hr_payroll": {
+        "title": "HR ja palkanlaskenta",
+        "desc": "Työntekijät, lomahakemukset ja SGK:n palkanlaskenta"
+      },
+      "pos": {
+        "title": "POS / Vähittäiskauppa",
+        "desc": "Kassa, vuorot ja offline-kestävyys"
+      },
+      "ecommerce": {
+        "title": "Verkkokauppa",
+        "desc": "Markkinapaikan ja myymälän tilausten synkronointi"
+      },
+      "bi_analytics": {
+        "title": "Edistynyt BI ja analytiikka",
+        "desc": "Mukautetut raportit, koontinäytöt ja ennusteet"
+      }
+    },
+    "trialBanner": "1 kuukauden ilmainen kokeilu • Kaikki lisäosat avattuina",
+    "trialHeaderBadge": "Oikeudenkäynti (päättyy: {date})"
+  },
+  "settings": {
+    "title": "Asetukset",
+    "subtitle": "Hallitse profiilitietojasi, salasanaasi ja yritystietojasi tuontia.",
+    "tabs": {
+      "profile": "Profiilitiedot",
+      "billing": "Tilaukset ja maksut",
+      "dataImport": "Tietojen tuonti"
+    },
+    "profile": {
+      "heading": "Profiilitiedot",
+      "subheading": "Päivitä nimesi, sähköpostiosoitteesi ja käyttöliittymän kielesi.",
+      "username": "Käyttäjätunnus",
+      "email": "Sähköposti",
+      "firstName": "Etunimi",
+      "lastName": "Sukunimi",
+      "language": "Suosittu kieli",
+      "trialUntil": "Oikeudenkäynti {date} asti",
+      "saveBtn": "Tallenna profiili",
+      "saved": "Profiili päivitetty.",
+      "saveError": "Profiilia ei voitu päivittää."
+    },
+    "password": {
+      "heading": "Vaihda salasana",
+      "subheading": "Jätä tyhjä, jos et halua vaihtaa salasanaasi.",
+      "current": "Nykyinen salasana",
+      "new": "Uusi salasana",
+      "confirm": "Vahvista uusi salasana",
+      "required": "Syötä nykyinen ja uusi salasanasi.",
+      "mismatch": "Uudet salasanat eivät täsmää.",
+      "tooShort": "Uuden salasanan on oltava vähintään 6 merkkiä pitkä.",
+      "saveBtn": "Päivitä salasana",
+      "saved": "Salasana päivitetty.",
+      "saveError": "Salasanaa ei voitu päivittää."
+    },
+    "billing": {
+      "currentHeading": "Nykyinen tilaus",
+      "activePlanLabel": "Aktiivinen suunnitelma",
+      "renewsOn": "Jakso päättyy: {date}",
+      "cancelBtn": "Peruuta tilaus",
+      "cancelSuccess": "Tilaus peruutettu.",
+      "checkoutHeading": "Valitse Suunnitelma & Maksa Paddle-laitteella",
+      "checkoutSubheading": "Valitse kuukausi- tai vuosilaskutus (20 % alennus vuosisuunnitelmista).",
+      "monthly": "Kuukausittain",
+      "annualDiscount": "Vuosittainen (20 % alennus)",
+      "perMonth": "/ kuukausi",
+      "perYear": "/ vuosi",
+      "paddleTitle": "Paddle Secure -kassa",
+      "paddleDesc": "Kortti, Apple Pay, Google Pay ja automaattinen verolasku hoidetaan turvallisesti Paddlen kautta.",
+      "totalLabel": "Yhteensä",
+      "payBtn": "Maksa Paddle & Activate -toiminnolla",
+      "alreadyActiveBtn": "Nykyinen aktiivinen suunnitelma",
+      "processing": "Käsittely...",
+      "paymentSuccess": "Maksu onnistui ja tilauksesi on nyt aktiivinen.",
+      "paymentError": "Maksua ei voitu suorittaa.",
+      "historyHeading": "Maksuhistoria",
+      "noHistory": "Maksuja ei ole vielä kirjattu.",
+      "colDate": "Päivämäärä",
+      "colPlan": "Suunnitelma",
+      "colAmount": "Määrä",
+      "colCard": "Kortti",
+      "colRef": "Viite",
+      "colStatus": "Tila"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Tietojen tuonti (logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Tuo olemassa olevat ERP- tai Excel/CSV-tietueesi (asiakkaat/toimittajat, tuotteet, tilikartta) ERPIntelille yhdessä päivässä.",
+    "dataTypeLabel": "Tietotyyppi:",
+    "types": {
+      "auto": "Automaattinen tunnistus",
+      "parties": "Asiakkaat / Toimittajat (osapuolet)",
+      "items": "Tuotteet / Tuotteet",
+      "accounts": "tilinkartta"
+    },
+    "loadSample": "Kokeile esimerkkidatalla",
+    "pastePlaceholder": "Liitä viety CSV-, puolipisteellä erotettu, sarkainerotettu tai JSON-rivi tänne (sarakeotsikot ensimmäisellä rivillä). \nEsimerkki: \nNimi, verotunnus, puhelin, sähköposti\nBull Metal A.Ş., 1234567890, 0533 709 8954, tiedot{'@'}bullmetal.net",
+    "modes": {
+      "file": "Tiedosto / Liitä teksti",
+      "database": "Suora tietokantayhteys"
+    },
+    "db": {
+      "urlLabel": "Tietokantayhteyden URL-osoite (valinnainen, jos alla on merkitty Isäntä/Käyttäjä)",
+      "urlPlaceholder": "postgresql://user:password{'@'}host:5432/erp_db",
+      "typeLabel": "Tietokantatyyppi",
+      "hostLabel": "Isäntä",
+      "portLabel": "Satama",
+      "nameLabel": "Tietokannan nimi",
+      "userLabel": "Käyttäjätunnus",
+      "passwordLabel": "Salasana",
+      "tableLabel": "Taulun nimi (esim. LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Tai vain luku -SELECT-kysely (valinnainen)",
+      "queryPlaceholder": "VALITSE KOODI, DEFINITION_, TAXNR, TELNRS1, EMAILADDR FROM LG_001_CLCARD",
+      "fetchImportBtn": "Yhdistä ja tuo koko tietokanta",
+      "wholeDbHint": "Kaikki yhdistetyn tietokannan taulut (asiakkaat, kohteet, tilit) löydetään ja tuodaan automaattisesti.",
+      "missingTarget": "Anna tietokannan URL-osoite tai isäntäyhteyden tiedot."
+    },
+    "uploadFile": "2. Valitse Excel-/CSV- / JSON-tiedosto tietokoneeltasi",
+    "importBtn": "Tuo tiedot",
+    "importing": "Tuodaan...",
+    "successSummary": "{type} tuonti valmis: {created} luotu, {updated} päivitetty, {skipped} ohitettu.",
+    "errors": {
+      "emptyInput": "Liitä tietoja tai valitse tuotava tiedosto.",
+      "failed": "Tietojen tuonti epäonnistui."
+    },
+    "sourceQuestion": "1. Missä ohjelmistossa asiakirjasi ovat tällä hetkellä?",
+    "loadSampleHint": "Täyttää valmiin näyteviennin valitulle ohjelmistolle, jotta voit testata tuontia",
+    "orPasteHint": "— tai liitä asiakas-/tuotelistasi suoraan alla olevaan kenttään —",
+    "expectedFieldsLabel": "Tuetut kentät (sarakkeet):",
+    "fields": {
+      "partyName": "Yrityksen / Puolueen nimi",
+      "partyType": "Tyyppi (Asiakas / Toimittaja)",
+      "taxId": "Verotunnus (VKN / TCKN)",
+      "phone": "Puhelin",
+      "email": "Sähköposti",
+      "sku": "SKU / Tuotekoodi",
+      "itemName": "Tuotteen nimi",
+      "unit": "Yksikkö (kpl, kg...)",
+      "accountCode": "Tilikoodi",
+      "accountName": "Tilin nimi",
+      "accountType": "Tilityyppi"
+    }
+  },
+  "legal": {
+    "backHome": "Takaisin kotiin",
+    "lastUpdated": "Viimeksi päivitetty: 30. marraskuuta 2026",
+    "footer": {
+      "product": "Tuote",
+      "legal": "Laki ja laskutus",
+      "contact": "Yhteystiedot",
+      "privacy": "Tietosuojakäytäntö & KVKK",
+      "terms": "Käyttöehdot",
+      "payment": "Maksu- ja laskutusehdot"
+    },
+    "privacy": {
+      "title": "Tietosuojakäytäntö & KVKK-ilmoitus",
+      "sections": [
+        {
+          "heading": "1. Tietojen eristys ja ohjain",
+          "body": "ERPIntel (https://erpintel.net) eristää jokaisen asiakkaan talous-, varasto-, valmistus- ja HR-tiedot omistettuun PostgreSQL-skeemaan (skeema per tenant), joka noudattaa Turkin KVKK-lakia nro 6698."
+        },
+        {
+          "heading": "2. Tekoäly ja liikesalaisuuden yksityisyys",
+          "body": "AI-avustaja kunnioittaa rivi- ja roolitason oikeuksia ja vaatii vahvistuksen mutautumistoimille. Kategoria 3 Enterprise-asiakkaat voivat ottaa käyttöön eristetyn yksivuokralaisen VPC- tai paikallisen GPU-palvelimen kautta, joten omat BOM:t ja hinnoittelu eivät koskaan poistu heidän verkostaan."
+        },
+        {
+          "heading": "3. Säilytys ja oikeutesi",
+          "body": "Tietosi pysyvät salattuina koko tilauksesi ajan. Pääsyä, vientiä tai poistopyyntöjä varten KVKK:n 11 artiklan mukaisesti ota yhteyttä tukeen {'@'}erpintel.net tai +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Käyttöehdot",
+      "sections": [
+        {
+          "heading": "1. Palvelun laajuus & 30 päivän ilmainen kokeilu",
+          "body": "ERPIntel tarjoaa pilvipohjaisia SaaS- ja yritysten ERP-palveluita. Jokainen uusi rekisteröity työtila saa 30 päivän ilmaisen kokeilujakson, jonka kaikki lisäosat ovat käytettävissä."
+        },
+        {
+          "heading": "2. Tilin turvallisuus & vaatimustenmukaisuus",
+          "body": "Asiakkaat ovat vastuussa käyttäjätunnusten turvallisuudesta ja lakisääteisten ilmoitusten (GİB e-Fatura, e-Arşiv, e-Defter, SGK) oikeellisuudesta. ERPIntel ylläpitää muuttumatonta järjestelmän ja tekoälyn toimintojen tarkastuslokia."
+        },
+        {
+          "heading": "3. Omistajuus & sovellettava laki",
+          "body": "ERPIntel säilyttää immateriaalioikeudet alustan ohjelmistossa; pidät 100 % omistusoikeuden kaikista lataamistasi tai tuomistasi liiketoimintatiedoista. Näitä ehtoja säätelevät Turkin tasavallan lait."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Maksu-, tilaus- ja hyvitysehdot",
+      "sections": [
+        {
+          "heading": "1. Hinnoittelu, valuutta ja laskutus",
+          "body": "ERPIntel-suunnitelmat on ankkuroitu USD:ssä ja laskutetaan Turkin liirassa (TRY) TCMB:n myyntihinnalla laskupäivänä (hinnat eivät sisällä ALV/KDV). Starter (250 $/kk) ja Category 1 (490 $/kk) sisältävät 0 TL:n itsepalvelujärjestelmän."
+        },
+        {
+          "heading": "2. Vuosittainen ennakkomaksu ja lisäosat",
+          "body": "Vuosittainen ennakkomaksu tarjoaa 12 kuukautta hintaan 10 kuukautta (16,7 % säästö). Valinnaiset lisäosat (CRM, HR/SGK, POS, VERKKOKAUPPA, Advanced BI) voidaan lisätä kiinteällä käyttäjämaksulla per käyttäjä."
+        },
+        {
+          "heading": "3. Peruutukset ja hyvitykset",
+          "body": "Kuukausisuunnitelmat voidaan peruuttaa milloin tahansa ennen seuraavaa laskutusjaksoa. 30 päivän ilmaisen kokeilujakson aikana ei peritä maksuja. Avustetusta käyttöönotosta tai yrityksen GPU-asennuksesta sovitaan etukäteen."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Ota yhteyttä / live-demo",
+      "subtitle": "Ota suoraan yhteyttä kysymyksissä ERPIntelistä, 1 päivän datan siirrosta tai KOSGEB-kelpoisista valmistusratkaisuista.",
+      "ownerLabel": "Yhteystiedot",
+      "phoneLabel": "Puhelin",
+      "emailLabel": "Sähköposti",
+      "form": {
+        "name": "Koko nimi",
+        "company": "Yrityksen nimi",
+        "phone": "Puhelin",
+        "email": "Sähköposti",
+        "message": "Viestisi / Vaatimuksenne",
+        "submit": "Lähetä viesti",
+        "sent": "Kiitos! Viestisi on vastaanotettu, ja otamme sinuun pian yhteyttä."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Vahvistustunnus puuttuu.",
+      "invalid": "Vahvistuslinkki on virheellinen tai vanhentunut.",
+      "successTitle": "Sähköposti vahvistettu",
+      "successBody": "Tilisi {company} ({username}) on vahvistettu. Kuukauden ilmainen kokeilujaksosi on voimassa.",
+      "continueSetup": "Jatka asennukseen →",
+      "errorTitle": "Vahvistus epäonnistui"
+    }
+  },
+  "table": {
+    "noViews": "Ei vielä tallennettuja näkymiä.",
+    "updateView": "Päivitä nykyinen näkymä",
+    "shared": "Julkinen (jaettu)",
+    "newView": "+ Tallenna uutena näkymänä",
+    "viewName": "Näytä nimi",
+    "filter": "Suodatin...",
+    "columns": "Sarakkeet",
+    "views": "Näkymät",
+    "sharedTag": "(jaettu)",
+    "personalTag": "(henkilökohtainen)",
+    "allColumns": "Kaikki sarakkeet"
+  },
+  "plugins": {
+    "title": "Lisäosat",
+    "subtitle": "Jokainen vasemman valikon sivu tulee laajennuksesta. Lisää ne, joita yrityksesi käyttää, poista ne, joita se ei käyttää, ja valitse, mitkä widgetit näkyvät hallintapaneelissasi.",
+    "system": "Järjestelmä",
+    "tabs": {
+      "plugins": "Lisäosat",
+      "widgets": "Hallintapaneelin widgetit"
+    },
+    "readOnly": "Vain järjestelmänvalvoja voi lisätä tai poistaa lisäosia. Voit silti järjestää omat hallintapaneelisi widgetit.",
+    "search": "Hakulisäosat",
+    "filters": {
+      "all": "Kaikki",
+      "installed": "Asennettu",
+      "available": "Ei asennettu"
+    },
+    "noMatches": "Mikään ei vastaa hakuasi.",
+    "sections": {
+      "core": "Ydin",
+      "packages": "Paketit"
+    },
+    "status": {
+      "installed": "Asennettu",
+      "notInstalled": "Ei asennettu",
+      "notLicensed": "Ei tilauksessasi"
+    },
+    "widgetCount": "Ei hallintapaneeliwidgettejä | {count} hallintapaneeliwidget | {count} hallintapaneeliwidgetit",
+    "actions": {
+      "add": "Lisää",
+      "remove": "Poista"
+    },
+    "removeNote": "Lisäosan poistaminen piilottaa sen sivut ja dashboard-widgetit kaikilta yrityksessäsi. Tietoja ei poisteta, ja palauttamalla kaikki palautetaan ennalleen.",
+    "errors": {
+      "toggle": "Lisäosaa ei voitu muuttaa. Yritä uudestaan.",
+      "layout": "Hallintapaneelisi asettelua ei voitu tallentaa. Yritä uudestaan."
+    },
+    "widgets": {
+      "intro": "Nämä asetukset ovat yksinomaan sinun. Vedä järjestääksesi uudelleen tai käytä nuolia. Widgetit ovat saatavilla vain asennetuille lisäosille.",
+      "saving": "Säästäminen...",
+      "saved": "Kaikki tallennetut muutokset",
+      "reset": "Palauta oletusarvoihin",
+      "viewPanel": "Näytä hallintapaneeli",
+      "onPanel": "Hallintapaneelissasi",
+      "panelEmpty": "Ei vielä mitään hallintapaneelissasi. Lisää widgettejä alla olevasta listasta.",
+      "size": "Widgetin leveys",
+      "sizes": {
+        "sm": "Pieni: neljäsosa rivistä",
+        "md": "Keskikoko: puoli rivistä",
+        "lg": "Large: koko rivi"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Siirry ylöspäin",
+      "moveDown": "Siirry alas",
+      "remove": "Poista hallintapaneelista",
+      "available": "Saatavilla lisättäväksi",
+      "search": "Hakuwidgetit",
+      "allAdded": "Jokainen widget on jo kojelaudassasi.",
+      "pluginRemoved": "Lisäosaa ei asennettu"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Yritykset",
+        "description": "Hallinnoi oikeushenkilöitä, jotka pitävät omia kirjanpitojaan tililläsi."
+      },
+      "general_ledger": {
+        "name": "Pääkirjanpito",
+        "description": "Tilikartta, päiväkirjamerkinnät ja koellinen saldo."
+      },
+      "receivables_payables": {
+        "name": "Saamiset ja velat",
+        "description": "Asiakkaat ja toimittajat, myyntilaskut, toimittajalaskut, maksut ja ikääntyminen."
+      },
+      "item_catalog": {
+        "name": "Tuoteluettelo",
+        "description": "Tuotteet ja palvelut, joita ostat, varastoit, valmistat ja myyt."
+      },
+      "inventory": {
+        "name": "Varasto",
+        "description": "Varastot ja varastotasot, päivittyvät jokaisella kuitilla, nouto- ja siirrolla."
+      },
+      "purchasing": {
+        "name": "Ostaminen",
+        "description": "Ostotilaukset hyväksynnällä ja tavaran vastaanotto varastoon."
+      },
+      "sales_crm": {
+        "name": "Myynti ja CRM",
+        "description": "Liidit ensimmäisestä yhteydenotosta voittoon ja myyntitilaukset täyttöprosessin kautta."
+      },
+      "manufacturing": {
+        "name": "Valmistus",
+        "description": "Materiaaliluettelot ja työtilaukset, jotka kuluttavat komponentteja ja tuottavat varastoa."
+      },
+      "hr_payroll": {
+        "name": "HR ja palkanlaskenta",
+        "description": "Työntekijätiedot, vapaahakemukset ja kuukausittaiset palkanlaskennat."
+      },
+      "pos": {
+        "name": "Vähittäiskauppa (POS)",
+        "description": "Kassa, vuorot päivän lopun raporteineen, palautukset sekä varaston ja kassan järjestelyt."
+      },
+      "ecommerce": {
+        "name": "Verkkokauppa",
+        "description": "Yhdistä markkinapaikat saadaksesi tilauksia ja kasvattaaksesi varastotasoja."
+      },
+      "bi_analytics": {
+        "name": "Edistynyt BI",
+        "description": "Rakenna omat raporttisi ja hallintapaneelisi samoista luvuista, joita muu sovellus käyttää."
+      }
+    }
+  },
+  "assistant": {
+    "title": "AI Assistant",
+    "intro": "Kysy mitä tahansa, mitä muuten etsisit tai klikkaisit läpi. Voin näyttää tietueita taulukoina, piirtää kaavioita ja valmistella muutoksia hyväksyttäväksi. Voin tehdä juuri sen, mitä sinulle sallitaan.",
+    "newChat": "Uusi keskustelu",
+    "noConversations": "Ei vielä keskusteluja.",
+    "delete": "Poista keskustelu",
+    "confirmDelete": "Napsauta uudelleen poistaaksesi",
+    "placeholder": "Kysy kysymys tai kuvaile, mitä haluat tehtävän...",
+    "send": "Lähetä",
+    "thinking": "Työskentelen sen parissa...",
+    "sources": "Lähteet:",
+    "footnote": "Mikään ei muutu ennen kuin hyväksyt sen. Kaikki hyväksymäsi kirjataan tarkastuslokiin.",
+    "errors": {
+      "send": "Jokin meni pieleen eikä viestiisi vastattu. Yritä uudelleen.",
+      "resolve": "Tätä ei voitu suorittaa. Yritä uudelleen."
+    },
+    "values": {
+      "yes": "Kyllä",
+      "no": "Ei",
+      "items": "Ei tuotteita | {count} kohde | {count} tuotteita",
+      "count": "Kreivi"
+    },
+    "series": {
+      "monthly_revenue": "Kuukausitulot",
+      "revenue_by_customer": "Asiakaskohtainen liikevaihto",
+      "spend_by_vendor": "Kulut myyjän mukaan"
+    },
+    "proposal": {
+      "status": {
+        "pending": "Odotan hyväksyntääsi",
+        "executed": "Valmista",
+        "failed": "Hyväksytty, mutta sitä ei voitu toteuttaa",
+        "rejected": "Hylätty"
+      },
+      "approve": "Hyväksy",
+      "reject": "Hylkää",
+      "nothingYet": "Mikään ei ole vielä muuttunut.",
+      "noPermission": "Sinulla ei ole lupaa hyväksyä tätä. Joku, jolla on, voi hyväksyä sen.",
+      "failedBecause": "Mikään ei muuttunut. Syy:",
+      "doneBy": "Toteutettu {user}:n toimesta.",
+      "seeAudit": "Katso se tarkastuslokista"
+    },
+    "examples": {
+      "overdue": "Mitkä asiakaslaskut ovat myöhässä?",
+      "cash": "Mikä on käteisemme ja pankkisaldomme?",
+      "topCustomers": "Näytä parhaat asiakkaamme laskutetun summan mukaan kaaviona",
+      "accounts": "Kuinka monta tiliä meillä on kutakin tyyppiä? Piirrä kaavio",
+      "newItem": "Lisää uusi kohde luetteloon",
+      "newInvoice": "Luo lasku asiakkaalle",
+      "lowStock": "Mitkä tuotteet ovat vähissä varastossa?",
+      "leave": "Näytä päätöstä odottavat lomapyynnöt"
+    },
+    "progress": {
+      "describe": "Tarkistaa, miten {resource} on rakennettu",
+      "query": "Etsin ylös {resource}",
+      "record": "Levyn avaaminen {resource}",
+      "summarize": "Yhteenveto {resource}",
+      "propose": "Ehdotuksen valmistelu: {action}",
+      "metric": "{name} laskeminen",
+      "series": "Kaavion rakentaminen: {name}",
+      "reading": "Tulosten lukeminen"
+    }
+  }
+}

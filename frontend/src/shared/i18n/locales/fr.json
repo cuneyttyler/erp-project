@@ -1,0 +1,932 @@
+{
+  "app": {
+    "name": "ERPIntel"
+  },
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "plugins": "Plugins",
+    "settings": "Paramètres",
+    "entities": "Entités",
+    "accounts": "Plan comptable",
+    "journalEntries": "Entrées de journal",
+    "trialBalance": "Balance de vérification",
+    "parties": "Clients/Fournisseurs",
+    "invoices": "Factures",
+    "bills": "Factures",
+    "aging": "Vieillissement",
+    "items": "Catalogue d'articles",
+    "warehouses": "Entrepôts",
+    "stockLevels": "Niveaux de stocks",
+    "purchaseOrders": "Bons de commande",
+    "leads": "Pistes",
+    "salesOrders": "Commandes clients",
+    "boms": "Nomenclatures",
+    "workOrders": "Bons de travail",
+    "employees": "Employés",
+    "leaveRequests": "Demandes de congé",
+    "payrollRuns": "Exécutions de paie",
+    "posCheckout": "Commander",
+    "posShifts": "Changements",
+    "posSetup": "Configuration du magasin/caisse",
+    "ecommerceAccounts": "Connexions au marché",
+    "ecommerceOrders": "Commandes du marché",
+    "biReports": "Rapports",
+    "biDashboards": "Tableaux de bord",
+    "groups": {
+      "finance": "Finances",
+      "inventory": "Inventaire et achats",
+      "sales": "Ventes et CRM",
+      "manufacturing": "Fabrication",
+      "hr": "RH et Paie",
+      "pos": "Vente au détail (PDV)",
+      "ecommerce": "Commerce électronique",
+      "bi": "BI avancée"
+    },
+    "assistant": "Assistant IA",
+    "auditLog": "Journal d'audit",
+    "users": "Utilisateurs et rôles"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue, {name}",
+    "refresh": "Actualiser",
+    "customize": "Personnaliser",
+    "emptyTitle": "Votre tableau de bord n'a pas de widgets",
+    "emptyBody": "Choisissez ce que vous voulez voir lorsque vous vous connectez.",
+    "addWidgets": "Ajouter des widgets"
+  },
+  "header": {
+    "newEntity": "Ajouter une entreprise",
+    "entityCode": "Code (par exemple B)",
+    "entityName": "Nom de l'entreprise"
+  },
+  "common": {
+    "create": "Créer",
+    "close": "Fermer",
+    "noData": "Aucune donnée.",
+    "label": "Étiquette",
+    "value": "Valeur",
+    "noRecords": "Aucun enregistrement.",
+    "save": "Enregistrer",
+    "no": "Non",
+    "yes": "Oui",
+    "delete": "Supprimer",
+    "balance": "Solde",
+    "dueDate": "Date d'échéance",
+    "lineDescription": "Description de la ligne",
+    "selectVendor": "Sélectionnez un fournisseur",
+    "createDraft": "Créer un brouillon",
+    "addLine": "+ Ajouter une ligne",
+    "unitPrice": "Prix unitaire",
+    "vendor": "Vendeur",
+    "description": "Descriptif",
+    "send": "Envoyer",
+    "quantity": "Quantité",
+    "total": "Total",
+    "status": "Statut",
+    "selectCustomer": "Sélectionnez un client",
+    "customer": "Client",
+    "accountName": "Nom du compte",
+    "code": "Coder",
+    "type": "Tapez",
+    "currency": "Devise",
+    "active": "Actif",
+    "add": "Ajouter",
+    "unit": "Unité",
+    "sku": "UGS",
+    "name": "Nom",
+    "selectAccount": "Sélectionnez un compte",
+    "credit": "Crédit",
+    "date": "Date",
+    "debit": "Débit",
+    "email": "Courriel",
+    "loading": "Chargement...",
+    "select": "Sélectionnez",
+    "platform": "Plateforme",
+    "company": "Entreprise",
+    "warehouse": "Entrepôt",
+    "item": "Article",
+    "createdAt": "Créé",
+    "error": "Erreur",
+    "selectEmployee": "Sélectionnez un employé",
+    "start": "Commencer",
+    "employee": "Employé",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "end": "Fin",
+    "days": "Jours",
+    "selectWarehouse": "Sélectionnez un entrepôt",
+    "selectItem": "Sélectionnez un élément",
+    "store": "Magasin",
+    "till": "Jusqu'à",
+    "selectTill": "Sélectionnez une caisse",
+    "ordered": "Commandé",
+    "remaining": "Restant",
+    "confirm": "Confirmer",
+    "edit": "Modifier",
+    "addNew": "Ajouter un nouveau",
+    "cancel": "Annuler",
+    "amount": "Montant"
+  },
+  "login": {
+    "invalid": "Nom d'utilisateur/e-mail ou mot de passe incorrect.",
+    "username": "Nom d'utilisateur ou e-mail",
+    "submit": "Connectez-vous",
+    "password": "Mot de passe",
+    "forgotLink": "Mot de passe oublié ?",
+    "forgotTitle": "Réinitialisez votre mot de passe",
+    "forgotSubtitle": "Entrez votre nom d'utilisateur ou votre adresse e-mail et nous vous enverrons un lien de réinitialisation de mot de passe.",
+    "forgotSubmit": "Envoyer le lien de réinitialisation",
+    "forgotSent": "Si un compte actif avec un e-mail correspond, un lien de réinitialisation du mot de passe a été envoyé.",
+    "backToLogin": "Retour à la connexion",
+    "resetTitle": "Définir un nouveau mot de passe",
+    "resetNewPassword": "Nouveau mot de passe",
+    "resetConfirmPassword": "Confirmer le nouveau mot de passe",
+    "resetSubmit": "Mettre à jour le mot de passe",
+    "resetMismatch": "Les mots de passe ne correspondent pas.",
+    "resetTooShort": "Le mot de passe doit comporter au moins 6 caractères.",
+    "resetSuccess": "Votre mot de passe a été mis à jour. Vous pouvez maintenant vous connecter.",
+    "resetInvalid": "Ce lien de réinitialisation est invalide ou a expiré."
+  },
+  "landing": {
+    "nav": {
+      "modules": "Modules",
+      "assistant": "Assistant IA",
+      "control": "Contrôle",
+      "plans": "Forfaits",
+      "roadmap": "Feuille de route",
+      "faq": "FAQ",
+      "signIn": "Connectez-vous",
+      "signUp": "S'inscrire"
+    },
+    "hero": {
+      "eyebrow": "ERP pour petites et moyennes entreprises",
+      "title": "Dirigez toute l’entreprise à partir d’un seul endroit et demandez simplement ce dont vous avez besoin.",
+      "body": "ERPIntel regroupe les finances, les stocks, les achats, les ventes, la production, les ressources humaines et la vente au détail dans un seul système. Un assistant IA est intégré à tout cela : il recherche les choses, dessine le graphique et prépare le travail que vous devez approuver.",
+      "primary": "Commencez l'essai gratuit d'un mois",
+      "secondary": "Voir les forfaits",
+      "imageAlt": "Le tableau de bord ERPIntel : trésorerie, revenus, créances et dettes sous forme de chiffres, un graphique des revenus et des dépenses et une liste des éléments nécessitant une attention particulière.",
+      "imageNote": "Les écrans de cette page affichent des exemples de données."
+    },
+    "facts": [
+      {
+        "value": "12",
+        "label": "plugins que vous pouvez ajouter ou supprimer"
+      },
+      {
+        "value": "130+",
+        "label": "actions, chacune utilisable par l'assistant"
+      },
+      {
+        "value": "47",
+        "label": "widgets de tableau de bord parmi lesquels choisir"
+      },
+      {
+        "value": "TR / FR",
+        "label": "Turc et anglais, partout"
+      }
+    ],
+    "modules": {
+      "title": "Tout ce qui fait fonctionner une entreprise en croissance",
+      "body": "Chaque zone est un plugin. Installez ceux que vous utilisez, supprimez ceux que vous n'utilisez pas et ajoutez-en d'autres à mesure que l'entreprise se développe. Ils partagent tous un ensemble de livres et un ensemble de registres.",
+      "items": {
+        "ledger": {
+          "title": "Grand livre général",
+          "body": "Plan comptable basé sur le Tekdüzen Hesap Planı, les écritures de journal, la balance de vérification et la consolidation multi-entreprises."
+        },
+        "receivables": {
+          "title": "Créances et dettes",
+          "body": "Clients et fournisseurs, factures et factures, paiements partiels et classement par jours de retard."
+        },
+        "inventory": {
+          "title": "Inventaire",
+          "body": "Plusieurs entrepôts, niveaux de stock qui suivent chaque réception, prélèvement et transfert, et avertissements de stock faible."
+        },
+        "purchasing": {
+          "title": "Achats",
+          "body": "Bons de commande avec un seuil d'approbation, entrée de marchandises en stock et facture fournisseur créée pour vous."
+        },
+        "sales": {
+          "title": "Ventes et CRM",
+          "body": "Conduit du premier contact au gagné, et les commandes clients de la confirmation à l'expédition."
+        },
+        "manufacturing": {
+          "title": "Fabrication",
+          "body": "Factures de matériaux et bons de travail qui consomment des composants et mettent en stock des produits finis."
+        },
+        "hr": {
+          "title": "RH et paie",
+          "body": "Dossiers des employés, demandes de congés et paie mensuelle avec primes SGK, impôt sur le revenu et droit de timbre calculés."
+        },
+        "pos": {
+          "title": "Vente au détail (PDV)",
+          "body": "Paiement avec paiements fractionnés, équipes et rapports de fin de journée, retours et vente via une connexion perdue."
+        },
+        "ecommerce": {
+          "title": "Commerce électronique",
+          "body": "Connectez une place de marché pour transmettre les commandes sous forme de commandes clients et envoyer les niveaux de stock."
+        },
+        "bi": {
+          "title": "Rapports et BI",
+          "body": "Créez vos propres graphiques et tableaux de bord à partir des mêmes chiffres que ceux utilisés par le reste du système."
+        },
+        "companies": {
+          "title": "Entreprises",
+          "body": "Gérez plusieurs entités juridiques sous un seul compte, chacune avec ses propres livres, et basculez entre elles en un clic."
+        },
+        "catalog": {
+          "title": "Catalogue d'articles",
+          "body": "Une liste des produits et services que vous achetez, stockez, fabriquez et vendez, partagée par tous les autres domaines."
+        }
+      }
+    },
+    "assistant": {
+      "eyebrow": "Assistant IA",
+      "title": "Demandez-le au lieu de cliquer dessus",
+      "body": "L'assistant peut faire ce que vous pouvez faire sur les écrans, décrits en langage simple, en turc ou en anglais.",
+      "points": [
+        {
+          "title": "Des réponses que vous pouvez vérifier",
+          "body": "Les chiffres proviennent de vos dossiers et sont présentés sous forme de tableau ou de graphique à côté de la réponse, avec un lien vers l'écran d'où ils proviennent."
+        },
+        {
+          "title": "Travail, préparé pour vous",
+          "body": "Demandez-lui de créer une facture, d'approuver un congé ou de corriger un dossier. Il prépare le changement et vous montre exactement ce qu'il va faire."
+        },
+        {
+          "title": "Rien n'arrive sans toi",
+          "body": "Chaque changement attend votre approbation. Il s'exécute ensuite sous votre nom et vos autorisations, et apparaît dans le journal d'audit."
+        }
+      ],
+      "examplesTitle": "Ce que les gens demandent",
+      "examples": [
+        "Quelles factures clients sont en retard ?",
+        "Afficher les revenus par mois pour cette année sous forme de graphique",
+        "Créer une facture pour Anadolu Yapı pour 12 palettes",
+        "Quels articles seront épuisés cette semaine ?"
+      ],
+      "imageAlt": "Une conversation avec l'assistant : une question sur les factures en retard répondue avec un tableau, un graphique des revenus et une proposition de facture en attente d'approbation."
+    },
+    "control": {
+      "eyebrow": "Contrôle",
+      "title": "Vous décidez qui peut faire quoi et vous pouvez voir ce qui a été fait",
+      "permissions": {
+        "title": "Des autorisations adaptées à votre façon de travailler",
+        "body": "Chaque action dans le système, de la consultation d'un rapport à la publication d'une entrée de journal, peut être accordée ou refusée. Regroupez les actions en autorisations, les autorisations en rôles et attribuez des rôles aux personnes. L'assistant est tenu aux mêmes règles."
+      },
+      "audit": {
+        "title": "Un journal d'audit complet, avec annulation",
+        "body": "Chaque modification est enregistrée : qui l'a effectuée, quand, manuellement ou par l'intermédiaire de l'assistant, et à quoi ressemblait l'enregistrement avant et après. Les erreurs peuvent être annulées à partir du journal, et l'annulation est également enregistrée.",
+        "imageAlt": "Le journal d'audit : une liste d'actions avec la personne, le canal (manuel ou assistant IA), l'enregistrement et un bouton Annuler."
+      },
+      "plugins": {
+        "title": "Uniquement les écrans dont vous avez besoin",
+        "body": "Ajoutez ou supprimez un plugin et ses pages, widgets de tableau de bord et capacités d'assistant apparaissent ou disparaissent ensemble. Vos données restent en place dans les deux cas.",
+        "imageAlt": "La page des plugins : une fiche pour chaque plugin avec ses pages et un bouton Ajouter ou Supprimer."
+      }
+    },
+    "safety": {
+      "title": "Comment une demande à l'assistant devient un changement",
+      "steps": [
+        {
+          "title": "Vous demandez",
+          "body": "Dans vos propres mots, dans la langue dans laquelle vous travaillez."
+        },
+        {
+          "title": "Il vérifie",
+          "body": "Il trouve les enregistrements réels et valide le changement par rapport aux mêmes règles que les écrans."
+        },
+        {
+          "title": "Vous approuvez",
+          "body": "Vous voyez l'action, l'enregistrement et chaque valeur qui va changer, et choisissez Approuver ou Rejeter."
+        },
+        {
+          "title": "C'est enregistré",
+          "body": "La modification est effectuée sous votre nom, enregistrée et peut être annulée."
+        }
+      ]
+    },
+    "plans": {
+      "eyebrow": "Forfaits et plugins inclus",
+      "title": "Plans transparents avec plugins inclus",
+      "body": "Chaque plan comprend la comptabilité de base, la conformité GİB ​​turque, l'assistant Base AI et l'importation de données en 1 jour. Commencez par un essai gratuit d'un mois.",
+      "perUser": "par mois (+ TVA) • 1 mois d'essai gratuit",
+      "indicative": "Les chiffres TRY sont indicatifs : 1 USD = 38,00 TRY ; le prépaiement annuel donne 12 mois pour le prix de 10.",
+      "addOn": "Besoin d'un module supplémentaire (CRM, HR/SGK, POS, E-Commerce, Advanced BI) ? Ajoutez-le à un tarif forfaitaire par utilisateur.",
+      "popular": "Le plus populaire",
+      "cta": "Commencez l'essai gratuit d'un mois",
+      "tiers": [
+        {
+          "key": "starter",
+          "name": "Débutant : Micro Atelier",
+          "audience": "1 à 5 utilisateurs • CNC, laser et ateliers",
+          "price": "250 $/mois",
+          "features": [
+            "Core Finance & Pack GİB turc",
+            "Assistant IA de base",
+            "1 plugin au choix (inventaire ou bons de travail)",
+            "Importation de données sur 1 jour"
+          ]
+        },
+        {
+          "key": "growth",
+          "name": "Catégorie 1 : KOBİ / Job-Shop",
+          "audience": "5 à 15 utilisateurs • Fabrication sur commande",
+          "price": "490 $/mois",
+          "features": [
+            "Tout dans Starter",
+            "Inclus : fabrication (nomenclature et coût des rebuts)",
+            "Inclus : Achats / Approvisionnement",
+            "Inclus : WMS de base"
+          ]
+        },
+        {
+          "key": "professional",
+          "name": "Catégorie 2 : OSB de taille moyenne",
+          "audience": "15 à 40 utilisateurs • Usines de production en série",
+          "price": "1 250 $/mois",
+          "features": [
+            "Tout en catégorie 1",
+            "Inclus : MRP multiligne et WMS complet avec codes-barres",
+            "Inclus : Ventes & CRM + RH & Paie (SGK)",
+            "Inclus : 2 500 crédits d'action IA mensuels",
+            "Éligible au KOSGEB Transformation Digitale"
+          ]
+        },
+        {
+          "key": "enterprise",
+          "name": "Catégorie 3 : Entreprise",
+          "audience": "Plus de 40 utilisateurs • Suivi multi-usines et lots",
+          "price": "2 600 $/mois",
+          "features": [
+            "Tous les plugins inclus (projets et BI avancé)",
+            "Inclus : agents IA illimités",
+            "Inclus : lot/expiration et synchronisation multi-usines",
+            "Option EDI/API personnalisée et GPU sur site"
+          ]
+        }
+      ]
+    },
+    "roadmap": {
+      "eyebrow": "Feuille de route",
+      "title": "Qu'y a-t-il ici aujourd'hui et quelle est la prochaine étape",
+      "body": "Nous préférons vous le dire clairement plutôt que de le découvrir plus tard.",
+      "today": {
+        "title": "Disponible aujourd'hui",
+        "items": [
+          "Grand livre, créances et dettes, multi-sociétés",
+          "Inventaire, achats, ventes et CRM, fabrication",
+          "RH et paie, points de vente au détail, synchronisation du marché",
+          "Assistant IA avec tableaux, graphiques et approbations",
+          "Rôles et autorisations, journal d'audit avec annulation",
+          "Tableau de bord et plugins configurables"
+        ]
+      },
+      "next": {
+        "title": "À venir ensuite",
+        "items": [
+          "Documents électroniques turcs : e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
+          "Déclarations SGK e-Bildirge et KDV",
+          "Migration depuis Logo et Mikro",
+          "Agents IA programmés qui fonctionnent de manière autonome",
+          "Gestion de projet",
+          "Authentification unique"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Questions que les gens posent en premier",
+      "items": [
+        {
+          "q": "L’IA peut-elle modifier mes données d’elle-même ?",
+          "a": "Non. Il peut lire ce que vous êtes autorisé à lire et préparer les modifications que vous êtes autorisé à apporter, mais chaque modification attend qu'une personne l'approuve. Les modifications approuvées sont exécutées sous le nom de cette personne et sont consignées dans le journal d'audit."
+        },
+        {
+          "q": "L’IA invente-t-elle des chiffres ?",
+          "a": "Les chiffres et les graphiques sont calculés par le système à partir de vos enregistrements, et non écrits par l'IA, et chaque réponse montre le tableau ou le graphique sur lequel elle est basée. Vous devez toujours le traiter comme un assistant : vérifiez le tableau à côté d'une réponse avant d'agir en conséquence."
+        },
+        {
+          "q": "Dois-je utiliser tous les modules ?",
+          "a": "Non, chaque zone est un plugin. Commencez par les finances et ajoutez les stocks, les ventes ou la paie lorsque vous en avez besoin. La suppression d'un plugin masque ses écrans sans supprimer aucune donnée."
+        },
+        {
+          "q": "Est-il prêt pour l'e-Fatura et l'e-Defter turcs ?",
+          "a": "Pas encore. La comptabilité suit le Tekdüzen Hesap Planı et la paie suit les règles turques, mais le dépôt direct de documents électroniques auprès du GİB est toujours en cours de construction. C'est le premier élément de la feuille de route."
+        },
+        {
+          "q": "Puis-je réparer une erreur ?",
+          "a": "Habituellement, oui. La création, la modification et la suppression d'enregistrements peuvent être annulées à partir du journal d'audit, tout comme des étapes telles que l'envoi d'une facture ou l'approbation d'une demande. Les actions qui déplacent des stocks ou de l'argent, telles que la réception de marchandises ou une vente au point de vente, sont corrigées par un retour ou une écriture de correction."
+        },
+        {
+          "q": "Qui peut voir quoi ?",
+          "a": "Vous décidez, action par action. Une personne non autorisée à consulter les factures ne peut pas les voir sur les écrans, dans le tableau de bord, dans le journal d'audit ou via l'assistant."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Voyez-le avec votre propre entreprise",
+      "body": "Connectez-vous pour explorer le système.",
+      "primary": "Connectez-vous"
+    },
+    "footer": {
+      "tagline": "Un système pour toute l’entreprise, avec un assistant intégré.",
+      "rights": "Tous droits réservés."
+    },
+    "signup": {
+      "title": "Créez votre compte d'essai gratuit d'un mois",
+      "subtitle": "Tous les plugins sont débloqués pendant 30 jours. Aucune carte de crédit requise.",
+      "companyName": "Nom de l'entreprise",
+      "username": "Nom d'utilisateur",
+      "email": "Courriel",
+      "password": "Mot de passe (min 6 caractères)",
+      "plan": "Forfait sélectionné",
+      "submit": "Créer un compte et démarrer",
+      "submitting": "Préparer votre espace de travail isolé (15 à 30 s)...",
+      "error": "Impossible de créer un compte.",
+      "passwordConfirm": "Confirmer le mot de passe",
+      "passwordMismatch": "Les mots de passe ne correspondent pas.",
+      "createdTitle": "Votre compte a été créé !",
+      "emailSentNotice": "Un e-mail de confirmation a été envoyé à {email}.",
+      "linkNotice": "Vous pouvez cliquer sur le lien de confirmation ci-dessous pour vérifier votre e-mail.",
+      "confirmationLinkLabel": "Lien de confirmation :",
+      "continueSetup": "Continuer vers la configuration →"
+    },
+    "migration": {
+      "eyebrow": "Importation de données sur 1 jour",
+      "title": "Importez facilement vos données depuis votre logiciel existant",
+      "body": "Importez des clients, des fournisseurs, des catalogues d'articles et un plan comptable depuis Logo, Netsis, Mikro, SAP Business One ou Excel/CSV en quelques minutes, sans mois de conseil.",
+      "sources": [
+        "Logo (Tigre / GO / Netsis)",
+        "Netsis",
+        "Mikro (Courir / Sauter / Voler)",
+        "SAP Business One",
+        "Excel/CSV/JSON"
+      ],
+      "steps": [
+        {
+          "title": "1. Téléchargez ou collez votre liste",
+          "body": "Déposez une exportation Excel, CSV ou JSON directement depuis votre ERP ou feuille de calcul actuel."
+        },
+        {
+          "title": "2. Cartographie automatique des champs",
+          "body": "ERPIntel reconnaît automatiquement les colonnes Logo, Netsis, Mikro et SAP B1 et valide les identifiants fiscaux, les SKU et les unités."
+        },
+        {
+          "title": "3. Vivez en un jour",
+          "body": "Vos clients, fournisseurs, produits et comptes historiques sont importés proprement afin que votre équipe démarre le jour même."
+        }
+      ]
+    }
+  },
+  "setup": {
+    "stepCounter": "Étape {current} de {total}",
+    "nextStep": "Étape suivante",
+    "back": "Retour",
+    "finishSetup": "Terminer la configuration et le lancement",
+    "errorSaving": "Impossible d'enregistrer la configuration d'intégration.",
+    "step1": {
+      "eyebrow": "Configuration initiale • Sélection du plugin",
+      "title": "Quels plugins devons-nous activer pour votre entreprise ?",
+      "description": "La comptabilité de base, la conformité GİB ​​turque et l'assistant AI sont toujours inclus. Sélectionnez les modules dont vous avez besoin ci-dessous et cliquez sur la flèche pour continuer.",
+      "inputPlaceholder": "Plugins de recherche ou de filtrage (par exemple Fabrication, Inventaire, RH)..."
+    },
+    "step2": {
+      "eyebrow": "Configuration initiale • Importation de données",
+      "title": "Importez des données depuis votre logiciel existant",
+      "description": "Collez des lignes ou téléchargez une exportation depuis Logo, Netsis, Mikro, SAP Business One ou Excel/CSV. Vous pouvez également ignorer et importer plus tard."
+    },
+    "packages": {
+      "inventory": {
+        "title": "Inventaire et WMS",
+        "desc": "Stock multi-entrepôts, code barre et déménagements"
+      },
+      "purchasing": {
+        "title": "Achats",
+        "desc": "Fournisseurs, bons de commande et approbations"
+      },
+      "sales_crm": {
+        "title": "Ventes et CRM",
+        "desc": "Prospects, devis et commandes clients"
+      },
+      "manufacturing": {
+        "title": "Fabrication (MRP)",
+        "desc": "Nomenclatures, bons de travail et rebuts"
+      },
+      "hr_payroll": {
+        "title": "RH et Paie",
+        "desc": "Salariés, demandes de congés et paie SGK"
+      },
+      "pos": {
+        "title": "PLV/Vente au détail",
+        "desc": "Caisse, quarts de travail et résilience hors ligne"
+      },
+      "ecommerce": {
+        "title": "Commerce électronique",
+        "desc": "Synchronisation des commandes sur la place de marché et la vitrine"
+      },
+      "bi_analytics": {
+        "title": "BI et analyses avancées",
+        "desc": "Rapports personnalisés, tableaux de bord et prévisions"
+      }
+    },
+    "trialBanner": "Essai gratuit d'un mois • Tous les plugins débloqués",
+    "trialHeaderBadge": "Essai (Fin : {date})"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérez vos informations de profil, votre mot de passe et l'importation des données de votre entreprise.",
+    "tabs": {
+      "profile": "Informations sur le profil",
+      "billing": "Abonnement et paiements",
+      "dataImport": "Importation de données"
+    },
+    "profile": {
+      "heading": "Informations sur le profil",
+      "subheading": "Mettez à jour votre nom, votre adresse e-mail et la langue de l'interface.",
+      "username": "Nom d'utilisateur",
+      "email": "Courriel",
+      "firstName": "Prénom",
+      "lastName": "Nom de famille",
+      "language": "Langue préférée",
+      "trialUntil": "Essai jusqu'au {date}",
+      "saveBtn": "Enregistrer le profil",
+      "saved": "Profil mis à jour.",
+      "saveError": "Impossible de mettre à jour le profil."
+    },
+    "password": {
+      "heading": "Changer le mot de passe",
+      "subheading": "Laissez vide si vous ne souhaitez pas modifier votre mot de passe.",
+      "current": "Mot de passe actuel",
+      "new": "Nouveau mot de passe",
+      "confirm": "Confirmer le nouveau mot de passe",
+      "required": "Veuillez saisir votre mot de passe actuel et votre nouveau mot de passe.",
+      "mismatch": "Les nouveaux mots de passe ne correspondent pas.",
+      "tooShort": "Le nouveau mot de passe doit comporter au moins 6 caractères.",
+      "saveBtn": "Mettre à jour le mot de passe",
+      "saved": "Mot de passe mis à jour.",
+      "saveError": "Impossible de mettre à jour le mot de passe."
+    },
+    "billing": {
+      "currentHeading": "Abonnement actuel",
+      "activePlanLabel": "Régime actif",
+      "renewsOn": "Fin de la période : {date}",
+      "cancelBtn": "Annuler l'abonnement",
+      "cancelSuccess": "Abonnement annulé.",
+      "checkoutHeading": "Choisissez un forfait et payez avec Paddle",
+      "checkoutSubheading": "Sélectionnez une facturation mensuelle ou annuelle (20 % de réduction sur les forfaits annuels).",
+      "monthly": "Mensuel",
+      "annualDiscount": "Annuel (20 % de rabais)",
+      "perMonth": "/mois",
+      "perYear": "/ année",
+      "paddleTitle": "Paiement sécurisé à la pagaie",
+      "paddleDesc": "Carte, Apple Pay, Google Pay et facture fiscale automatisée gérées en toute sécurité par Paddle.",
+      "totalLabel": "Total",
+      "payBtn": "Payez avec Paddle & Activate",
+      "alreadyActiveBtn": "Plan actif actuel",
+      "processing": "Traitement...",
+      "paymentSuccess": "Le paiement a réussi et votre abonnement est désormais actif.",
+      "paymentError": "Le paiement n'a pas pu être effectué.",
+      "historyHeading": "Historique des paiements",
+      "noHistory": "Aucun paiement enregistré pour l'instant.",
+      "colDate": "Date",
+      "colPlan": "Planifier",
+      "colAmount": "Montant",
+      "colCard": "Carte",
+      "colRef": "Référence",
+      "colStatus": "Statut"
+    }
+  },
+  "dataImport": {
+    "pageTitle": "Importation de données (Logo / Netsis / Mikro / SAP B1)",
+    "pageSubtitle": "Importez vos enregistrements ERP ou Excel/CSV existants (Clients/Fournisseurs, Articles, Plan comptable) dans ERPIntel en une journée.",
+    "dataTypeLabel": "Type de données :",
+    "types": {
+      "auto": "Détection automatique",
+      "parties": "Clients / Fournisseurs (Parties)",
+      "items": "Articles / Produits",
+      "accounts": "Plan comptable"
+    },
+    "loadSample": "Essayez avec des exemples de données",
+    "pastePlaceholder": "Collez ici les lignes CSV, séparées par des points-virgules, par des tabulations ou JSON exportées (avec les en-têtes de colonne dans la première ligne).\nExemple :\nNom, numéro d'identification fiscale, téléphone, e-mail\nBull Metal A.Ş., 1234567890, 0533 709 8954, info{'@'}bullmetal.net",
+    "modes": {
+      "file": "Fichier/Coller du texte",
+      "database": "Connexion directe à la base de données"
+    },
+    "db": {
+      "urlLabel": "URL de connexion à la base de données (facultatif si hôte/utilisateur renseigné ci-dessous)",
+      "urlPlaceholder": "postgresql://utilisateur:mot de passe{'@'}hôte:5432/erp_db",
+      "typeLabel": "Type de base de données",
+      "hostLabel": "Hôte",
+      "portLabel": "Port",
+      "nameLabel": "Nom de la base de données",
+      "userLabel": "Nom d'utilisateur",
+      "passwordLabel": "Mot de passe",
+      "tableLabel": "Nom de la table (par exemple LG_001_CLCARD, TBLCASABIT, OCRD)",
+      "queryLabel": "Ou requête SELECT en lecture seule (facultatif)",
+      "queryPlaceholder": "SELECT CODE, DEFINITION_, TAXNR, TELNRS1, EMAILADDR FROM LG_001_CLCARD",
+      "fetchImportBtn": "Connectez et importez une base de données entière",
+      "wholeDbHint": "Toutes les tables de la base de données connectée (clients, articles, comptes) seront découvertes et importées automatiquement.",
+      "missingTarget": "Veuillez fournir une URL de base de données ou des détails de connexion à l'hôte."
+    },
+    "uploadFile": "2. Choisissez un fichier Excel/CSV/JSON sur votre ordinateur",
+    "importBtn": "Importer des données",
+    "importing": "Importation...",
+    "successSummary": "Importation {type} terminée : {created} créé, {updated} mis à jour, {skipped} ignoré.",
+    "errors": {
+      "emptyInput": "Veuillez coller les données ou sélectionner un fichier à importer.",
+      "failed": "L'importation des données a échoué."
+    },
+    "sourceQuestion": "1. Dans quel logiciel vos dossiers se trouvent-ils actuellement ?",
+    "loadSampleHint": "Remplit un exemple d'exportation prêt à l'emploi pour le logiciel sélectionné afin que vous puissiez tester l'importation",
+    "orPasteHint": "— ou collez votre liste de clients/articles directement dans la case ci-dessous —",
+    "expectedFieldsLabel": "Champs pris en charge (colonnes) :",
+    "fields": {
+      "partyName": "Nom de l’entreprise/partie",
+      "partyType": "Type (Client/Fournisseur)",
+      "taxId": "Numéro d'identification fiscale (VKN / TCKN)",
+      "phone": "Téléphone",
+      "email": "Courriel",
+      "sku": "UGS/Code article",
+      "itemName": "Nom de l'article",
+      "unit": "Unité (pièces, kg...)",
+      "accountCode": "Code de compte",
+      "accountName": "Nom du compte",
+      "accountType": "Type de compte"
+    }
+  },
+  "legal": {
+    "backHome": "Retour à la maison",
+    "lastUpdated": "Dernière mise à jour : 30 novembre 2026",
+    "footer": {
+      "product": "Produit",
+      "legal": "Juridique et facturation",
+      "contact": "Contacter",
+      "privacy": "Politique de confidentialité et KVKK",
+      "terms": "Conditions d'utilisation",
+      "payment": "Conditions de paiement et de facturation"
+    },
+    "privacy": {
+      "title": "Politique de confidentialité et avis KVKK",
+      "sections": [
+        {
+          "heading": "1. Isolation des données et contrôleur",
+          "body": "ERPIntel (https://erpintel.net) isole les enregistrements financiers, d'inventaire, de fabrication et RH de chaque client dans un schéma PostgreSQL dédié (schéma par locataire), conforme à la loi turque KVKK n° 6698."
+        },
+        {
+          "heading": "2. IA et confidentialité des secrets commerciaux",
+          "body": "L'assistant IA respecte les autorisations au niveau des lignes et des rôles et nécessite une confirmation pour les actions de mutation. Les clients Entreprise de catégorie 3 peuvent déployer sur un VPC à locataire unique isolé ou sur un serveur GPU sur site afin que les nomenclatures et les tarifs propriétaires ne quittent jamais leur réseau."
+        },
+        {
+          "heading": "3. Rétention et vos droits",
+          "body": "Vos données restent cryptées tout au long de votre abonnement. Pour les demandes d'accès, d'exportation ou de suppression en vertu de l'article 11 du KVKK, contactez support{'@'}erpintel.net ou +90 533 632 12 54."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "sections": [
+        {
+          "heading": "1. Portée du service et essai gratuit de 30 jours",
+          "body": "ERPIntel fournit des services SaaS cloud et ERP d'entreprise. Chaque espace de travail nouvellement enregistré bénéficie d'un essai gratuit de 30 jours avec tous les plugins débloqués."
+        },
+        {
+          "heading": "2. Sécurité et conformité du compte",
+          "body": "Les clients sont responsables de la sécurité des informations d'identification de l'utilisateur et de l'exactitude des dépôts statutaires (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel maintient un journal d'audit immuable des actions du système et de l'IA."
+        },
+        {
+          "heading": "3. Propriété et loi applicable",
+          "body": "ERPIntel conserve la propriété intellectuelle sur le logiciel de la plateforme ; vous conservez la propriété à 100 % de toutes les données commerciales que vous téléchargez ou importez. Ces conditions sont régies par les lois de la République de Turquie."
+        }
+      ]
+    },
+    "payment": {
+      "title": "Conditions de paiement, d'abonnement et de remboursement",
+      "sections": [
+        {
+          "heading": "1. Prix, devise et facturation",
+          "body": "Les forfaits ERPIntel sont ancrés en USD et facturés en livre turque (TRY) au taux de vente TCMB à la date de facturation (les prix excluent la TVA/KDV). Starter (250 $/mois) et catégorie 1 (490 $/mois) incluent une configuration en libre-service de 0 TL."
+        },
+        {
+          "heading": "2. Prépaiement annuel et plugins complémentaires",
+          "body": "Le prépaiement annuel offre 12 mois pour le prix de 10 (16,7% d'économie). Des plugins facultatifs (CRM, HR/SGK, POS, E-Commerce, Advanced BI) peuvent être ajoutés moyennant des frais mensuels fixes par utilisateur."
+        },
+        {
+          "heading": "3. Annulation et remboursements",
+          "body": "Les forfaits mensuels peuvent être annulés à tout moment avant le prochain cycle de facturation. Aucun frais ne s'applique pendant l'essai gratuit de 30 jours. Les frais d’intégration assistée ou de configuration du GPU d’entreprise sont convenus à l’avance."
+        }
+      ]
+    },
+    "contactPage": {
+      "title": "Contact et démo en direct",
+      "subtitle": "Contactez directement pour toute question sur ERPIntel, la migration de données en 1 jour ou les déploiements de fabrication éligibles au KOSGEB.",
+      "ownerLabel": "Contacter",
+      "phoneLabel": "Téléphone",
+      "emailLabel": "Courriel",
+      "form": {
+        "name": "Nom complet",
+        "company": "Nom de l'entreprise",
+        "phone": "Téléphone",
+        "email": "Courriel",
+        "message": "Votre message/exigences",
+        "submit": "Envoyer un message",
+        "sent": "Merci! Votre message a été reçu et nous vous contacterons sous peu."
+      }
+    },
+    "confirmEmail": {
+      "missing": "Le jeton de confirmation est manquant.",
+      "invalid": "Le lien de confirmation est invalide ou a expiré.",
+      "successTitle": "E-mail confirmé",
+      "successBody": "Votre compte {company} ({username}) est vérifié. Votre essai gratuit d'un mois est actif.",
+      "continueSetup": "Continuer vers la configuration →",
+      "errorTitle": "Échec de la confirmation"
+    }
+  },
+  "table": {
+    "noViews": "Aucune vue enregistrée pour l'instant.",
+    "updateView": "Mettre à jour la vue actuelle",
+    "shared": "Public (partagé)",
+    "newView": "+ Enregistrer comme nouvelle vue",
+    "viewName": "Afficher le nom",
+    "filter": "Filtrer...",
+    "columns": "Colonnes",
+    "views": "Vues",
+    "sharedTag": "(partagé)",
+    "personalTag": "(personnel)",
+    "allColumns": "Toutes les colonnes"
+  },
+  "plugins": {
+    "title": "Plugins",
+    "subtitle": "Chaque page du menu de gauche provient d'un plugin. Ajoutez ceux que votre entreprise utilise, supprimez ceux qu'elle n'utilise pas et choisissez les widgets qui apparaissent sur votre tableau de bord.",
+    "system": "Système",
+    "tabs": {
+      "plugins": "Plugins",
+      "widgets": "Widgets du tableau de bord"
+    },
+    "readOnly": "Seul un administrateur peut ajouter ou supprimer des plugins. Vous pouvez toujours organiser vos propres widgets de tableau de bord.",
+    "search": "Plugins de recherche",
+    "filters": {
+      "all": "Tout",
+      "installed": "Installé",
+      "available": "Non installé"
+    },
+    "noMatches": "Rien ne correspond à votre recherche.",
+    "sections": {
+      "core": "Noyau",
+      "packages": "Forfaits"
+    },
+    "status": {
+      "installed": "Installé",
+      "notInstalled": "Non installé",
+      "notLicensed": "Pas dans votre abonnement"
+    },
+    "widgetCount": "Aucun widget de tableau de bord | {count} widget de tableau de bord | {count} widgets du tableau de bord",
+    "actions": {
+      "add": "Ajouter",
+      "remove": "Supprimer"
+    },
+    "removeNote": "La suppression d'un plugin masque ses pages et ses widgets de tableau de bord pour tous les membres de votre entreprise. Aucune donnée n'est supprimée et son ajout restaure tout tel qu'il était.",
+    "errors": {
+      "toggle": "Le plugin n'a pas pu être modifié. Essayer à nouveau.",
+      "layout": "La présentation de votre tableau de bord n'a pas pu être enregistrée. Essayer à nouveau."
+    },
+    "widgets": {
+      "intro": "Ces paramètres vous appartiennent uniquement. Faites glisser pour réorganiser ou utilisez les flèches. Les widgets ne sont proposés que pour les plugins installés.",
+      "saving": "Sauvegarde…",
+      "saved": "Toutes les modifications enregistrées",
+      "reset": "Réinitialiser aux valeurs par défaut",
+      "viewPanel": "Afficher le tableau de bord",
+      "onPanel": "Sur votre tableau de bord",
+      "panelEmpty": "Rien sur votre tableau de bord pour l'instant. Ajoutez des widgets dans la liste ci-dessous.",
+      "size": "Largeur du widget",
+      "sizes": {
+        "sm": "Petit : un quart du rang",
+        "md": "Moyen : la moitié du rang",
+        "lg": "Grand : la rangée complète"
+      },
+      "sizeShort": {
+        "sm": "S",
+        "md": "M",
+        "lg": "L"
+      },
+      "moveUp": "Monter",
+      "moveDown": "Descendre",
+      "remove": "Supprimer du tableau de bord",
+      "available": "Disponible pour ajouter",
+      "search": "Widgets de recherche",
+      "allAdded": "Chaque widget est déjà sur votre tableau de bord.",
+      "pluginRemoved": "Plugin non installé"
+    },
+    "catalog": {
+      "entities": {
+        "name": "Entreprises",
+        "description": "Gérez les entités juridiques qui tiennent leurs propres livres sous votre compte."
+      },
+      "general_ledger": {
+        "name": "Grand livre général",
+        "description": "Plan comptable, écritures de journal et balance de vérification."
+      },
+      "receivables_payables": {
+        "name": "Créances et dettes",
+        "description": "Clients et fournisseurs, factures de vente, factures des fournisseurs, paiements et classement chronologique."
+      },
+      "item_catalog": {
+        "name": "Catalogue d'articles",
+        "description": "Les produits et services que vous achetez, stockez, fabriquez et vendez."
+      },
+      "inventory": {
+        "name": "Inventaire",
+        "description": "Entrepôts et niveaux de stock, mis à jour à chaque réception, prélèvement et transfert."
+      },
+      "purchasing": {
+        "name": "Achats",
+        "description": "Bons de commande avec approbation et entrée des marchandises en stock."
+      },
+      "sales_crm": {
+        "name": "Ventes et CRM",
+        "description": "Dirige du premier contact jusqu'au gain, et des commandes clients jusqu'à l'exécution."
+      },
+      "manufacturing": {
+        "name": "Fabrication",
+        "description": "Nomenclatures et bons de travail qui consomment des composants et produisent du stock."
+      },
+      "hr_payroll": {
+        "name": "RH et Paie",
+        "description": "Dossiers des employés, demandes de congés et exécutions mensuelles de paie."
+      },
+      "pos": {
+        "name": "Vente au détail (PDV)",
+        "description": "Paiement, équipes avec rapports de fin de journée, retours et configuration du magasin et de la caisse."
+      },
+      "ecommerce": {
+        "name": "Commerce électronique",
+        "description": "Connectez les places de marché pour récupérer les commandes et augmenter les niveaux de stock."
+      },
+      "bi_analytics": {
+        "name": "BI avancée",
+        "description": "Créez vos propres rapports et tableaux de bord à partir des mêmes chiffres que ceux utilisés par le reste de l'application."
+      }
+    }
+  },
+  "assistant": {
+    "title": "Assistant IA",
+    "intro": "Demandez tout ce que vous auriez autrement recherché ou cliqué. Je peux afficher les enregistrements sous forme de tableaux, dessiner des graphiques et préparer des modifications à approuver. Je peux faire exactement ce que vous êtes autorisé à faire.",
+    "newChat": "Nouvelle conversation",
+    "noConversations": "Aucune conversation pour l'instant.",
+    "delete": "Supprimer la conversation",
+    "confirmDelete": "Cliquez à nouveau pour supprimer",
+    "placeholder": "Posez une question ou décrivez ce que vous voulez faire…",
+    "send": "Envoyer",
+    "thinking": "J'y travaille…",
+    "sources": "Sources :",
+    "footnote": "Rien n'est modifié jusqu'à ce que vous l'approuviez. Tout ce que vous approuvez est enregistré dans le journal d'audit.",
+    "errors": {
+      "send": "Quelque chose s'est mal passé et votre message n'a pas reçu de réponse. Veuillez réessayer.",
+      "resolve": "Cela n'a pas pu être complété. Veuillez réessayer."
+    },
+    "values": {
+      "yes": "Oui",
+      "no": "Non",
+      "items": "Aucun article | {count} élément | {count} éléments",
+      "count": "Compter"
+    },
+    "series": {
+      "monthly_revenue": "Revenu mensuel",
+      "revenue_by_customer": "Chiffre d'affaires par client",
+      "spend_by_vendor": "Dépenses par fournisseur"
+    },
+    "proposal": {
+      "status": {
+        "pending": "En attente de votre approbation",
+        "executed": "Terminé",
+        "failed": "Approuvé, mais cela n'a pas pu être réalisé",
+        "rejected": "Rejeté"
+      },
+      "approve": "Approuver",
+      "reject": "Rejeter",
+      "nothingYet": "Rien n'a encore été modifié.",
+      "noPermission": "Vous n'êtes pas autorisé à approuver ceci. Quelqu'un qui le fait peut l'approuver.",
+      "failedBecause": "Rien n'a été changé. Raison :",
+      "doneBy": "Réalisé par {user}.",
+      "seeAudit": "Voir dans le journal d'audit"
+    },
+    "examples": {
+      "overdue": "Quelles factures clients sont en retard ?",
+      "cash": "Quel est notre solde de trésorerie et bancaire ?",
+      "topCustomers": "Afficher nos meilleurs clients par montant facturé sous forme de graphique",
+      "accounts": "Combien de comptes avons-nous de chaque type ? Dessiner un graphique",
+      "newItem": "Ajouter un nouvel article au catalogue",
+      "newInvoice": "Créer une facture pour un client",
+      "lowStock": "Quels articles sont en rupture de stock ?",
+      "leave": "Afficher les demandes de congés en attente d'une décision"
+    },
+    "progress": {
+      "describe": "Vérifier la façon dont les {resource} sont structurés",
+      "query": "Recherche de {resource}",
+      "record": "Ouvrir un enregistrement dans {resource}",
+      "summarize": "Résumer {resource}",
+      "propose": "Préparation d'une proposition : {action}",
+      "metric": "Calcul de {name}",
+      "series": "Construire un graphique : {name}",
+      "reading": "Lire les résultats"
+    }
+  }
+}

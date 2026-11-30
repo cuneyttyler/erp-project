@@ -4,6 +4,7 @@ import {
   ChevronDoubleRightIcon,
   ChevronDownIcon,
   ClipboardDocumentCheckIcon,
+  Cog6ToothIcon,
   HomeIcon,
   PuzzlePieceIcon,
   SparklesIcon,
@@ -47,6 +48,7 @@ const bottomItems = computed(() => [
   { to: '/audit-log', labelKey: 'nav.auditLog', icon: ClipboardDocumentCheckIcon },
   ...(auth.isOrgAdmin ? [{ to: '/users', labelKey: 'nav.users', icon: UserCircleIcon }] : []),
   { to: '/plugins', labelKey: 'nav.plugins', icon: PuzzlePieceIcon },
+  { to: '/settings', labelKey: 'nav.settings', icon: Cog6ToothIcon },
 ])
 
 // REQ-CORE-UX-005 (docs/feedback.md "Feedback 1": "Sol panel çok kalabalık,

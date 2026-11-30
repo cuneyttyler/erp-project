@@ -33,6 +33,8 @@ class UserSerializer(serializers.ModelSerializer):
             "id",
             "username",
             "email",
+            "first_name",
+            "last_name",
             "full_name",
             "preferred_locale",
             "mfa_enabled",
@@ -42,6 +44,19 @@ class UserSerializer(serializers.ModelSerializer):
 class LoginSerializer(serializers.Serializer):
     username = serializers.CharField()
     password = serializers.CharField(trim_whitespace=False, write_only=True)
+    tenant = serializers.CharField(required=False, allow_blank=True, default="")
+
+
+class SignupSerializer(serializers.Serializer):
+    company_name = serializers.CharField(max_length=255)
+    username = serializers.CharField(max_length=150)
+    email = serializers.EmailField(required=False, allow_blank=True, default="")
+    password = serializers.CharField(min_length=6, trim_whitespace=False, write_only=True)
+    plan = serializers.ChoiceField(
+        choices=["starter", "growth", "professional", "enterprise"],
+        required=False,
+        default="starter",
+    )
 
 
 class AccountSerializer(serializers.ModelSerializer):
