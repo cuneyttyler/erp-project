@@ -26,7 +26,7 @@ import { useRouter } from 'vue-router'
 
 import AppLogo from '@/shared/components/AppLogo.vue'
 import AppModal from '@/shared/components/AppModal.vue'
-import { initGeoLocale, pricingRegion, setLocale, SUPPORTED_LOCALES } from '@/shared/i18n'
+import { initGeoLocale, setLocale, SUPPORTED_LOCALES } from '@/shared/i18n'
 import { useAuthStore } from '@/shared/stores/auth'
 import PublicFooter from './PublicFooter.vue'
 
@@ -166,7 +166,8 @@ const REGIONAL_PRICES: Record<'tr' | 'eu' | 'global', readonly string[]> = {
 }
 
 function tierPrice(tier: Tier, index: number): string {
-  return REGIONAL_PRICES[pricingRegion.value][index] ?? rt(tier.price)
+  const region = locale.value === 'tr' ? 'tr' : 'eu'
+  return REGIONAL_PRICES[region][index] ?? rt(tier.price)
 }
 
 onMounted(() => {

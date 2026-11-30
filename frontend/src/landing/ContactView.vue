@@ -44,7 +44,7 @@ function submit() {
             {{ t('legal.contactPage.subtitle') }}
           </p>
           <div class="space-y-2 rounded-xl border border-neutral-200 bg-neutral-50 p-5 text-sm dark:border-neutral-800 dark:bg-neutral-900">
-            <p><strong>{{ t('legal.contactPage.phoneLabel') }}:</strong> <a href="tel:+905336321254" class="text-blue-600 hover:underline">0533 632 12 54</a></p>
+            <p><strong>{{ t('legal.contactPage.phoneLabel') }}:</strong> <a href="tel:+905336321254" class="text-blue-600 hover:underline">+90 533 632 12 54</a></p>
             <p><strong>{{ t('legal.contactPage.emailLabel') }}:</strong> <a href="mailto:support@erpintel.net" class="text-blue-600 hover:underline">support@erpintel.net</a></p>
             <p><strong>Web:</strong> <a href="https://erpintel.net" class="text-blue-600 hover:underline">https://erpintel.net</a></p>
           </div>

@@ -16,7 +16,7 @@ const year = new Date().getFullYear()
             {{ t('landing.footer.tagline') }}
           </p>
           <p class="text-xs text-neutral-500">
-            ERPIntel • <a href="tel:+905336321254" class="hover:text-blue-600">0533 632 12 54</a> •
+            ERPIntel • <a href="tel:+905336321254" class="hover:text-blue-600">+90 533 632 12 54</a> •
             <a href="mailto:support@erpintel.net" class="hover:text-blue-600">support@erpintel.net</a>
           </p>
         </div>
