@@ -567,6 +567,7 @@ class ContactMessageView(APIView):
             username=os.environ.get("EMAIL_HOST_USER") or settings.EMAIL_HOST_USER,
             password=os.environ.get("EMAIL_HOST_PASSWORD") or settings.EMAIL_HOST_PASSWORD,
             use_tls=(os.environ.get("EMAIL_USE_TLS", "True").lower() == "true"),
+            timeout=10,
         )
         mail = EmailMessage(
             subject=subject,
