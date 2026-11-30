@@ -24,6 +24,7 @@ urlpatterns = [
     path("auth/logout/", views.LogoutView.as_view(), name="logout"),
     path("auth/me/", views.MeView.as_view(), name="me"),
     path("geo/", views.GeoContextView.as_view(), name="geo"),
+    path("contact/", views.ContactMessageView.as_view(), name="contact"),
     path("onboarding/setup/", onboarding.OnboardingSetupView.as_view(), name="onboarding-setup"),
     path("onboarding/import/", onboarding.DataImportView.as_view(), name="onboarding-import"),
     path("billing/", billing.BillingStatusView.as_view(), name="billing-status"),

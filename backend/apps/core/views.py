@@ -531,6 +531,46 @@ class GeoContextView(APIView):
         )
 
 
+class ContactMessageView(APIView):
+    """Public contact form endpoint that forwards inquiries to support@erpintel.net."""
+
+    permission_classes = [permissions.AllowAny]
+
+    def post(self, request):
+        from django.conf import settings
+        from django.core.mail import EmailMessage
+
+        name = (request.data.get("name") or "").strip()
+        message = (request.data.get("message") or "").strip()
+        company = (request.data.get("company") or "").strip()
+        email = (request.data.get("email") or "").strip()
+        phone = (request.data.get("phone") or "").strip()
+
+        if not name or not message:
+            return Response(
+                {"detail": "Name and message are required."},
+                status=status.HTTP_400_BAD_REQUEST,
+            )
+
+        subject = f"[ERPIntel Contact] {name}" + (f" ({company})" if company else "")
+        body = (
+            f"Name: {name}\n"
+            f"Company: {company or '-'}\n"
+            f"Email: {email or '-'}\n"
+            f"Phone: {phone or '-'}\n\n"
+            f"Message:\n{message}\n"
+        )
+        mail = EmailMessage(
+            subject=subject,
+            body=body,
+            from_email=settings.DEFAULT_FROM_EMAIL,
+            to=["support@erpintel.net"],
+            reply_to=[email] if email else None,
+        )
+        mail.send(fail_silently=False)
+        return Response({"sent": True}, status=status.HTTP_200_OK)
+
+
 class MeView(APIView):
     # Explicit AllowAny: the global default (IsAuthenticated) would otherwise
     # reject an anonymous request with 403 before this view body ever runs,

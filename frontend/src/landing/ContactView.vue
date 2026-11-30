@@ -9,11 +9,37 @@ const { t, locale } = useI18n()
 
 const form = reactive({ name: '', company: '', email: '', phone: '', message: '' })
 const sent = ref(false)
+const sending = ref(false)
+const sendError = ref('')
 
-function submit() {
-  if (!form.name.trim() || !form.message.trim()) return
-  sent.value = true
-  form.message = ''
+async function submit() {
+  if (!form.name.trim() || !form.message.trim() || sending.value) return
+  sending.value = true
+  sent.value = false
+  sendError.value = ''
+  try {
+    const res = await fetch('/api/v1/core/contact/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        name: form.name.trim(),
+        company: form.company.trim(),
+        email: form.email.trim(),
+        phone: form.phone.trim(),
+        message: form.message.trim(),
+      }),
+    })
+    if (!res.ok) {
+      const data = await res.json().catch(() => ({}))
+      throw new Error(data.detail || 'Failed to send message.')
+    }
+    sent.value = true
+    form.message = ''
+  } catch (e: any) {
+    sendError.value = e?.message || 'Failed to send message.'
+  } finally {
+    sending.value = false
+  }
 }
 </script>
 
@@ -74,7 +100,8 @@ function submit() {
             <textarea v-model="form.message" rows="4" required class="w-full rounded border border-neutral-300 px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
           </div>
           <p v-if="sent" class="text-sm font-medium text-emerald-600">{{ t('legal.contactPage.form.sent') }}</p>
-          <button type="submit" class="w-full rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700">
+          <p v-if="sendError" class="text-sm font-medium text-red-600">{{ sendError }}</p>
+          <button type="submit" :disabled="sending" class="w-full rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 disabled:opacity-50">
             {{ t('legal.contactPage.form.submit') }}
           </button>
         </form>
