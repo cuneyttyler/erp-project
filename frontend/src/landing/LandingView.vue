@@ -208,6 +208,12 @@ const secondaryButton =
           >
             {{ t(`landing.nav.${section}`) }}
           </a>
+          <RouterLink
+            :to="{ name: 'contact' }"
+            class="text-sm font-medium text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-100"
+          >
+            {{ t('legal.contact') }}
+          </RouterLink>
         </nav>
         <div class="flex items-center gap-3">
           <select
