@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Pläne und enthaltene Plugins",
       "title": "Transparente Pläne mit enthaltenen Plugins",
-      "body": "Jeder Plan umfasst Kernbuchhaltung, türkische GİB-Konformität, Base AI Assistant und 1-tägigen Datenimport. Beginnen Sie mit einer einmonatigen kostenlosen Testversion.",
+      "body": "Jeder Plan umfasst Kernbuchhaltung, türkische EU e-Invoicing-Konformität, Base AI Assistant und 1-tägigen Datenimport. Beginnen Sie mit einer einmonatigen kostenlosen Testversion.",
       "perUser": "pro Monat (+ MwSt.) • 1 Monat kostenlose Testversion",
       "indicative": "Die TRY-Zahlen dienen der Veranschaulichung und betragen 1 USD = 38,00 TRY; Bei jährlicher Vorauszahlung erhalten Sie 12 Monate zum Preis von 10.",
       "addOn": "Benötigen Sie ein zusätzliches Modul (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Fügen Sie es zu einem Pauschalpreis pro Benutzer hinzu.",
@@ -321,7 +321,7 @@
           "audience": "1–5 Benutzer • CNC-, Laser- und Lohnfertigungsbetriebe",
           "price": "250 $/Monat",
           "features": [
-            "Core Finance & Türkisches GİB-Paket",
+            "Core Finance & Türkisches EU e-Invoicing-Paket",
             "Basis-KI-Assistent",
             "1 Plugin Ihrer Wahl (Inventar oder Arbeitsaufträge)",
             "1-tägiger Datenimport"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategorie 1: KOBİ / Job-Shop",
+          "name": "Kategorie 1: SME / Job-Shop",
           "audience": "5–15 Benutzer • Auftragsbasierte Fertigung",
           "price": "490 $/Monat",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategorie 2: Mittelgroße OSB-Platten",
+          "name": "Kategorie 2: Mittelgroße Mid-Sized-Platten",
           "audience": "15–40 Anwender • Serienproduktionsanlagen",
           "price": "1.250 $/Monat",
           "features": [
@@ -349,7 +349,7 @@
             "Im Lieferumfang enthalten: Mehrzeiliges MRP und vollständiges Barcode-WMS",
             "Enthalten: Vertrieb & CRM + HR & Gehaltsabrechnung (SGK)",
             "Im Preis inbegriffen: 2.500 monatliche AI Action Credits",
-            "KOSGEB Digital Transformation berechtigt"
+            "EU Digital Transformation berechtigt"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Ist es bereit für die türkische e-Fatura und e-Defter?",
-          "a": "Noch nicht. Die Buchhaltung folgt dem Tekdüzen Hesap Planı und die Lohn- und Gehaltsabrechnung erfolgt nach türkischen Regeln, die direkte E-Dokument-Einreichung bei GİB befindet sich jedoch noch im Aufbau. Es ist der erste Punkt auf der Roadmap."
+          "a": "Noch nicht. Die Buchhaltung folgt dem Tekdüzen Hesap Planı und die Lohn- und Gehaltsabrechnung erfolgt nach türkischen Regeln, die direkte E-Dokument-Einreichung bei EU e-Invoicing befindet sich jedoch noch im Aufbau. Es ist der erste Punkt auf der Roadmap."
         },
         {
           "q": "Kann ich einen Fehler rückgängig machen?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Ersteinrichtung • Plugin-Auswahl",
       "title": "Welche Plugins sollten wir für Ihr Unternehmen aktivieren?",
-      "description": "Kernbuchhaltung, türkische GİB-Konformität und der AI Assistant sind immer enthalten. Wählen Sie unten die Module aus, die Sie benötigen, und klicken Sie auf den Pfeil, um fortzufahren.",
+      "description": "Kernbuchhaltung, türkische EU e-Invoicing-Konformität und der AI Assistant sind immer enthalten. Wählen Sie unten die Module aus, die Sie benötigen, und klicken Sie auf den Pfeil, um fortzufahren.",
       "inputPlaceholder": "Such- oder Filter-Plugins (z. B. Fertigung, Lagerbestand, Personalwesen) ..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Kontosicherheit und Compliance",
-          "body": "Kunden sind für die Sicherheit der Benutzeranmeldeinformationen und die Richtigkeit der gesetzlich vorgeschriebenen Einreichungen (GİB e-Fatura, e-Arşiv, e-Defter, SGK) verantwortlich. ERPIntel führt ein unveränderliches Prüfprotokoll der System- und KI-Aktionen."
+          "body": "Kunden sind für die Sicherheit der Benutzeranmeldeinformationen und die Richtigkeit der gesetzlich vorgeschriebenen Einreichungen (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK) verantwortlich. ERPIntel führt ein unveränderliches Prüfprotokoll der System- und KI-Aktionen."
         },
         {
           "heading": "3. Eigentum und geltendes Recht",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kontakt & Live-Demo",
-      "subtitle": "Bei Fragen zu ERPIntel, der 1-tägigen Datenmigration oder KOSGEB-fähigen Fertigungsbereitstellungen wenden Sie sich direkt an uns.",
+      "subtitle": "Bei Fragen zu ERPIntel, der 1-tägigen Datenmigration oder EU-fähigen Fertigungsbereitstellungen wenden Sie sich direkt an uns.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefon",
       "emailLabel": "E-Mail",

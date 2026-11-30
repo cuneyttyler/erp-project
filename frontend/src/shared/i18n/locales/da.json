@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Planer & inkluderede plugins",
       "title": "Gennemsigtige planer med inkluderede plugins",
-      "body": "Hver plan inkluderer Core Accounting, Turkish GİB-overholdelse, Base AI Assistant og 1-dags dataimport. Start med en 1-måneds gratis prøveperiode.",
+      "body": "Hver plan inkluderer Core Accounting, Turkish EU e-Invoicing-overholdelse, Base AI Assistant og 1-dags dataimport. Start med en 1-måneds gratis prøveperiode.",
       "perUser": "pr. måned (+ moms) • 1-måneds gratis prøveperiode",
       "indicative": "TRY-tallene er illustrative til 1 USD = 38,00 TRY; den årlige forudbetaling giver 12 måneder til prisen 10.",
       "addOn": "Brug for et ekstra modul (CRM, HR/SGK, POS, E-Commerce, Avanceret BI)? Tilføj det til en fast pris pr. bruger.",
@@ -321,7 +321,7 @@
           "audience": "1–5 brugere • CNC, laser & værksteder",
           "price": "$250 / måned",
           "features": [
-            "Core Finance & Turkish GİB Pack",
+            "Core Finance & EU e-Invoicing Pack",
             "Base AI-assistent",
             "1 plugin efter valg (lagerbeholdning eller arbejdsordrer)",
             "1-dags dataimport"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategori 1: KOBİ / Jobshop",
+          "name": "Kategori 1: SME / Jobshop",
           "audience": "5–15 brugere • Ordrebaseret produktion",
           "price": "$490 / måned",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategori 2: OSB Mellemstor",
+          "name": "Kategori 2: Mid-Sized Mellemstor",
           "audience": "15–40 brugere • Serieproduktionsanlæg",
           "price": "$1.250 / måned",
           "features": [
@@ -349,7 +349,7 @@
             "Inkluderet: Multi-Line MRP & Fuld stregkode WMS",
             "Inkluderet: Salg & CRM + HR & Løn (SGK)",
             "Inkluderet: 2.500 månedlige AI-handlingskreditter",
-            "KOSGEB Digital Transformation berettiget"
+            "EU Digital Transformation berettiget"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Er det klar til tyrkisk e-Fatura og e-Defter?",
-          "a": "Ikke endnu. Regnskabet følger Tekdüzen Hesap-planen, og lønsystemet følger tyrkiske regler, men direkte e-dokumentindberetning hos GİB er stadig under opbygning. Det er det første punkt på køreplanen."
+          "a": "Ikke endnu. Regnskabet følger Tekdüzen Hesap-planen, og lønsystemet følger tyrkiske regler, men direkte e-dokumentindberetning hos EU e-Invoicing er stadig under opbygning. Det er det første punkt på køreplanen."
         },
         {
           "q": "Kan jeg rette en fejl tilbage?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Indledende opsætning • Plugin-valg",
       "title": "Hvilke plugins bør vi aktivere for din virksomhed?",
-      "description": "Kerneregnskab, tyrkisk GİB-overholdelse og AI Assistant er altid inkluderet. Vælg de moduler, du har brug for, nedenfor, og klik på pilen for at fortsætte.",
+      "description": "Kerneregnskab, tyrkisk EU e-Invoicing-overholdelse og AI Assistant er altid inkluderet. Vælg de moduler, du har brug for, nedenfor, og klik på pilen for at fortsætte.",
       "inputPlaceholder": "Søg eller filtrer plugins (f.eks. produktion, lager, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Kontosikkerhed & Overholdelse",
-          "body": "Kunder er ansvarlige for brugernes login-oplysninger og nøjagtigheden af lovpligtige indberetninger (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel opretholder en uforanderlig revisionslog over system- og AI-handlinger."
+          "body": "Kunder er ansvarlige for brugernes login-oplysninger og nøjagtigheden af lovpligtige indberetninger (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel opretholder en uforanderlig revisionslog over system- og AI-handlinger."
         },
         {
           "heading": "3. Ejerskab & Gældende lov",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kontakt & Live Demo",
-      "subtitle": "Kontakt os direkte ved spørgsmål om ERPIntel, 1-dags datamigrering eller KOSGEB-berettigede produktionsimplementeringer.",
+      "subtitle": "Kontakt os direkte ved spørgsmål om ERPIntel, 1-dags datamigrering eller EU-berettigede produktionsimplementeringer.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefon",
       "emailLabel": "E-mail",

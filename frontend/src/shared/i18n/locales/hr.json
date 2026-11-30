@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Planovi i uključeni dodaci",
       "title": "Transparentni planovi s uključenim dodacima",
-      "body": "Svaki plan uključuje osnovno računovodstvo, usklađenost s turskim GİB-om, Base AI Assistant i jednodnevni uvoz podataka. Započnite s jednomjesečnim besplatnim probnim razdobljima.",
+      "body": "Svaki plan uključuje osnovno računovodstvo, usklađenost s turskim EU e-Invoicing-om, Base AI Assistant i jednodnevni uvoz podataka. Započnite s jednomjesečnim besplatnim probnim razdobljima.",
       "perUser": "mjesečno (+ PDV) • 1 mjesec besplatnog probnog razdoblja",
       "indicative": "TRY podaci su ilustrativni: 1 USD = 38,00 TRY; godišnja predujam daje 12 mjeseci za cijenu od 10.",
       "addOn": "Trebate dodatni modul (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Dodajte ga po fiksnoj cijeni po korisniku.",
@@ -321,7 +321,7 @@
           "audience": "1–5 korisnika • CNC, laser i radionice",
           "price": "250 $ / mj",
           "features": [
-            "Core Finance & Turski GİB paket",
+            "Core Finance & Turski EU e-Invoicing paket",
             "Osnovni AI asistent",
             "1 dodatak po izboru (inventar ili radni nalozi)",
             "Uvoz podataka u roku od 1 dana"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategorija 1: KOBİ / Job-Shop",
+          "name": "Kategorija 1: SME / Job-Shop",
           "audience": "5–15 korisnika • Proizvodnja temeljena na narudžbi",
           "price": "490 $ / mj",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategorija 2: OSB srednje veličine",
+          "name": "Kategorija 2: Mid-Sized srednje veličine",
           "audience": "15–40 korisnika • Serijska proizvodna postrojenja",
           "price": "1.250 $ / mj",
           "features": [
@@ -349,7 +349,7 @@
             "Uključeno: višelinijski MRP i potpuni barkod WMS",
             "Uključeno: Prodaja i CRM + HR i obračun plaća (SGK)",
             "Uključeno: 2.500 mjesečnih AI akcijskih kredita",
-            "Prihvatljivo za KOSGEB Digital Transformation"
+            "Prihvatljivo za EU Digital Transformation"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Je li spreman za turski e-Fatura i e-Defter?",
-          "a": "Još ne. Računovodstvo slijedi Tekdüzen Hesap Planı, a obračun plaća prema turskim pravilima, ali izravno podnošenje e-dokumenata GİB-u još se razvija. To je prva stavka na planu razvoja."
+          "a": "Još ne. Računovodstvo slijedi Tekdüzen Hesap Planı, a obračun plaća prema turskim pravilima, ali izravno podnošenje e-dokumenata EU e-Invoicing-u još se razvija. To je prva stavka na planu razvoja."
         },
         {
           "q": "Mogu li poništiti pogrešku?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Početna postavka • Odabir dodatka",
       "title": "Koje dodatke bismo trebali aktivirati za vaše poslovanje?",
-      "description": "Osnovno računovodstvo, usklađenost s turskim GİB-om i AI asistent uvijek su uključeni. Odaberite module koji su vam potrebni u nastavku i kliknite strelicu za nastavak.",
+      "description": "Osnovno računovodstvo, usklađenost s turskim EU e-Invoicing-om i AI asistent uvijek su uključeni. Odaberite module koji su vam potrebni u nastavku i kliknite strelicu za nastavak.",
       "inputPlaceholder": "Pretražujte ili filtrirajte dodatke (npr. Proizvodnja, Zalihe, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Sigurnost računa i usklađenost",
-          "body": "Kupci su odgovorni za sigurnost vjerodajnica korisnika i točnost zakonskih podnesaka (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel održava nepromjenjivi zapisnik revizije sustava i AI akcija."
+          "body": "Kupci su odgovorni za sigurnost vjerodajnica korisnika i točnost zakonskih podnesaka (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel održava nepromjenjivi zapisnik revizije sustava i AI akcija."
         },
         {
           "heading": "3. Vlasništvo i mjerodavno pravo",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kontakt i demonstracija uživo",
-      "subtitle": "Obratite se izravno za pitanja o ERPIntelu, migraciji podataka u roku od 1 dana ili proizvodnim implementacijama podobnim za KOSGEB.",
+      "subtitle": "Obratite se izravno za pitanja o ERPIntelu, migraciji podataka u roku od 1 dana ili proizvodnim implementacijama podobnim za EU.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefon",
       "emailLabel": "E-mail",

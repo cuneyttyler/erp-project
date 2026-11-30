@@ -321,7 +321,7 @@
           "audience": "1–5 naudotojai • CNC, lazeriai ir dirbtuvės",
           "price": "$250 per mėnesį",
           "features": [
-            "Pagrindiniai finansai ir turkiškas GİB paketas",
+            "Pagrindiniai finansai ir turkiškas EU e-Invoicing paketas",
             "Bazinis DI asistentas",
             "1 Pasirinktas papildinys (inventorizacijai ar darbo užsakymams)",
             "1 dienos duomenų importas"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "1 kategorija: KOBİ / Darbo birža",
+          "name": "1 kategorija: SME / Darbo birža",
           "audience": "5–15 vartotojų • Užsakymų pagrindu vykdoma gamyba",
           "price": "$490 per mėnesį",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "2 kategorija: OSB vidutinio dydžio",
+          "name": "2 kategorija: Mid-Sized vidutinio dydžio",
           "audience": "15–40 vartotojų • Serijinės gamyklos",
           "price": "$1,250 per mėnesį",
           "features": [
@@ -349,7 +349,7 @@
             "Įtraukta: daugialinis MRP ir pilnas brūkšninis kodas WMS",
             "Įtraukta: Pardavimai ir CRM + Žmogiškieji ištekliai ir atlyginimų apskaita (SGK)",
             "Įtraukta: 2 500 mėnesinių AI veiksmo kreditų",
-            "KOSGEB Skaitmeninės transformacijos programos tinkamas"
+            "EU Skaitmeninės transformacijos programos tinkamas"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Ar ji paruošta Turkijos e-Fatura ir e-Defter?",
-          "a": "Dar ne. Apskaita atitinka Tekdüzen Hesap Planı, o darbo užmokestis – Turkijos taisykles, tačiau tiesioginis elektroninių dokumentų pateikimas GİB vis dar vykdomas. Tai pirmasis žingsnis kelyje."
+          "a": "Dar ne. Apskaita atitinka Tekdüzen Hesap Planı, o darbo užmokestis – Turkijos taisykles, tačiau tiesioginis elektroninių dokumentų pateikimas EU e-Invoicing vis dar vykdomas. Tai pirmasis žingsnis kelyje."
         },
         {
           "q": "Ar galiu ištaisyti klaidą?",
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Paskyros saugumas ir atitiktis",
-          "body": "Klientai atsakingi už vartotojų pažymėjimų saugumą ir teisinių dokumentų tikslumą (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel palaiko nekintamą sistemos ir DI veiksmų audito žurnalą."
+          "body": "Klientai atsakingi už vartotojų pažymėjimų saugumą ir teisinių dokumentų tikslumą (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel palaiko nekintamą sistemos ir DI veiksmų audito žurnalą."
         },
         {
           "heading": "3. Nuosavybė ir taikoma teisė",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Contact & Live Demo",
-      "subtitle": "Kreipkitės tiesiogiai, jei turite klausimų apie ERPIntel, vienos dienos duomenų migraciją ar KOSGEB reikalavimus atitinkančius gamybos diegimus.",
+      "subtitle": "Kreipkitės tiesiogiai, jei turite klausimų apie ERPIntel, vienos dienos duomenų migraciją ar EU reikalavimus atitinkančius gamybos diegimus.",
       "ownerLabel": "Kontaktai",
       "phoneLabel": "Telefonas",
       "emailLabel": "El paštas",

@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Planuri și pluginuri incluse",
       "title": "Planuri transparente cu plugin-uri incluse",
-      "body": "Fiecare plan include Core Accounting, Turkish GİB compliance, Base AI Assistant și import de date în 1 zi. Începeți cu o perioadă de probă gratuită de 1 lună.",
+      "body": "Fiecare plan include Core Accounting, EU VAT & e-Invoicing compliance, Base AI Assistant și import de date în 1 zi. Începeți cu o perioadă de probă gratuită de 1 lună.",
       "perUser": "pe lună (+ TVA) • 1 lună de probă gratuită",
       "indicative": "Cifrele TRY sunt ilustrative la 1 USD = 38,00 TRY; rambursarea anticipată anuală oferă 12 luni pentru prețul de 10.",
       "addOn": "Ai nevoie de un modul suplimentar (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Adaugă-l la un tarif fix per utilizator.",
@@ -321,7 +321,7 @@
           "audience": "1–5 utilizatori • CNC, laser și ateliere de reparații",
           "price": "250 $ / lună",
           "features": [
-            "Core Finance & Turkish GİB Pack",
+            "Core Finance & EU e-Invoicing Pack",
             "Asistent AI de bază",
             "1 plugin la alegere (stoc sau ordine de lucru)",
             "Import de date în 1 zi"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Categoria 1: KOBİ / Job Shop",
+          "name": "Categoria 1: SME / Job Shop",
           "audience": "5–15 utilizatori • Producție bazată pe comandă",
           "price": "490 $ / lună",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Categoria 2: OSB de dimensiuni medii",
+          "name": "Categoria 2: Mid-Sized de dimensiuni medii",
           "audience": "15–40 utilizatori • Instalații de producție în serie",
           "price": "1.250 $ / lună",
           "features": [
@@ -349,7 +349,7 @@
             "Inclus: MRP multi-linie și WMS cu cod de bare complet",
             "Inclus: Vânzări & CRM + HR & Salarizare (SGK)",
             "Inclus: 2.500 lunar de credite de acțiune AI",
-            "Eligibil pentru Transformarea Digitală KOSGEB"
+            "Eligibil pentru Transformarea Digitală EU"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Este pregătit pentru e-Fatura și e-Defter turcește?",
-          "a": "Încă nu. Contabilitatea urmează Tekdüzen Hesap Planı, iar salarizarea urmează regulile turcești, dar depunerea directă a documentelor electronice la GİB este încă în curs de elaborare. Este primul element din foaia de parcurs."
+          "a": "Încă nu. Contabilitatea urmează Tekdüzen Hesap Planı, iar salarizarea urmează regulile turcești, dar depunerea directă a documentelor electronice la EU e-Invoicing este încă în curs de elaborare. Este primul element din foaia de parcurs."
         },
         {
           "q": "Pot să repar o greșeală?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Configurare inițială • Selecția plugin-urilor",
       "title": "Ce pluginuri ar trebui să activăm pentru afacerea ta?",
-      "description": "Contabilitatea de bază, conformitatea Turkish GİB și AI Assistant sunt întotdeauna incluse. Selectați modulele de care aveți nevoie mai jos și faceți clic pe săgeată pentru a continua.",
+      "description": "Contabilitatea de bază, conformitatea Turkish EU e-Invoicing și AI Assistant sunt întotdeauna incluse. Selectați modulele de care aveți nevoie mai jos și faceți clic pe săgeată pentru a continua.",
       "inputPlaceholder": "Pluginuri de căutare sau filtrare (de ex. Producție, Inventar, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Securitatea și conformitatea contului",
-          "body": "Clienții sunt responsabili pentru securitatea credențialelor utilizatorilor și acuratețea depunerii statutare (GİB e-Fatura, e-Arșiv, e-Defter, SGK). ERPIntel menține un jurnal de audit imuabil al acțiunilor sistemului și AI."
+          "body": "Clienții sunt responsabili pentru securitatea credențialelor utilizatorilor și acuratețea depunerii statutare (EU e-Invoicing e-Fatura, e-Arșiv, e-Defter, SGK). ERPIntel menține un jurnal de audit imuabil al acțiunilor sistemului și AI."
         },
         {
           "heading": "3. Dreptul de proprietate și legislația aplicabilă",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Contact & Demonstrație live",
-      "subtitle": "Contactați-ne direct pentru întrebări despre ERPIntel, migrarea datelor în 1 zi sau implementările de producție eligibile pentru KOSGEB.",
+      "subtitle": "Contactați-ne direct pentru întrebări despre ERPIntel, migrarea datelor în 1 zi sau implementările de producție eligibile pentru EU.",
       "ownerLabel": "Contact",
       "phoneLabel": "Telefon",
       "emailLabel": "Email",

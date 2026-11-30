@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Suunnitelmat ja mukana tulevat lisäosat",
       "title": "Läpinäkyvät suunnitelmat mukana tulevilla lisäosilla",
-      "body": "Jokainen suunnitelma sisältää Core Accountingin, Turkish GİB:n vaatimustenmukaisuuden, Base AI Assistantin ja 1-Day Data Importin. Aloita kuukauden ilmaisella kokeilujaksolla.",
+      "body": "Jokainen suunnitelma sisältää Core Accountingin, Turkish EU e-Invoicing:n vaatimustenmukaisuuden, Base AI Assistantin ja 1-Day Data Importin. Aloita kuukauden ilmaisella kokeilujaksolla.",
       "perUser": "kuukaudessa (+ ALV) • 1 kuukauden ilmainen kokeilu",
       "indicative": "TRY-luvut ovat havainnollistavia: 1 USD = 38,00 TRY; vuosittainen ennakkomaksu antaa 12 kuukautta hintaan 10.",
       "addOn": "Tarvitsetko lisämoduulin (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Lisää se kiinteällä käyttäjämaksulla.",
@@ -321,7 +321,7 @@
           "audience": "1–5 käyttäjää • CNC, laser ja työpajat",
           "price": "250 $ / kk",
           "features": [
-            "Core Finance & turkkilainen GİB-paketti",
+            "Core Finance & turkkilainen EU e-Invoicing-paketti",
             "Base AI Assistant",
             "1 valittu lisäosa (varasto tai työtilaukset)",
             "1 päivän tietojen tuonti"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategoria 1: KOBİ / Työpaikka",
+          "name": "Kategoria 1: SME / Työpaikka",
           "audience": "5–15 käyttäjää • Tilauspohjainen valmistus",
           "price": "490 $ / kk",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategoria 2: OSB keskikokoinen",
+          "name": "Kategoria 2: Mid-Sized keskikokoinen",
           "audience": "15–40 käyttäjää • Sarjatuotantolaitokset",
           "price": "1 250 $ / kk",
           "features": [
@@ -349,7 +349,7 @@
             "Sisältää: Monilinjainen MRP ja täysi viivakoodi WMS",
             "Sisältää: Myynti & CRM + HR ja palkanlaskenta (SGK)",
             "Sisältää: 2 500 kuukausittaista tekoälytoimintakrediittiä",
-            "KOSGEB Digital Transformation -kelpoisuus"
+            "EU Digital Transformation -kelpoisuus"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Onko se valmis turkkilaisille e-Faturalle ja e-Defterille?",
-          "a": "Ei vielä. Kirjanpito noudattaa Tekdüzen Hesap Planıa ja palkanlaskenta Turkin sääntöjä, mutta suora sähköinen asiakirja GİB:lle on vielä työn alla. Se on tiekartan ensimmäinen kohta."
+          "a": "Ei vielä. Kirjanpito noudattaa Tekdüzen Hesap Planıa ja palkanlaskenta Turkin sääntöjä, mutta suora sähköinen asiakirja EU e-Invoicing:lle on vielä työn alla. Se on tiekartan ensimmäinen kohta."
         },
         {
           "q": "Voinko korjata virheen?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Alkuasennus • Lisäosan valinta",
       "title": "Mitä lisäosia meidän tulisi aktivoida yrityksellesi?",
-      "description": "Ydinkirjanpito, Turkin GİB-vaatimustenmukaisuus ja AI Assistant sisältyvät aina. Valitse alta tarvitsemasi moduulit ja napsauta nuolta jatkaaksesi.",
+      "description": "Ydinkirjanpito, Turkin EU e-Invoicing-vaatimustenmukaisuus ja AI Assistant sisältyvät aina. Valitse alta tarvitsemasi moduulit ja napsauta nuolta jatkaaksesi.",
       "inputPlaceholder": "Etsi tai suodata lisäosia (esim. valmistus, varasto, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Tilin turvallisuus & vaatimustenmukaisuus",
-          "body": "Asiakkaat ovat vastuussa käyttäjätunnusten turvallisuudesta ja lakisääteisten ilmoitusten (GİB e-Fatura, e-Arşiv, e-Defter, SGK) oikeellisuudesta. ERPIntel ylläpitää muuttumatonta järjestelmän ja tekoälyn toimintojen tarkastuslokia."
+          "body": "Asiakkaat ovat vastuussa käyttäjätunnusten turvallisuudesta ja lakisääteisten ilmoitusten (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK) oikeellisuudesta. ERPIntel ylläpitää muuttumatonta järjestelmän ja tekoälyn toimintojen tarkastuslokia."
         },
         {
           "heading": "3. Omistajuus & sovellettava laki",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Ota yhteyttä / live-demo",
-      "subtitle": "Ota suoraan yhteyttä kysymyksissä ERPIntelistä, 1 päivän datan siirrosta tai KOSGEB-kelpoisista valmistusratkaisuista.",
+      "subtitle": "Ota suoraan yhteyttä kysymyksissä ERPIntelistä, 1 päivän datan siirrosta tai EU-kelpoisista valmistusratkaisuista.",
       "ownerLabel": "Yhteystiedot",
       "phoneLabel": "Puhelin",
       "emailLabel": "Sähköposti",

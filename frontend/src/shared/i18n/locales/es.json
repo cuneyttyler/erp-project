@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Planes y complementos incluidos",
       "title": "Planes transparentes con complementos incluidos",
-      "body": "Cada plan incluye contabilidad básica, cumplimiento de GİB turco, asistente básico de IA e importación de datos de 1 día. Comience con una prueba gratuita de 1 mes.",
+      "body": "Cada plan incluye contabilidad básica, cumplimiento de EU e-Invoicing turco, asistente básico de IA e importación de datos de 1 día. Comience con una prueba gratuita de 1 mes.",
       "perUser": "por mes (+ IVA) • 1 mes de prueba gratis",
       "indicative": "Las cifras de TRY son ilustrativas: 1 USD = 38,00 TRY; El prepago anual da 12 meses por el precio de 10.",
       "addOn": "¿Necesita un módulo adicional (CRM, HR/SGK, POS, comercio electrónico, BI avanzado)? Agréguelo a una tarifa fija por usuario.",
@@ -321,7 +321,7 @@
           "audience": "1 a 5 usuarios • CNC, láser y talleres",
           "price": "$250 / mes",
           "features": [
-            "Paquete Core Finance y GİB turco",
+            "Paquete Core Finance y EU e-Invoicing turco",
             "Asistente básico de IA",
             "1 complemento de elección (inventario u órdenes de trabajo)",
             "Importación de datos en 1 día"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Categoría 1: KOBİ / Job-Shop",
+          "name": "Categoría 1: SME / Job-Shop",
           "audience": "5 a 15 usuarios • Fabricación basada en pedidos",
           "price": "$490 / mes",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Categoría 2: OSB de tamaño mediano",
+          "name": "Categoría 2: Mid-Sized de tamaño mediano",
           "audience": "15–40 usuarios • Plantas de producción en serie",
           "price": "$1,250 / mes",
           "features": [
@@ -349,7 +349,7 @@
             "Incluye: MRP multilínea y WMS de código de barras completo",
             "Incluido: Ventas y CRM + RRHH y Nómina (SGK)",
             "Incluido: 2500 créditos de acción de IA mensuales",
-            "KOSGEB Transformación Digital elegible"
+            "EU Transformación Digital elegible"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "¿Está preparado para los e-Fatura y e-Defter turcos?",
-          "a": "Aún no. La contabilidad sigue el Tekdüzen Hesap Planı y la nómina sigue las normas turcas, pero todavía se está construyendo el archivo directo de documentos electrónicos con GİB. Es el primer punto de la hoja de ruta."
+          "a": "Aún no. La contabilidad sigue el Tekdüzen Hesap Planı y la nómina sigue las normas turcas, pero todavía se está construyendo el archivo directo de documentos electrónicos con EU e-Invoicing. Es el primer punto de la hoja de ruta."
         },
         {
           "q": "¿Puedo deshacer un error?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Configuración inicial • Selección de complementos",
       "title": "¿Qué complementos deberíamos activar para tu negocio?",
-      "description": "La contabilidad básica, el cumplimiento de GİB turco y el Asistente de IA siempre están incluidos. Seleccione los módulos que necesita a continuación y haga clic en la flecha para continuar.",
+      "description": "La contabilidad básica, el cumplimiento de EU e-Invoicing turco y el Asistente de IA siempre están incluidos. Seleccione los módulos que necesita a continuación y haga clic en la flecha para continuar.",
       "inputPlaceholder": "Buscar o filtrar complementos (por ejemplo, fabricación, inventario, recursos humanos)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Seguridad y cumplimiento de la cuenta",
-          "body": "Los clientes son responsables de la seguridad de las credenciales del usuario y de la exactitud de las presentaciones legales (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel mantiene un registro de auditoría inmutable de las acciones del sistema y de la IA."
+          "body": "Los clientes son responsables de la seguridad de las credenciales del usuario y de la exactitud de las presentaciones legales (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel mantiene un registro de auditoría inmutable de las acciones del sistema y de la IA."
         },
         {
           "heading": "3. Propiedad y ley aplicable",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Contacto y demostración en vivo",
-      "subtitle": "Comuníquese directamente si tiene preguntas sobre ERPIntel, la migración de datos en 1 día o las implementaciones de fabricación elegibles para KOSGEB.",
+      "subtitle": "Comuníquese directamente si tiene preguntas sobre ERPIntel, la migración de datos en 1 día o las implementaciones de fabricación elegibles para EU.",
       "ownerLabel": "Contacto",
       "phoneLabel": "Teléfono",
       "emailLabel": "Correo electrónico",

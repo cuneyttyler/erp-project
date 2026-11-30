@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Piani e plugin inclusi",
       "title": "Piani trasparenti con plugin inclusi",
-      "body": "Ogni piano include Core Accounting, Turkish GİB compliance, Base AI Assistant e Import dati in 1 giorno. Inizia con una prova gratuita di 1 mese.",
+      "body": "Ogni piano include Core Accounting, EU VAT & e-Invoicing compliance, Base AI Assistant e Import dati in 1 giorno. Inizia con una prova gratuita di 1 mese.",
       "perUser": "mese (IVA + IVA) • prova gratuita di 1 mese",
       "indicative": "I dati TRY sono illustrativi a 1 USD = 38,00 TRY; il pagamento anticipato annuale offre 12 mesi per il prezzo di 10.",
       "addOn": "Ti serve un modulo extra (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Aggiungilo a tariffa fissa per utente.",
@@ -321,7 +321,7 @@
           "audience": "1–5 utenti • CNC, laser e officine",
           "price": "$250 / mese",
           "features": [
-            "Core Finance & Turkish GİB Pack",
+            "Core Finance & EU e-Invoicing Pack",
             "Base AI Assistant",
             "1 plugin a scelta (inventario o ordini di lavoro)",
             "Importazione dati in 1 giorno"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Categoria 1: KOBİ / Job-Shop",
+          "name": "Categoria 1: SME / Job-Shop",
           "audience": "5–15 utenti • Produzione basata su ordine",
           "price": "$490 / mese",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Categoria 2: OSB di medie dimensioni",
+          "name": "Categoria 2: Mid-Sized di medie dimensioni",
           "audience": "15–40 utenti • Impianti di produzione in serie",
           "price": "$1.250 / mese",
           "features": [
@@ -349,7 +349,7 @@
             "Incluso: Multi-Line MRP & WMS con codice a barre completo",
             "Incluso: Sales & CRM + HR & Payroll (SGK)",
             "Inclusi: 2.500 crediti mensili di azione AI",
-            "KOSGEB Digital Transformation ammissibile"
+            "EU Digital Transformation ammissibile"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "È pronto per la e-Fattura e e-Defter turche?",
-          "a": "Non ancora. La contabilità segue il Tekdüzen Hesap Planı e il libro paga segue le regole turche, ma l'invio diretto di documenti elettronici alla GİB è ancora in fase di sviluppo. È il primo punto della roadmap."
+          "a": "Non ancora. La contabilità segue il Tekdüzen Hesap Planı e il libro paga segue le regole turche, ma l'invio diretto di documenti elettronici alla EU e-Invoicing è ancora in fase di sviluppo. È il primo punto della roadmap."
         },
         {
           "q": "Posso annullare un errore?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Configurazione iniziale • Selezione del plugin",
       "title": "Quali plugin dovremmo attivare per la tua azienda?",
-      "description": "La contabilità core, la conformità GİB turca e l'AI Assistant sono sempre inclusi. Seleziona i moduli di cui hai bisogno qui sotto e clicca sulla freccia per continuare.",
+      "description": "La contabilità core, la conformità EU e-Invoicing turca e l'AI Assistant sono sempre inclusi. Seleziona i moduli di cui hai bisogno qui sotto e clicca sulla freccia per continuare.",
       "inputPlaceholder": "Plugin di ricerca o filtro (ad es. Produzione, Inventario, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Sicurezza dell'Account e Conformità",
-          "body": "I clienti sono responsabili della sicurezza delle credenziali utente e della correttezza delle dichiarazioni fiscali (GİB e-Fattura, e-Arşiv, e-Defter, SGK). ERPIntel mantiene un registro di audit immutabile delle azioni di sistema e AI."
+          "body": "I clienti sono responsabili della sicurezza delle credenziali utente e della correttezza delle dichiarazioni fiscali (EU e-Invoicing e-Fattura, e-Arşiv, e-Defter, SGK). ERPIntel mantiene un registro di audit immutabile delle azioni di sistema e AI."
         },
         {
           "heading": "3. Proprietà e Legge Applicabile",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Contatto e Demo dal vivo",
-      "subtitle": "Contattaci direttamente per domande su ERPIntel, migrazione dati in 1 giorno o implementazioni di produzione idonee a KOSGEB.",
+      "subtitle": "Contattaci direttamente per domande su ERPIntel, migrazione dati in 1 giorno o implementazioni di produzione idonee a EU.",
       "ownerLabel": "Contatto",
       "phoneLabel": "Telefono",
       "emailLabel": "E-mail",

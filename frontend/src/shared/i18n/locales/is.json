@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Áætlanir og innifalin viðbætur",
       "title": "Gegnsæjar áætlanir með innbyggðum viðbótum",
-      "body": "Hver áætlun inniheldur Core Accounting, Turkish GİB samræmi, Base AI Assistant og 1 dags gagnaflutning. Byrjaðu með 1 mánaðar ókeypis prufuáskrift.",
+      "body": "Hver áætlun inniheldur Core Accounting, Turkish EU e-Invoicing samræmi, Base AI Assistant og 1 dags gagnaflutning. Byrjaðu með 1 mánaðar ókeypis prufuáskrift.",
       "perUser": "á mánuði (+ virðisaukaskattur) • 1 mánaðar ókeypis prufuáskrift",
       "indicative": "TRY-tölur eru dæmigerðar: 1 USD = 38,00 TRY; árleg fyrirframgreiðsla gefur 12 mánuði fyrir verðið 10.",
       "addOn": "Vantar þig auka einingu (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Bættu því við á föstu verði á hvern notanda.",
@@ -321,7 +321,7 @@
           "audience": "1–5 notendur • CNC, leysir og verkstæði",
           "price": "$250 / mánaður",
           "features": [
-            "Core Finance & Turkish GİB pakki",
+            "Core Finance & Turkish EU e-Invoicing pakki",
             "Grunngervigreindaraðstoðarmaður",
             "1 viðbót að eigin vali (birgðayfirlit eða vinnupantanir)",
             "1-dags gagnaflutningur"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Flokkur 1: KOBİ / Verkstæði",
+          "name": "Flokkur 1: SME / Verkstæði",
           "audience": "5–15 notendur • Pöntunarmiðuð framleiðsla",
           "price": "$490 / mánaða",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Flokkur 2: OSB miðstór",
+          "name": "Flokkur 2: Mid-Sized miðstór",
           "audience": "15–40 notendur • Raðframleiðslustöðvar",
           "price": "$1.250 / mánað",
           "features": [
@@ -349,7 +349,7 @@
             "Innifalið: Multi-Line MRP & Full Barcode WMS",
             "Innifalið: Sala & CRM + mannauðsmál & launakerfi (SGK)",
             "Innifalið: 2.500 mánaðarlegar AI-aðgerðaeiningar",
-            "KOSGEB Digital Transformation gjaldgeng"
+            "EU Digital Transformation gjaldgeng"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Er það tilbúið fyrir tyrkneska e-Fatura og e-Defter?",
-          "a": "Ekki enn. Bókhaldið fylgir Tekdüzen Hesap áætluninni og launakerfi fylgir tyrkneskum reglum, en bein rafræn skjölaskráning hjá GİB er enn í vinnslu. Þetta er fyrsta liðurinn á vegakortinu."
+          "a": "Ekki enn. Bókhaldið fylgir Tekdüzen Hesap áætluninni og launakerfi fylgir tyrkneskum reglum, en bein rafræn skjölaskráning hjá EU e-Invoicing er enn í vinnslu. Þetta er fyrsta liðurinn á vegakortinu."
         },
         {
           "q": "Get ég lagað mistök?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Upphafsuppsetning • Val á viðbótum",
       "title": "Hvaða viðbætur ættum við að virkja fyrir fyrirtækið þitt?",
-      "description": "Kjarnabókhald, tyrknesk GİB-samræming og AI Assistant eru alltaf innifalin. Veldu einingarnar sem þú þarft hér að neðan og smelltu á örina til að halda áfram.",
+      "description": "Kjarnabókhald, tyrknesk EU e-Invoicing-samræming og AI Assistant eru alltaf innifalin. Veldu einingarnar sem þú þarft hér að neðan og smelltu á örina til að halda áfram.",
       "inputPlaceholder": "Leitar- eða síunarviðbætur (t.d. framleiðsla, birgðir, mannauður)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Reikningsöryggi og samræmi",
-          "body": "Viðskiptavinir bera ábyrgð á öryggi notendaskilríkjanna og nákvæmni lagalegra skráninga (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel heldur utan um óumbreytanlega endurskoðunarskrá yfir aðgerðir kerfis og gervigreindar."
+          "body": "Viðskiptavinir bera ábyrgð á öryggi notendaskilríkjanna og nákvæmni lagalegra skráninga (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel heldur utan um óumbreytanlega endurskoðunarskrá yfir aðgerðir kerfis og gervigreindar."
         },
         {
           "heading": "3. Eignarhald og stjórnarlög",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Tengiliður & Lifandi kynning",
-      "subtitle": "Hafðu samband beint við okkur ef þú hefur spurningar um ERPIntel, 1-dags gagnaflutning eða KOSGEB-hæfar framleiðsluinnleiðingar.",
+      "subtitle": "Hafðu samband beint við okkur ef þú hefur spurningar um ERPIntel, 1-dags gagnaflutning eða EU-hæfar framleiðsluinnleiðingar.",
       "ownerLabel": "Hafðu samband",
       "phoneLabel": "Sími",
       "emailLabel": "Tölvupóstur",

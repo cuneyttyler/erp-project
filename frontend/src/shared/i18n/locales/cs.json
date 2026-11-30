@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Plány & Zahrnuté Pluginy",
       "title": "Transparentní plány se zahrnutými pluginy",
-      "body": "Každý plán zahrnuje Core Accounting, souladu s tureckým GİB, Base AI Assistant a 1denní import dat. Začněte s 1měsíční zkušební verzí zdarma.",
+      "body": "Každý plán zahrnuje Core Accounting, souladu s tureckým EU e-Invoicing, Base AI Assistant a 1denní import dat. Začněte s 1měsíční zkušební verzí zdarma.",
       "perUser": "za měsíc (+ DPH) • 1měsíční zkušební verze zdarma",
       "indicative": "Čísla v TRY jsou ilustrativní při kurzu 1 USD = 38,00 TRY; roční předplacení poskytuje 12 měsíců za cenu 10.",
       "addOn": "Potřebujete další modul (CRM, HR/SGK, POS, E-Commerce, Pokročilá BI)? Přidejte jej za jednotnou cenu na uživatele.",
@@ -321,7 +321,7 @@
           "audience": "1–5 uživatelů • CNC, laser & dílny na zakázku",
           "price": "$250 / měsíc",
           "features": [
-            "Core Finance & Turkish GİB Pack",
+            "Core Finance & EU e-Invoicing Pack",
             "Base AI Assistant",
             "1 plugin dle výběru (Inventář nebo Pracovní příkazy)",
             "1denní import dat"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategorie 1: KOBİ / dílna na zakázku",
+          "name": "Kategorie 1: SME / dílna na zakázku",
           "audience": "5–15 uživatelů • Výroba na objednávku",
           "price": "490 $ / měsíc",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategorie 2: OSB střední velikosti",
+          "name": "Kategorie 2: Mid-Sized střední velikosti",
           "audience": "15–40 uživatelů • Sériové výrobní závody",
           "price": "1 250 $ / měsíc",
           "features": [
@@ -349,7 +349,7 @@
             "Součástí balení: víceřádkový MRP a plný čárový kód WMS",
             "Zahrnuto: Prodej a CRM + HR a mzdy (SGK)",
             "Zahrnuto: 2 500 měsíčních AI akčních kreditů",
-            "Způsobilost pro digitální transformaci KOSGEB"
+            "Způsobilost pro digitální transformaci EU"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Je připraven na tureckou e-Faturu a e-Defter?",
-          "a": "Zatím ne. Účetnictví se řídí Tekdüzen Hesap Planı a mzdy podle tureckých pravidel, ale přímé podávání elektronických dokumentů u GİB se stále buduje. Je to první bod na plánu."
+          "a": "Zatím ne. Účetnictví se řídí Tekdüzen Hesap Planı a mzdy podle tureckých pravidel, ale přímé podávání elektronických dokumentů u EU e-Invoicing se stále buduje. Je to první bod na plánu."
         },
         {
           "q": "Mohu napravit chybu?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Počáteční nastavení • Výběr pluginů",
       "title": "Které pluginy bychom měli aktivovat pro vaše podnikání?",
-      "description": "Základní účetnictví, shoda s tureckým GİB a AI asistent jsou vždy zahrnuty. Vyberte níže moduly, které potřebujete, a klikněte na šipku pro pokračování.",
+      "description": "Základní účetnictví, shoda s tureckým EU e-Invoicing a AI asistent jsou vždy zahrnuty. Vyberte níže moduly, které potřebujete, a klikněte na šipku pro pokračování.",
       "inputPlaceholder": "Vyhledat nebo filtrovat pluginy (např. Výroba, Sklad, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Bezpečnost a dodržování předpisů",
-          "body": "Zákazníci jsou odpovědní za bezpečnost uživatelských přihlašovacích údajů a přesnost zákonných podání (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel vede neměnný auditní záznam systémových a AI akcí."
+          "body": "Zákazníci jsou odpovědní za bezpečnost uživatelských přihlašovacích údajů a přesnost zákonných podání (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel vede neměnný auditní záznam systémových a AI akcí."
         },
         {
           "heading": "3. Vlastnictví a rozhodné právo",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kontakt a živá ukázka",
-      "subtitle": "Obraťte se přímo na dotazy ohledně ERPIntel, migrace dat do 1 dne nebo výrobních nasazení způsobilých pro KOSGEB.",
+      "subtitle": "Obraťte se přímo na dotazy ohledně ERPIntel, migrace dat do 1 dne nebo výrobních nasazení způsobilých pro EU.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefon",
       "emailLabel": "E-mail",

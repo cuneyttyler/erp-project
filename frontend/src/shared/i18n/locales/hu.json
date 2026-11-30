@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Csomagok és mellékelt bővítmények",
       "title": "Átlátszó tervek beépített bővítményekkel",
-      "body": "Minden csomag tartalmazza a Core Accountingot, a török GİB megfelelőséget, a Base AI Assistantot és az 1 napos adatimportot. Kezdje egy 1 hónapos ingyenes próbaverzióval.",
+      "body": "Minden csomag tartalmazza a Core Accountingot, a török EU e-Invoicing megfelelőséget, a Base AI Assistantot és az 1 napos adatimportot. Kezdje egy 1 hónapos ingyenes próbaverzióval.",
       "perUser": "havonta (+ ÁFA) • 1 hónapos ingyenes próbaidőszak",
       "indicative": "A TRY adatok szemléltetőek: 1 USD = 38,00 TRY; az éves előtörlesztés 12 hónapot jelent 10 árért.",
       "addOn": "Szüksége van egy extra modulra (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Adja hozzá fix felhasználónkénti díjért.",
@@ -321,7 +321,7 @@
           "audience": "1–5 felhasználó • CNC, lézer és műhelyek",
           "price": "250 $ / hó",
           "features": [
-            "Core Finance és török GİB csomag",
+            "Core Finance és török EU e-Invoicing csomag",
             "Alap AI asszisztens",
             "1 választott bővítmény (készlet vagy munkamegrendelések)",
             "1 napos adatimport"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "1. kategória: KOBİ / Munkaműhely",
+          "name": "1. kategória: SME / Munkaműhely",
           "audience": "5–15 felhasználó • Megrendelés alapú gyártás",
           "price": "490 $ / hó",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "2. kategória: OSB közepes méretű",
+          "name": "2. kategória: Mid-Sized közepes méretű",
           "audience": "15–40 felhasználó • Sorozatgyártású üzemek",
           "price": "1 250 $ / hónap",
           "features": [
@@ -349,7 +349,7 @@
             "Tartalmazza: Többvonalas MRP és teljes vonalkódos WMS",
             "Tartalmazza: Értékesítés és CRM + HR és bérszámfejtés (SGK)",
             "Tartalmazza: 2 500 havi AI akciókreditet",
-            "KOSGEB digitális átalakulás jogosult"
+            "EU digitális átalakulás jogosult"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Készen áll a török e-Fatura és e-Defter számára?",
-          "a": "Még nem. A számvitel a Tekdüzen Hesap Planı szerint zajlik, a bérszámfejtés pedig a török szabályok szerint történik, de a közvetlen e-dokumentumok benyújtása a GİB-hez még folyamatban van. Ez az első pont az ütemtervben."
+          "a": "Még nem. A számvitel a Tekdüzen Hesap Planı szerint zajlik, a bérszámfejtés pedig a török szabályok szerint történik, de a közvetlen e-dokumentumok benyújtása a EU e-Invoicing-hez még folyamatban van. Ez az első pont az ütemtervben."
         },
         {
           "q": "Vissza tudom hozni a hibát?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Kezdeti beállítás • Bővítmény kiválasztása",
       "title": "Milyen bővítményeket érdemes aktiválni az Ön vállalkozása számára?",
-      "description": "A core könyvelés, a török GİB megfelelőség és az AI Assistant mindig benne van. Válassza ki az alábbi modulokat, majd kattintson a nyílra a folytatáshoz.",
+      "description": "A core könyvelés, a török EU e-Invoicing megfelelőség és az AI Assistant mindig benne van. Válassza ki az alábbi modulokat, majd kattintson a nyílra a folytatáshoz.",
       "inputPlaceholder": "Bővítmények keresése vagy szűrése (pl. Gyártás, Készlet, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Fiókbiztonság és megfelelőség",
-          "body": "Az ügyfelek felelősek a felhasználói hitelesítő adatok biztonságáért és az törvényi jelentések (GİB e-Számla, e-Archív, e-Könyv, SGK) pontosságáért. Az ERPIntel egy megmásíthatatlan audit naplót vezet a rendszer és a mesterséges intelligencia műveleteiről."
+          "body": "Az ügyfelek felelősek a felhasználói hitelesítő adatok biztonságáért és az törvényi jelentések (EU e-Invoicing e-Számla, e-Archív, e-Könyv, SGK) pontosságáért. Az ERPIntel egy megmásíthatatlan audit naplót vezet a rendszer és a mesterséges intelligencia műveleteiről."
         },
         {
           "heading": "3. Tulajdonjog és irányadó jog",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kapcsolat és élő demó",
-      "subtitle": "Forduljon közvetlenül az ERPIntel, az 1 napos adatmigráció vagy a KOSGEB-jogosult gyártási telepítések kérdéseihez.",
+      "subtitle": "Forduljon közvetlenül az ERPIntel, az 1 napos adatmigráció vagy a EU-jogosult gyártási telepítések kérdéseihez.",
       "ownerLabel": "Kapcsolat",
       "phoneLabel": "Telefon",
       "emailLabel": "E-mail",

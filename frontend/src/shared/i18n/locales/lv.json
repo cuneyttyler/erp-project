@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Plāni un iekļautie spraudņi",
       "title": "Caurspīdīgi plāni ar iekļautiem spraudņiem",
-      "body": "Katrs plāns ietver pamatgrāmatvedību, Turcijas GİB atbilstību, bāzes AI asistentu un 1 dienas datu importu. Sāciet ar 1 mēneša bezmaksas izmēģinājumu.",
+      "body": "Katrs plāns ietver pamatgrāmatvedību, Turcijas EU e-Invoicing atbilstību, bāzes AI asistentu un 1 dienas datu importu. Sāciet ar 1 mēneša bezmaksas izmēģinājumu.",
       "perUser": "mēnesī (+ PVN) • 1 mēneša bezmaksas izmēģinājums",
       "indicative": "TRY rādītāji ir ilustratīvi – 1 USD = 38.00 TRY; gada priekšapmaksa dod 12 mēnešus par cenu 10.",
       "addOn": "Nepieciešams papildu modulis (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Pievieno to par fiksētu likmi uz lietotāju.",
@@ -321,7 +321,7 @@
           "audience": "1–5 lietotāji • CNC, lāzers un darbnīcas",
           "price": "$250 mēnesī",
           "features": [
-            "Pamatfinanses un Turcijas GİB komplekts",
+            "Pamatfinanses un Turcijas EU e-Invoicing komplekts",
             "Bāzes AI asistents",
             "1 Izvēlētais spraudnis (inventārs vai darba uzdevumi)",
             "1 dienas datu imports"
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "2. kategorija: OSB vidēja izmēra lidmašīnas",
+          "name": "2. kategorija: Mid-Sized vidēja izmēra lidmašīnas",
           "audience": "15–40 lietotāji • Sērijveida ražošanas rūpnīcas",
           "price": "$1,250 / mēnesī",
           "features": [
@@ -349,7 +349,7 @@
             "Iekļauts: daudzlīniju MRP un pilna svītrkoda WMS",
             "Iekļauts: Pārdošana & CRM + HR & Algu aprēķins (SGK)",
             "Iekļauti: 2 500 ikmēneša AI darbības kredīti",
-            "KOSGEB Digitālās transformācijas programma ir piemērota"
+            "EU Digitālās transformācijas programma ir piemērota"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Vai tas ir gatavs Turcijas e-Fatura un e-Defter lietošanai?",
-          "a": "Vēl ne. Grāmatvedība seko Tekdüzen Hesap Planı, un algu sistēma – pēc Turcijas noteikumiem, taču tieša e-dokumentu iesniegšana GİB joprojām tiek veidota. Tas ir pirmais punkts ceļvedī."
+          "a": "Vēl ne. Grāmatvedība seko Tekdüzen Hesap Planı, un algu sistēma – pēc Turcijas noteikumiem, taču tieša e-dokumentu iesniegšana EU e-Invoicing joprojām tiek veidota. Tas ir pirmais punkts ceļvedī."
         },
         {
           "q": "Vai es varu labot kļūdu?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Sākotnējā uzstādīšana • Spraudņu izvēle",
       "title": "Kurus spraudņus mums vajadzētu aktivizēt jūsu biznesam?",
-      "description": "Pamata grāmatvedība, Turcijas GİB atbilstība un AI asistents vienmēr ir iekļauti. Izvēlieties zemāk vajadzīgos moduļus un noklikšķiniet uz bultiņas, lai turpinātu.",
+      "description": "Pamata grāmatvedība, Turcijas EU e-Invoicing atbilstība un AI asistents vienmēr ir iekļauti. Izvēlieties zemāk vajadzīgos moduļus un noklikšķiniet uz bultiņas, lai turpinātu.",
       "inputPlaceholder": "Meklēt vai filtrēt spraudņus (piemēram, Manufacturing, Inventory, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Kontu drošība un atbilstība",
-          "body": "Klienti ir atbildīgi par lietotāju apliecību drošību un likumā noteikto dokumentu precizitāti (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel uztur nemainīgu sistēmas un mākslīgā intelekta darbību audita žurnālu."
+          "body": "Klienti ir atbildīgi par lietotāju apliecību drošību un likumā noteikto dokumentu precizitāti (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel uztur nemainīgu sistēmas un mākslīgā intelekta darbību audita žurnālu."
         },
         {
           "heading": "3. Īpašumtiesības un pārvaldības tiesības",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Contact & Live Demo",
-      "subtitle": "Sazinieties tieši, ja jums ir jautājumi par ERPIntel, vienas dienas datu migrāciju vai KOSGEB atbilstošām ražošanas izvietošanas iespējām.",
+      "subtitle": "Sazinieties tieši, ja jums ir jautājumi par ERPIntel, vienas dienas datu migrāciju vai EU atbilstošām ražošanas izvietošanas iespējām.",
       "ownerLabel": "Kontakti",
       "phoneLabel": "Telefons",
       "emailLabel": "E-pasts",

@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Plannen & Inbegrepen Plugins",
       "title": "Transparante plannen met inbegrepen plugins",
-      "body": "Elk plan bevat Core Accounting, Turkse GİB-compliance, Base AI Assistant en 1-Day Data Import. Begin met een gratis proefperiode van 1 maand.",
+      "body": "Elk plan bevat Core Accounting, Turkse EU e-Invoicing-compliance, Base AI Assistant en 1-Day Data Import. Begin met een gratis proefperiode van 1 maand.",
       "perUser": "per maand (+ btw) • 1 maand gratis proefperiode",
       "indicative": "TRY-cijfers zijn illustratief bij 1 USD = 38,00 TRY; de jaarlijkse vooraflossing geeft 12 maanden tegen de prijs van 10.",
       "addOn": "Heb je een extra module nodig (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Voeg het toe tegen een vast tarief per gebruiker.",
@@ -321,7 +321,7 @@
           "audience": "1–5 gebruikers • CNC, laser & werkplaatsen",
           "price": "$250 / maand",
           "features": [
-            "Core Finance & Turkse GİB Pack",
+            "Core Finance & Turkse EU e-Invoicing Pack",
             "Basis AI-assistent",
             "1 plugin naar keuze (voorraad of werkorders)",
             "1-daagse gegevensimport"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Categorie 1: KOBİ / Jobshop",
+          "name": "Categorie 1: SME / Jobshop",
           "audience": "5–15 gebruikers • Ordergebaseerde productie",
           "price": "$490 / maand",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Categorie 2: OSB Middelgroot",
+          "name": "Categorie 2: Mid-Sized Middelgroot",
           "audience": "15–40 gebruikers • Serieproductiefabrieken",
           "price": "$1.250 / maand",
           "features": [
@@ -349,7 +349,7 @@
             "Inbegrepen: Multi-Line MRP & Full Barcode WMS",
             "Inbegrepen: Sales & CRM + HR & Payroll (SGK)",
             "Inbegrepen: 2.500 maandelijkse AI Action Credits",
-            "KOSGEB Digital Transformation in aanmerking"
+            "EU Digital Transformation in aanmerking"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Is het klaar voor Turkse e-Fatura en e-Defter?",
-          "a": "Nog niet. De boekhouding volgt het Tekdüzen Hesap Planı en de loonadministratie volgt de Turkse regels, maar directe elektronische indiening bij GİB wordt nog opgebouwd. Het is het eerste item op de roadmap."
+          "a": "Nog niet. De boekhouding volgt het Tekdüzen Hesap Planı en de loonadministratie volgt de Turkse regels, maar directe elektronische indiening bij EU e-Invoicing wordt nog opgebouwd. Het is het eerste item op de roadmap."
         },
         {
           "q": "Kan ik een fout ongedaan maken?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Initiële installatie • Plugin-selectie",
       "title": "Welke plugins moeten we voor jouw bedrijf activeren?",
-      "description": "Kernaccounting, naleving van de Turkse GİB en de AI Assistant zijn altijd inbegrepen. Selecteer hieronder de modules die je nodig hebt en klik op het pijltje om verder te gaan.",
+      "description": "Kernaccounting, naleving van de Turkse EU e-Invoicing en de AI Assistant zijn altijd inbegrepen. Selecteer hieronder de modules die je nodig hebt en klik op het pijltje om verder te gaan.",
       "inputPlaceholder": "Zoek- of filterplugins (bijv. Productie, Voorraad, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Accountbeveiliging & Compliance",
-          "body": "Klanten zijn verantwoordelijk voor de beveiliging van gebruikersgegevens en de nauwkeurigheid van wettelijke indieningen (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel houdt een onveranderlijk auditlogboek bij van systeem- en AI-acties."
+          "body": "Klanten zijn verantwoordelijk voor de beveiliging van gebruikersgegevens en de nauwkeurigheid van wettelijke indieningen (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel houdt een onveranderlijk auditlogboek bij van systeem- en AI-acties."
         },
         {
           "heading": "3. Eigendom & Geldend Recht",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Contact & Live Demo",
-      "subtitle": "Neem rechtstreeks contact op met ons voor vragen over ERPIntel, 1-daagse datamigratie of KOSGEB-geschikte productieimplementaties.",
+      "subtitle": "Neem rechtstreeks contact op met ons voor vragen over ERPIntel, 1-daagse datamigratie of EU-geschikte productieimplementaties.",
       "ownerLabel": "Contact",
       "phoneLabel": "Telefoon",
       "emailLabel": "E-mail",

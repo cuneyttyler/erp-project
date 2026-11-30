@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Načrti in vključeni vtičniki",
       "title": "Pregledni načrti z vključenimi vtičniki",
-      "body": "Vsak načrt vključuje osnovno računovodstvo, skladnost s turškim GİB, Base AI Assistant in enodnevni uvoz podatkov. Začnite z enomesečnim brezplačnim preizkusom.",
+      "body": "Vsak načrt vključuje osnovno računovodstvo, skladnost s turškim EU e-Invoicing, Base AI Assistant in enodnevni uvoz podatkov. Začnite z enomesečnim brezplačnim preizkusom.",
       "perUser": "na mesec (+ DDV) • 1-mesečna brezplačna preizkusna doba",
       "indicative": "Podatki TRY so ilustrativni pri 1 USD = 38,00 TRY; letno predplačilo pomeni 12 mesecev za ceno 10.",
       "addOn": "Potrebujete dodaten modul (CRM, KADROVSKE ZADEVE/SGK, POS, E-trgovina, napredni poslovni sistem)? Dodajte ga po enotni ceni na uporabnika.",
@@ -321,7 +321,7 @@
           "audience": "1–5 uporabnikov • CNC, laser in delavnice",
           "price": "250 $ / mesec",
           "features": [
-            "Osnovno financiranje in turški GİB paket",
+            "Osnovno financiranje in turški EU e-Invoicing paket",
             "Osnovni AI pomočnik",
             "1 vtičnik po izbiri (inventar ali delovni nalogi)",
             "Uvoz podatkov v 1 dnevu"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategorija 1: KOBİ / Job-Shop",
+          "name": "Kategorija 1: SME / Job-Shop",
           "audience": "5–15 uporabnikov • Proizvodnja na podlagi naročil",
           "price": "490 $ / mesec",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategorija 2: OSB srednje velikosti",
+          "name": "Kategorija 2: Mid-Sized srednje velikosti",
           "audience": "15–40 uporabnikov • serijske proizvodne obrate",
           "price": "1.250 $ / mesec",
           "features": [
@@ -349,7 +349,7 @@
             "Vključeno: večvrstični MRP in polna črtna koda WMS",
             "Vključeno: Prodaja in CRM + Kadrovska služba in obračun plač (SGK)",
             "Vključeno: 2.500 mesečnih AI akcijskih kreditov",
-            "Upravičen do KOSGEB Digital Transformation"
+            "Upravičen do EU Digital Transformation"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Je pripravljen na turško e-Faturo in e-Defter?",
-          "a": "Še ne. Računovodstvo sledi Tekdüzen Hesap Planı, plače pa turškim pravilom, vendar se neposredna oddaja elektronskih dokumentov pri GİB še razvija. To je prva točka na načrtu."
+          "a": "Še ne. Računovodstvo sledi Tekdüzen Hesap Planı, plače pa turškim pravilom, vendar se neposredna oddaja elektronskih dokumentov pri EU e-Invoicing še razvija. To je prva točka na načrtu."
         },
         {
           "q": "Ali lahko popravim napako?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Začetna nastavitev • Izbira vtičnika",
       "title": "Katere vtičnike naj aktiviramo za vaše podjetje?",
-      "description": "Osnovno računovodstvo, skladnost s turškimi GİB in AI pomočnik so vedno vključeni. Spodaj izberite module, ki jih potrebujete, in kliknite puščico za nadaljevanje.",
+      "description": "Osnovno računovodstvo, skladnost s turškimi EU e-Invoicing in AI pomočnik so vedno vključeni. Spodaj izberite module, ki jih potrebujete, in kliknite puščico za nadaljevanje.",
       "inputPlaceholder": "Iskanje ali filtriranje vtičnikov (npr. proizvodnja, zaloge, kadrovska služba)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Varnost računa in skladnost",
-          "body": "Stranke so odgovorne za varnost uporabniških poverilnic in točnost zakonskih prijav (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel vodi nespremenljiv dnevnik revizij sistemskih in AI dejanj."
+          "body": "Stranke so odgovorne za varnost uporabniških poverilnic in točnost zakonskih prijav (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel vodi nespremenljiv dnevnik revizij sistemskih in AI dejanj."
         },
         {
           "heading": "3. Lastništvo in veljavno pravo",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kontakt in predstavitev v živo",
-      "subtitle": "Za vprašanja o ERPIntel, enodnevni migraciji podatkov ali proizvodnih uvedbah, upravičenih do KOSGEB, se obrnite neposredno na njih.",
+      "subtitle": "Za vprašanja o ERPIntel, enodnevni migraciji podatkov ali proizvodnih uvedbah, upravičenih do EU, se obrnite neposredno na njih.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefon",
       "emailLabel": "E-pošta",

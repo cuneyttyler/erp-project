@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Plaanid ja kaasasolevad pistikprogrammid",
       "title": "Läbipaistvad plaanid koos kaasasolevate pluginatega",
-      "body": "Iga plaan sisaldab Core Accountingut, Türgi GİB vastavust, Base AI assistenti ja 1-päevast andmete importimist. Alusta 1-kuulise tasuta prooviperioodiga.",
+      "body": "Iga plaan sisaldab Core Accountingut, Türgi EU e-Invoicing vastavust, Base AI assistenti ja 1-päevast andmete importimist. Alusta 1-kuulise tasuta prooviperioodiga.",
       "perUser": "kuus (+ käibemaks) • 1-kuuline tasuta prooviperiood",
       "indicative": "TRY andmed on illustreerivad: 1 USD = 38,00 TRY; aastane ettemakse annab 12 kuud hinnaga 10.",
       "addOn": "Kas vajad lisamoodulit (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Lisa see fikseeritud kasutaja hinnaga.",
@@ -321,7 +321,7 @@
           "audience": "1–5 kasutajat • CNC, laser ja töökojad",
           "price": "250 $ / kuus",
           "features": [
-            "Core Finance & Türgi GİB pakett",
+            "Core Finance & Türgi EU e-Invoicing pakett",
             "Baas-tehisintellekti assistent",
             "1 valitud plugin (laoseisu või töökorraldused)",
             "1-päevane andmete import"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategooria 1: KOBİ / Tööpood",
+          "name": "Kategooria 1: SME / Tööpood",
           "audience": "5–15 kasutajat • Tellimuspõhine tootmine",
           "price": "490 $ / kuus",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "2. kategooria: OSB keskmise suurusega",
+          "name": "2. kategooria: Mid-Sized keskmise suurusega",
           "audience": "15–40 kasutajat • Seeriatootmistehased",
           "price": "1 250 $ / kuus",
           "features": [
@@ -349,7 +349,7 @@
             "Kaasas: mitmerealine MRP ja täisvöötkoodiga WMS",
             "Sisaldab: Müük & CRM + personalitöö ja palgaarvestus (SGK)",
             "Sisaldab: 2 500 kuust tehisintellekti tegevuskrediiti",
-            "KOSGEB digitransformatsioon on sobilik"
+            "EU digitransformatsioon on sobilik"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Kas see on valmis Türgi e-Fatura ja e-Defteri jaoks?",
-          "a": "Veel mitte. Raamatupidamine järgib Tekdüzen Hesap Planı-d ja palgaarvestus järgib Türgi reegleid, kuid otsene e-dokumendi esitamine GİB-ile on endiselt ehitusjärgus. See on juhtplaanis esimene punkt."
+          "a": "Veel mitte. Raamatupidamine järgib Tekdüzen Hesap Planı-d ja palgaarvestus järgib Türgi reegleid, kuid otsene e-dokumendi esitamine EU e-Invoicing-ile on endiselt ehitusjärgus. See on juhtplaanis esimene punkt."
         },
         {
           "q": "Kas ma saan vea tagasi võtta?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Esialgne seadistus • Plugina valik",
       "title": "Milliseid pluginaid peaksime teie ettevõttele aktiveerima?",
-      "description": "Põhiraamatupidamine, Türgi GİB vastavus ja AI Assistant on alati kaasas. Valige allpool vajalikud moodulid ja klõpsake noolt jätkamiseks.",
+      "description": "Põhiraamatupidamine, Türgi EU e-Invoicing vastavus ja AI Assistant on alati kaasas. Valige allpool vajalikud moodulid ja klõpsake noolt jätkamiseks.",
       "inputPlaceholder": "Otsi või filtreeri pluginaid (nt tootmine, laoseis, personaliosakond)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Konto turvalisus ja vastavus",
-          "body": "Kliendid vastutavad kasutajate volituste turvalisuse ja seadusjärgsete dokumentide täpsuse eest (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel haldab muutumatut auditi logi süsteemi ja tehisintellekti tegevustest."
+          "body": "Kliendid vastutavad kasutajate volituste turvalisuse ja seadusjärgsete dokumentide täpsuse eest (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel haldab muutumatut auditi logi süsteemi ja tehisintellekti tegevustest."
         },
         {
           "heading": "3. Omandiõigus ja kohaldatav õigus",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kontakt ja reaalajas demo",
-      "subtitle": "Võtke otse ühendust küsimuste korral ERPIntel, 1-päevase andmete migratsiooni või KOSGEB-i sobilike tootmisjuurutuste kohta.",
+      "subtitle": "Võtke otse ühendust küsimuste korral ERPIntel, 1-päevase andmete migratsiooni või EU-i sobilike tootmisjuurutuste kohta.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefon",
       "emailLabel": "Meil",

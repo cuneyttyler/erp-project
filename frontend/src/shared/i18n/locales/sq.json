@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Planet & Plugin-et e Përfshira",
       "title": "Planet transparente me plugin-e të përfshira",
-      "body": "Çdo plan përfshin Kontabilitetin Bazë, përputhshmërinë turke me GİB, Asistentin Bazë AI dhe Importimin e të Dhënave 1-Ditore. Filloni me një provë falas 1-mujore.",
+      "body": "Çdo plan përfshin Kontabilitetin Bazë, përputhshmërinë turke me EU e-Invoicing, Asistentin Bazë AI dhe Importimin e të Dhënave 1-Ditore. Filloni me një provë falas 1-mujore.",
       "perUser": "për muaj (+ TVSH) • provë falas 1-mujore",
       "indicative": "Shifrat TRY janë ilustruese me 1 USD = 38.00 TRY; parapagimi vjetor jep 12 muaj për çmimin 10.",
       "addOn": "Keni nevojë për një modul shtesë (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Shtojeni me një tarifë fikse për përdorues.",
@@ -321,7 +321,7 @@
           "audience": "1–5 përdorues • CNC, lazer dhe punëtori pune",
           "price": "$250 / muaj",
           "features": [
-            "Financat Bazë & Paketa GİB Turke",
+            "Financat Bazë & Paketa EU e-Invoicing Turke",
             "Asistenti Bazë AI",
             "1 Plugin i Zgjedhur (Inventar ose Urdhra Pune)",
             "Importi i të Dhënave 1-Ditore"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategoria 1: KOBİ / Punëtori",
+          "name": "Kategoria 1: SME / Punëtori",
           "audience": "5–15 përdorues • Prodhimi me porosi",
           "price": "$490 / muaj",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategoria 2: OSB Madhësi e Mesme",
+          "name": "Kategoria 2: Mid-Sized Madhësi e Mesme",
           "audience": "15–40 përdorues • Fabrika prodhimi serik",
           "price": "$1,250 / muaj",
           "features": [
@@ -349,7 +349,7 @@
             "Përfshirë: MRP me shumë linja dhe WMS me barkod të plotë",
             "Përfshirë: Shitje & CRM + HR & Paga (SGK)",
             "Përfshirë: 2,500 kredite mujore të Aksionit me AI",
-            "I pranueshëm për Transformimin Digjital KOSGEB"
+            "I pranueshëm për Transformimin Digjital EU"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "A është gati për e-Fatura dhe e-Defter turke?",
-          "a": "Akoma jo. Kontabiliteti ndjek Tekdüzen Hesap Planı dhe pagat sipas rregullave turke, por dorëzimi i drejtpërdrejtë i dokumenteve elektronike me GİB është ende në ndërtim. Është pika e parë në planin e veprimit."
+          "a": "Akoma jo. Kontabiliteti ndjek Tekdüzen Hesap Planı dhe pagat sipas rregullave turke, por dorëzimi i drejtpërdrejtë i dokumenteve elektronike me EU e-Invoicing është ende në ndërtim. Është pika e parë në planin e veprimit."
         },
         {
           "q": "A mund të korrigjoj një gabim?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Konfigurimi Fillestar • Zgjedhja e Plugin-it",
       "title": "Cilat plugin-e duhet të aktivizojmë për biznesin tuaj?",
-      "description": "Kontabiliteti bazë, përputhshmëria me GİB turke dhe Asistenti AI janë gjithmonë të përfshira. Zgjidhni modulet që ju nevojiten më poshtë dhe klikoni shigjetën për të vazhduar.",
+      "description": "Kontabiliteti bazë, përputhshmëria me EU e-Invoicing turke dhe Asistenti AI janë gjithmonë të përfshira. Zgjidhni modulet që ju nevojiten më poshtë dhe klikoni shigjetën për të vazhduar.",
       "inputPlaceholder": "Kërko ose filtro plugin-et (p.sh. Prodhimi, Inventari, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Siguria dhe Përputhshmëria e Llogarisë",
-          "body": "Klientët janë përgjegjës për sigurinë e kredencialeve të përdoruesve dhe saktësinë e dokumenteve ligjore (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel mban një regjistër auditimi të pandryshueshëm të veprimeve të sistemit dhe IA-së."
+          "body": "Klientët janë përgjegjës për sigurinë e kredencialeve të përdoruesve dhe saktësinë e dokumenteve ligjore (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel mban një regjistër auditimi të pandryshueshëm të veprimeve të sistemit dhe IA-së."
         },
         {
           "heading": "3. Pronësia dhe Ligji Qeverisës",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Contact & Live Demo",
-      "subtitle": "Kontaktoni drejtpërdrejt për pyetje rreth ERPIntel, migrimit të të dhënave 1-ditore, ose implementimeve të prodhimit të kualifikuara për KOSGEB.",
+      "subtitle": "Kontaktoni drejtpërdrejt për pyetje rreth ERPIntel, migrimit të të dhënave 1-ditore, ose implementimeve të prodhimit të kualifikuara për EU.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefoni",
       "emailLabel": "Email",

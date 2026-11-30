@@ -308,7 +308,7 @@
     "plans": {
       "eyebrow": "Plany i włączone wtyczki",
       "title": "Przejrzyste plany z dołączonymi wtyczkami",
-      "body": "Każdy plan obejmuje Core Accounting, zgodność z Turkish GİB, Base AI Assistant oraz 1-dniowy import danych. Zacznij od miesięcznego bezpłatnego okresu próbnego.",
+      "body": "Każdy plan obejmuje Core Accounting, zgodność z Turkish EU e-Invoicing, Base AI Assistant oraz 1-dniowy import danych. Zacznij od miesięcznego bezpłatnego okresu próbnego.",
       "perUser": "miesięcznie (+ VAT) • 1-miesięczny bezpłatny okres próbny",
       "indicative": "Dane TRY są obrazowe przy 1 USD = 38,00 TRY; roczna przedpłata daje 12 miesięcy przy cenie 10.",
       "addOn": "Potrzebujesz dodatkowego modułu (CRM, HR/SGK, POS, E-COMMERCE, Advanced BI)? Dodaj go za stałą stawkę za użytkownika.",
@@ -321,7 +321,7 @@
           "audience": "1–5 użytkowników • CNC, laser i warsztaty pracy",
           "price": "250 USD / mies.",
           "features": [
-            "Core Finance & Turkish GİB Pack",
+            "Core Finance & EU e-Invoicing Pack",
             "Podstawowy asystent AI",
             "1 wtyczka wyboru (inwentaryzacja lub zlecenia pracy)",
             "Import danych w ciągu 1 dnia"
@@ -329,7 +329,7 @@
         },
         {
           "key": "growth",
-          "name": "Kategoria 1: KOBİ / Warsztat",
+          "name": "Kategoria 1: SME / Warsztat",
           "audience": "5–15 użytkowników • Produkcja oparta na zamówieniach",
           "price": "490 USD / mies.",
           "features": [
@@ -341,7 +341,7 @@
         },
         {
           "key": "professional",
-          "name": "Kategoria 2: OSB średniej wielkości",
+          "name": "Kategoria 2: Mid-Sized średniej wielkości",
           "audience": "15–40 użytkowników • Zakłady produkcji seryjnej",
           "price": "1 250 USD / mies.",
           "features": [
@@ -349,7 +349,7 @@
             "W zestawie: wieloliniowy MRP i pełny kod kreskowy WMS",
             "W zestawie: Sprzedaż i CRM + HR i płace (SGK)",
             "W zestawie: 2 500 miesięcznych kredytów akcji AI",
-            "Kwalifikujący się do KOSGEB Digital Transformation"
+            "Kwalifikujący się do EU Digital Transformation"
           ]
         },
         {
@@ -410,7 +410,7 @@
         },
         {
           "q": "Czy jest gotowy na Turkish e-Fatura i e-Defter?",
-          "a": "Jeszcze nie. Księgowość opiera się na planie Tekdüzen Hesap, a płace według tureckich przepisów, ale bezpośrednie składanie dokumentów elektronicznych do GİB jest nadal budowane. To pierwszy punkt na mapie drogowej."
+          "a": "Jeszcze nie. Księgowość opiera się na planie Tekdüzen Hesap, a płace według tureckich przepisów, ale bezpośrednie składanie dokumentów elektronicznych do EU e-Invoicing jest nadal budowane. To pierwszy punkt na mapie drogowej."
         },
         {
           "q": "Czy mogę cofnąć błąd?",
@@ -486,7 +486,7 @@
     "step1": {
       "eyebrow": "Początkowa instalacja • Wybór wtyczki",
       "title": "Które wtyczki powinniśmy aktywować dla Twojej firmy?",
-      "description": "Zawsze uwzględnia się podstawowe rachunkowości, zgodność z tureckimi GİB oraz asystent AI. Wybierz moduły, których potrzebujesz poniżej, i kliknij strzałkę, aby kontynuować.",
+      "description": "Zawsze uwzględnia się podstawowe rachunkowości, zgodność z tureckimi EU e-Invoicing oraz asystent AI. Wybierz moduły, których potrzebujesz poniżej, i kliknij strzałkę, aby kontynuować.",
       "inputPlaceholder": "Wyszukuj lub filtruj wtyczki (np. Produkcja, Zapasy, HR)..."
     },
     "step2": {
@@ -690,7 +690,7 @@
         },
         {
           "heading": "2. Bezpieczeństwo konta i zgodność",
-          "body": "Klienci są odpowiedzialni za bezpieczeństwo danych uwierzytelniających użytkownika oraz poprawność zgłoszeń ustawowych (GİB e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel prowadzi niezmienny dziennik audytu działań systemu i AI."
+          "body": "Klienci są odpowiedzialni za bezpieczeństwo danych uwierzytelniających użytkownika oraz poprawność zgłoszeń ustawowych (EU e-Invoicing e-Fatura, e-Arşiv, e-Defter, SGK). ERPIntel prowadzi niezmienny dziennik audytu działań systemu i AI."
         },
         {
           "heading": "3. Własność i prawo właściwe",
@@ -717,7 +717,7 @@
     },
     "contactPage": {
       "title": "Kontakt i demo na żywo",
-      "subtitle": "W razie pytań dotyczących ERPIntel, migracji danych w ciągu 1 dnia lub wdrożeń produkcyjnych kwalifikujących się do KOSGEB, skontaktuj się bezpośrednio z nimi.",
+      "subtitle": "W razie pytań dotyczących ERPIntel, migracji danych w ciągu 1 dnia lub wdrożeń produkcyjnych kwalifikujących się do EU, skontaktuj się bezpośrednio z nimi.",
       "ownerLabel": "Kontakt",
       "phoneLabel": "Telefon",
       "emailLabel": "E-mail",
