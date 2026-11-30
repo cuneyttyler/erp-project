@@ -159,7 +159,7 @@
       "signUp": "Prijavite se"
     },
     "hero": {
-      "eyebrow": "ERP za mala in srednje velika podjetja",
+      "eyebrow": "AI-nativni ERP za sodobno proizvodnjo in delovanje",
       "title": "Vodite celotno podjetje na enem mestu in preprosto vprašajte za tisto, kar potrebujete.",
       "body": "ERPIntel združuje finance, zaloge, nabavo, prodajo, proizvodnjo, kadrovske zadeve in maloprodajo v en sistem. V vse je vgrajen AI asistent: poišče informacije, nariše graf in pripravi delo za vašo odobritev.",
       "primary": "Začnite 1-mesečno brezplačno preizkusno obdobje",
@@ -651,6 +651,10 @@
       "accountCode": "Koda računa",
       "accountName": "Ime računa",
       "accountType": "Vrsta računa"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

@@ -651,6 +651,10 @@
       "accountCode": "Sąskaitos kodas",
       "accountName": "Paskyros pavadinimas",
       "accountType": "Sąskaitos tipas"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

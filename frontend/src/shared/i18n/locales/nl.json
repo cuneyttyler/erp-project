@@ -651,6 +651,10 @@
       "accountCode": "Accountcode",
       "accountName": "Accountnaam",
       "accountType": "Accounttype"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

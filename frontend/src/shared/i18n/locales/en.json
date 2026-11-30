@@ -1901,6 +1901,10 @@
       "accountCode": "Account Code",
       "accountName": "Account Name",
       "accountType": "Account Type"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

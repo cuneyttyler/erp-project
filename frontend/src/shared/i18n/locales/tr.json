@@ -1006,7 +1006,7 @@
       "signUp": "Kayıt Ol"
     },
     "hero": {
-      "eyebrow": "Küçük ve orta ölçekli şirketler için ERP",
+      "eyebrow": "Modern Üretim ve Operasyonlar İçin Yapay Zekâ Doğal ERP",
       "title": "Tüm şirketi tek yerden yönetin; ihtiyacınız olanı sormanız yeterli.",
       "body": "ERPIntel finans, stok, satın alma, satış, üretim, İK ve perakendeyi tek sistemde toplar. Hepsinin içinde bir AI asistanı vardır: kayıtları bulur, grafiği çizer ve işi onayınıza hazırlar.",
       "primary": "1 Ay Ücretsiz Başla",
@@ -1901,6 +1901,10 @@
       "accountCode": "Hesap Kodu",
       "accountName": "Hesap Adı",
       "accountType": "Hesap Türü"
+    },
+    "sourceGroups": {
+      "international": "Uluslararası yazılımlar",
+      "local": "Yerel yazılımlar (ülkeye göre)"
     }
   },
   "legal": {

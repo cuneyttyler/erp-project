@@ -651,6 +651,10 @@
       "accountCode": "Kod konta",
       "accountName": "Nazwa konta",
       "accountType": "Typ konta"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

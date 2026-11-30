@@ -124,7 +124,7 @@ def create_message(system: str, messages: list[dict], tools: list[dict], context
             messages,
             tools,
             context,
-            extra_headers={"HTTP-Referer": "https://erpintel.com", "X-Title": "ERPIntel"},
+            extra_headers={"HTTP-Referer": "https://erpintel.net", "X-Title": "ERPIntel"},
         )
     return _openai_compatible_message(MISTRAL_CHAT_URL, "Mistral", api_key, system, messages, tools, context)
 

@@ -159,7 +159,7 @@
       "signUp": "Înscrie-te"
     },
     "hero": {
-      "eyebrow": "ERP pentru companii mici și mijlocii",
+      "eyebrow": "ERP nativ AI pentru fabricarea și operațiunile moderne",
       "title": "Conduce întreaga companie dintr-un singur loc și cere pur și simplu ce ai nevoie.",
       "body": "ERPIntel reunește finanțele, stocurile, achizițiile, vânzările, producția, HR și retailul într-un singur sistem. Un asistent AI este integrat în toate acestea: caută informații, desenează graficul și pregătește lucrările pentru ca tu să le aprobi.",
       "primary": "Începe perioada de probă gratuită de 1 lună",
@@ -651,6 +651,10 @@
       "accountCode": "Cod de cont",
       "accountName": "Numele contului",
       "accountType": "Tipul contului"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

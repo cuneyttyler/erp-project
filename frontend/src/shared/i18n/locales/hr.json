@@ -651,6 +651,10 @@
       "accountCode": "Šifra računa",
       "accountName": "Naziv računa",
       "accountType": "Vrsta računa"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

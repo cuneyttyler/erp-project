@@ -27,6 +27,7 @@ from apps.plugins.models import PluginState
 from apps.plugins.registry import PLUGINS
 from apps.sales_crm.models import Lead
 
+from .import_sources import apply_source_columns, source_catalog
 from .models import Account, Bill, BillLine, Entity, Invoice, InvoiceLine, Item, Party
 
 ALLOWED_PACKAGES = frozenset(p.package for p in PLUGINS if p.package is not None)
@@ -78,6 +79,8 @@ SOURCE_SYSTEMS = [
         ),
     },
 ]
+
+SOURCE_SYSTEMS.extend(source_catalog())
 
 VALID_SOURCES = frozenset(s["key"] for s in SOURCE_SYSTEMS)
 
@@ -648,6 +651,7 @@ def run_import(
     use_llm: str = "auto",
     table_hint: str = "",
 ) -> dict[str, Any]:
+    rows = apply_source_columns(rows, source)
     llm_info: dict[str, Any] | None = None
     should_try_llm = use_llm == "true" or (
         use_llm == "auto" and (source == "excel_csv" or not _has_known_columns(rows, table_hint=table_hint))

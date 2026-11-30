@@ -159,7 +159,7 @@
       "signUp": "Inscreva-se"
     },
     "hero": {
-      "eyebrow": "ERP para pequenas e médias empresas",
+      "eyebrow": "ERP Nativo de IA para Manufatura e Operações Modernas",
       "title": "Administre a empresa inteira de um só lugar e peça apenas o que você precisa.",
       "body": "ERPIntel reúne finanças, estoque, compras, vendas, produção, RH e varejo em um único sistema. Um assistente de IA está integrado a tudo isso: ele pesquisa informações, desenha gráficos e prepara o trabalho para você aprovar.",
       "primary": "Comece o Teste Gratuito de 1 Mês",
@@ -651,6 +651,10 @@
       "accountCode": "Código da Conta",
       "accountName": "Nome da conta",
       "accountType": "Tipo de Conta"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

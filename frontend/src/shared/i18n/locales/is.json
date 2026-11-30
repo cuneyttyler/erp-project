@@ -651,6 +651,10 @@
       "accountCode": "Reikningskóði",
       "accountName": "Nafn reiknings",
       "accountType": "Tegund reiknings"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

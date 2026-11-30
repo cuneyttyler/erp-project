@@ -651,6 +651,10 @@
       "accountCode": "Код на сметка",
       "accountName": "Име на сметка",
       "accountType": "Тип на сметка"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

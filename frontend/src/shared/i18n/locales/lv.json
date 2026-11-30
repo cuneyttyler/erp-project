@@ -651,6 +651,10 @@
       "accountCode": "Konta kods",
       "accountName": "Konta nosaukums",
       "accountType": "Konta veids"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

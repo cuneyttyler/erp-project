@@ -159,7 +159,7 @@
       "signUp": "Regjistrohu"
     },
     "hero": {
-      "eyebrow": "ERP për kompani të vogla dhe të mesme",
+      "eyebrow": "ERP i Integruar me AI për Prodhimin dhe Operacionet Moderne",
       "title": "Drejto të gjithë kompaninë nga një vend dhe thjesht kërko atë që të duhet.",
       "body": "ERPIntel bashkon financat, stokun, blerjet, shitjet, prodhimin, HR dhe shitjen me pakicë në një sistem të vetëm. Një asistent AI është i integruar në të gjitha këto: ai kërkon gjërat, vizaton grafikun dhe përgatit punën për ju që ta miratoni.",
       "primary": "Filloni Provën Falas 1-Mujore",
@@ -651,6 +651,10 @@
       "accountCode": "Kodi i llogarisë",
       "accountName": "Emri i llogarisë",
       "accountType": "Lloji i llogarisë"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

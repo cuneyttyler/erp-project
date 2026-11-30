@@ -159,7 +159,7 @@
       "signUp": "Registrovať sa"
     },
     "hero": {
-      "eyebrow": "ERP pre malé a stredné firmy",
+      "eyebrow": "AI-native ERP pre modernú výrobu a prevádzku",
       "title": "Riadiť celú firmu z jedného miesta a jednoducho požiadať o to, čo potrebujete.",
       "body": "ERPIntel spája financie, zásoby, nákup, predaj, výrobu, HR a maloobchod do jedného systému. AI asistent je zabudovaný vo všetkom: vyhľadáva informácie, kreslí graf a pripravuje prácu na schválenie.",
       "primary": "Začnite 1-mesačnú bezplatnú skúšobnú verziu",
@@ -651,6 +651,10 @@
       "accountCode": "Kód účtu",
       "accountName": "Názov účtu",
       "accountType": "Typ účtu"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

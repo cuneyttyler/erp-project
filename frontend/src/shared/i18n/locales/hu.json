@@ -651,6 +651,10 @@
       "accountCode": "Számlakód",
       "accountName": "Fióknév",
       "accountType": "Fióktípus"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

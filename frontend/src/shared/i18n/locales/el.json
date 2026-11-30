@@ -651,6 +651,10 @@
       "accountCode": "Κωδικός Λογαριασμού",
       "accountName": "Όνομα Λογαριασμού",
       "accountType": "Τύπος Λογαριασμού"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

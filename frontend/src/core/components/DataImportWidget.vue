@@ -9,6 +9,7 @@ interface SourceInfo {
   key: string
   label: string
   sample_csv: string
+  countries?: string[]
 }
 
 interface ImportResult {
@@ -67,6 +68,8 @@ const isImporting = ref(false)
 const errorMessage = ref('')
 const result = ref<ImportResult | null>(null)
 
+const internationalSources = computed(() => sources.value.filter((s) => !s.countries?.length))
+const localSources = computed(() => sources.value.filter((s) => s.countries?.length))
 const currentSource = computed(() => sources.value.find((s) => s.key === selectedSource.value))
 
 onMounted(async () => {
@@ -157,21 +160,20 @@ async function submitImport() {
 <template>
   <div class="space-y-4">
     <!-- Source Software Selector -->
-    <div class="flex flex-wrap justify-center gap-2">
-      <button
-        v-for="src in sources"
-        :key="src.key"
-        type="button"
-        class="rounded-lg border px-3 py-1.5 text-xs font-medium transition"
-        :class="
-          selectedSource === src.key
-            ? 'border-blue-600 bg-blue-600 text-white shadow-sm'
-            : 'border-neutral-300 bg-white text-neutral-700 hover:border-blue-400 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-200'
-        "
-        @click="selectedSource = src.key"
+    <div class="flex justify-center">
+      <select
+        v-model="selectedSource"
+        class="w-full max-w-md rounded-lg border border-neutral-300 bg-white px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-900"
       >
-        {{ src.label }}
-      </button>
+        <optgroup :label="t('dataImport.sourceGroups.international')">
+          <option v-for="src in internationalSources" :key="src.key" :value="src.key">{{ src.label }}</option>
+        </optgroup>
+        <optgroup v-if="localSources.length" :label="t('dataImport.sourceGroups.local')">
+          <option v-for="src in localSources" :key="src.key" :value="src.key">
+            {{ src.label }} ({{ src.countries?.join(', ') }})
+          </option>
+        </optgroup>
+      </select>
     </div>
 
     <!-- Data Type & Sample Helper -->

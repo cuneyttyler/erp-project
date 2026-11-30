@@ -9,7 +9,7 @@ TENANT_COOKIE_NAME = "erp_tenant"
 
 class SingleUrlTenantMiddleware(MiddlewareMixin):
     """
-    Allows all customers to access the app from a single URL (e.g. erpintel.com
+    Allows all customers to access the app from a single URL (e.g. erpintel.net
     or localhost:5173) instead of requiring per-customer subdomains.
 
     Runs right after TenantMainMiddleware (which sets the default host tenant)

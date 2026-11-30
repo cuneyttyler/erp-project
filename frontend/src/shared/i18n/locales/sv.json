@@ -159,7 +159,7 @@
       "signUp": "Registrera dig"
     },
     "hero": {
-      "eyebrow": "ERP för små och medelstora företag",
+      "eyebrow": "AI-infödd ERP för modern tillverkning och verksamhet",
       "title": "Driv hela företaget från ett ställe och be bara om det du behöver.",
       "body": "ERPIntel samlar ekonomi, lager, inköp, försäljning, produktion, HR och detaljhandel i ett och samma system. En AI-assistent är inbyggd i allt: den kollar upp saker, ritar diagrammet och förbereder arbetet för dig att godkänna.",
       "primary": "Starta 1-månads gratis provperiod",
@@ -651,6 +651,10 @@
       "accountCode": "Kontokod",
       "accountName": "Kontonamn",
       "accountType": "Kontotyp"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

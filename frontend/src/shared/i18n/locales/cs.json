@@ -651,6 +651,10 @@
       "accountCode": "Kód účtu",
       "accountName": "Název účtu",
       "accountType": "Typ účtu"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

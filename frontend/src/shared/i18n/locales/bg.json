@@ -651,6 +651,10 @@
       "accountCode": "Код на акаунта",
       "accountName": "Име на акаунта",
       "accountType": "Тип акаунт"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {

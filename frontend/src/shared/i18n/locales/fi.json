@@ -651,6 +651,10 @@
       "accountCode": "Tilikoodi",
       "accountName": "Tilin nimi",
       "accountType": "Tilityyppi"
+    },
+    "sourceGroups": {
+      "international": "International software",
+      "local": "Local software (by country)"
     }
   },
   "legal": {
