@@ -147,7 +147,7 @@ function conversation(text) {
         type: 'table', title: text.t1, resource: 'invoice', columns: ['party', 'due_date', 'days_overdue', 'balance_due'], total: 3,
         rows: [
           { party: (text.party2 || 'Ege Lojistik A.Ş.'), due_date: '2026-09-09', days_overdue: 34, balance_due: '21400.00' },
-          { party: 'Karadeniz Tekstil Ltd. Şti.', due_date: '2026-09-28', days_overdue: 15, balance_due: '13200.00' },
+          { party: (text.party3 || 'Karadeniz Tekstil Ltd. Şti.'), due_date: '2026-09-28', days_overdue: 15, balance_due: '13200.00' },
           { party: (text.party4 || 'Marmara Gıda Ltd. Şti.'), due_date: '2026-10-06', days_overdue: 7, balance_due: '8000.00' },
         ],
       }]),
