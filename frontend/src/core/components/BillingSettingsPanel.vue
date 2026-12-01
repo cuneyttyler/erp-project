@@ -135,16 +135,31 @@ onMounted(loadBilling)
 const selectedPlanObj = computed(() => billing.value?.plans.find((p) => p.key === selectedPlan.value) ?? null)
 const isCurrentActivePlan = computed(() => billing.value?.billing_status === 'active' && billing.value?.plan === selectedPlan.value)
 
+const EUR_PRICES: Record<string, number> = {
+  starter: 299,
+  growth: 650,
+  professional: 1490,
+  enterprise: 2990,
+}
+
+function planMonthlyPrice(p: { key: string; monthly_price_try: number }) {
+  if (locale.value === 'tr') return p.monthly_price_try
+  return EUR_PRICES[p.key] ?? Math.round(p.monthly_price_try / 38)
+}
+
 const totalAmount = computed(() => {
-  const monthly = selectedPlanObj.value?.monthly_price_try ?? 0
+  const monthly = selectedPlanObj.value ? planMonthlyPrice(selectedPlanObj.value) : 0
   if (billingCycle.value === 'annual') {
     return Math.round(monthly * 12 * 0.8)
   }
   return monthly
 })
 
-function formatTry(val: number) {
-  return new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 0 }).format(val) + ' TL'
+function formatPrice(val: number) {
+  if (locale.value === 'tr') {
+    return new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 0 }).format(val) + ' TL'
+  }
+  return '€' + new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(val)
 }
 
 async function submitPayment() {
@@ -300,7 +315,7 @@ async function cancelSubscription() {
             {{ locale === 'tr' ? p.name_tr : p.name_en }}
           </div>
           <div class="mt-1 text-lg font-bold text-blue-600 dark:text-blue-400">
-            {{ formatTry(billingCycle === 'annual' ? Math.round(p.monthly_price_try * 12 * 0.8) : p.monthly_price_try) }}
+            {{ formatPrice(billingCycle === 'annual' ? Math.round(planMonthlyPrice(p) * 12 * 0.8) : planMonthlyPrice(p)) }}
           </div>
           <div class="mt-0.5 text-[11px] text-neutral-500">
             {{ billingCycle === 'annual' ? t('settings.billing.perYear') : t('settings.billing.perMonth') }}
@@ -333,7 +348,7 @@ async function cancelSubscription() {
 
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div class="text-sm font-semibold text-neutral-900 dark:text-white">
-          {{ t('settings.billing.totalLabel') }}: {{ formatTry(totalAmount) }}
+          {{ t('settings.billing.totalLabel') }}: {{ formatPrice(totalAmount) }}
         </div>
         <button
           type="submit"
@@ -372,7 +387,7 @@ async function cancelSubscription() {
             <tr v-for="item in billing.history" :key="item.id" class="border-b border-neutral-100 dark:border-neutral-800/60">
               <td class="py-2 pr-3">{{ item.date }}</td>
               <td class="py-2 pr-3 uppercase">{{ item.plan }} ({{ item.billing_cycle }})</td>
-              <td class="py-2 pr-3 font-medium">{{ formatTry(item.amount) }}</td>
+              <td class="py-2 pr-3 font-medium">{{ formatPrice(item.amount) }}</td>
               <td class="py-2 pr-3 font-mono text-[11px] text-neutral-500">{{ item.id }}</td>
               <td class="py-2">
                 <span class="rounded bg-emerald-100 px-2 py-0.5 text-[11px] font-medium uppercase text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
