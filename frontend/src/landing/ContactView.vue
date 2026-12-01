@@ -7,7 +7,7 @@ import PublicFooter from './PublicFooter.vue'
 
 const { t, locale } = useI18n()
 
-const form = reactive({ name: '', company: '', email: '', phone: '', message: '' })
+const form = reactive({ name: '', company: '', email: '', message: '' })
 const sent = ref(false)
 const sending = ref(false)
 const sendError = ref('')
@@ -25,7 +25,6 @@ async function submit() {
         name: form.name.trim(),
         company: form.company.trim(),
         email: form.email.trim(),
-        phone: form.phone.trim(),
         message: form.message.trim(),
       }),
     })
@@ -70,7 +69,6 @@ async function submit() {
             {{ t('legal.contactPage.subtitle') }}
           </p>
           <div class="space-y-2 rounded-xl border border-neutral-200 bg-neutral-50 p-5 text-sm dark:border-neutral-800 dark:bg-neutral-900">
-            <p><strong>{{ t('legal.contactPage.phoneLabel') }}:</strong> <a href="tel:+905336321254" class="text-blue-600 hover:underline">+90 533 632 12 54</a></p>
             <p><strong>{{ t('legal.contactPage.emailLabel') }}:</strong> <a href="mailto:support@erpintel.net" class="text-blue-600 hover:underline">support@erpintel.net</a></p>
             <p><strong>Web:</strong> <a href="https://erpintel.net" class="text-blue-600 hover:underline">https://erpintel.net</a></p>
           </div>
@@ -81,15 +79,9 @@ async function submit() {
             <label class="mb-1 block text-xs text-neutral-500">{{ t('legal.contactPage.form.name') }}</label>
             <input v-model="form.name" required class="w-full rounded border border-neutral-300 px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
           </div>
-          <div class="grid grid-cols-2 gap-2">
-            <div>
-              <label class="mb-1 block text-xs text-neutral-500">{{ t('legal.contactPage.form.company') }}</label>
-              <input v-model="form.company" class="w-full rounded border border-neutral-300 px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-            </div>
-            <div>
-              <label class="mb-1 block text-xs text-neutral-500">{{ t('legal.contactPage.form.phone') }}</label>
-              <input v-model="form.phone" class="w-full rounded border border-neutral-300 px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
-            </div>
+          <div>
+            <label class="mb-1 block text-xs text-neutral-500">{{ t('legal.contactPage.form.company') }}</label>
+            <input v-model="form.company" class="w-full rounded border border-neutral-300 px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-800" />
           </div>
           <div>
             <label class="mb-1 block text-xs text-neutral-500">{{ t('legal.contactPage.form.email') }}</label>
