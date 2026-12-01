@@ -27,6 +27,11 @@ class TrackVisitView(APIView):
     permission_classes = [permissions.AllowAny]
 
     def post(self, request):
+        user = getattr(request, "user", None)
+        if user and user.is_authenticated and (
+            user.is_staff or user.is_superuser or getattr(user, "is_org_admin", False)
+        ):
+            return Response(status=status.HTTP_204_NO_CONTENT)
         path = str(request.data.get("path") or "/").strip()[:255] or "/"
         referrer = str(request.data.get("referrer") or "").strip()[:512]
         country = (request.META.get("HTTP_CF_IPCOUNTRY") or "").strip().upper()[:8]
