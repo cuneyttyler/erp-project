@@ -1,7 +1,7 @@
 from django.urls import include, path
 from rest_framework.routers import DefaultRouter
 
-from . import billing, onboarding, views
+from . import analytics, billing, onboarding, views
 
 router = DefaultRouter()
 router.register("entities", views.EntityViewSet, basename="entity")
@@ -25,6 +25,8 @@ urlpatterns = [
     path("auth/me/", views.MeView.as_view(), name="me"),
     path("geo/", views.GeoContextView.as_view(), name="geo"),
     path("contact/", views.ContactMessageView.as_view(), name="contact"),
+    path("analytics/track/", analytics.TrackVisitView.as_view(), name="analytics-track"),
+    path("analytics/traffic/", analytics.TrafficStatsView.as_view(), name="analytics-traffic"),
     path("onboarding/setup/", onboarding.OnboardingSetupView.as_view(), name="onboarding-setup"),
     path("onboarding/import/", onboarding.DataImportView.as_view(), name="onboarding-import"),
     path("billing/", billing.BillingStatusView.as_view(), name="billing-status"),

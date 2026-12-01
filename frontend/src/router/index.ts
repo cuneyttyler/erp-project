@@ -3,6 +3,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import DashboardView from '@/core/views/DashboardView.vue'
 import LoginView from '@/core/views/LoginView.vue'
 import { pluginRoutes } from '@/plugins/registry'
+import { apiClient } from '@/shared/api/client'
 import { useAuthStore } from '@/shared/stores/auth'
 import { usePluginStore } from '@/shared/stores/plugins'
 
@@ -78,4 +79,11 @@ router.beforeEach(async (to) => {
     }
   }
   return true
+})
+
+router.afterEach((to) => {
+  apiClient.post('core/analytics/track/', {
+    path: to.fullPath,
+    referrer: typeof document !== 'undefined' ? document.referrer || '' : '',
+  }).catch(() => {})
 })

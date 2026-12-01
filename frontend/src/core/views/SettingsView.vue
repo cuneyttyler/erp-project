@@ -6,6 +6,7 @@ import { useRoute, useRouter } from 'vue-router'
 
 import BillingSettingsPanel from '@/core/components/BillingSettingsPanel.vue'
 import DataImportWidget from '@/core/components/DataImportWidget.vue'
+import TrafficAnalyticsPanel from '@/core/components/TrafficAnalyticsPanel.vue'
 import { useAuthStore } from '@/shared/stores/auth'
 
 const { t, locale } = useI18n()
@@ -13,14 +14,16 @@ const auth = useAuthStore()
 const route = useRoute()
 const router = useRouter()
 
-type SettingsTab = 'profile' | 'import' | 'billing'
+type SettingsTab = 'profile' | 'import' | 'billing' | 'traffic'
 
 const activeTab = ref<SettingsTab>(
   route.query.tab === 'import' && auth.isOrgAdmin
     ? 'import'
     : route.query.tab === 'billing' && auth.isOrgAdmin
       ? 'billing'
-      : 'profile',
+      : route.query.tab === 'traffic' && auth.isOrgAdmin
+        ? 'traffic'
+        : 'profile',
 )
 
 watch(
@@ -30,6 +33,8 @@ watch(
       activeTab.value = 'import'
     } else if (tab === 'billing' && auth.isOrgAdmin) {
       activeTab.value = 'billing'
+    } else if (tab === 'traffic' && auth.isOrgAdmin) {
+      activeTab.value = 'traffic'
     } else if (tab === 'profile') {
       activeTab.value = 'profile'
     }
@@ -183,6 +188,20 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
       >
         <ArrowUpTrayIcon class="h-4 w-4" />
         {{ t('settings.tabs.dataImport') }}
+      </button>
+
+      <button
+        v-if="auth.isOrgAdmin"
+        type="button"
+        class="inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition"
+        :class="
+          activeTab === 'traffic'
+            ? 'border-blue-600 text-blue-600 dark:border-blue-400 dark:text-blue-400'
+            : 'border-transparent text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-200'
+        "
+        @click="selectTab('traffic')"
+      >
+        Traffic
       </button>
     </div>
 
@@ -370,6 +389,10 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
         <p class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">{{ t('dataImport.pageSubtitle') }}</p>
       </div>
       <DataImportWidget />
+    </div>
+
+    <div v-else-if="activeTab === 'traffic' && auth.isOrgAdmin" class="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      <TrafficAnalyticsPanel />
     </div>
   </div>
 </template>

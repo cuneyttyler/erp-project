@@ -563,3 +563,20 @@ class SavedView(models.Model):
 
     def __str__(self) -> str:
         return f"{self.screen_key}:{self.name} ({'shared' if self.is_shared else self.owner})"
+
+
+class SiteVisit(models.Model):
+    """Lightweight incoming web traffic log (country from Cloudflare CF-IPCountry)."""
+
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    path = models.CharField(max_length=255, db_index=True)
+    country = models.CharField(max_length=8, blank=True, default="", db_index=True)
+    ip_hash = models.CharField(max_length=64, blank=True, default="", db_index=True)
+    referrer = models.CharField(max_length=512, blank=True, default="")
+    user_agent = models.CharField(max_length=255, blank=True, default="")
+
+    class Meta:
+        ordering = ["-created_at"]
+
+    def __str__(self) -> str:
+        return f"{self.created_at:%Y-%m-%d %H:%M} {self.country or '-'} {self.path}"
