@@ -160,8 +160,8 @@ const migrationSteps = computed(() => tm('landing.migration.steps') as Titled[])
 const tiers = computed(() => tm('landing.plans.tiers') as Tier[])
 
 const REGIONAL_PRICES: Record<'tr' | 'eu' | 'global', readonly string[]> = {
-  tr: ['9.500 TL', '18.620 TL', '47.500 TL', '98.800 TL'],
-  eu: ['€299', '€650', '€1,490', '€2,990'],
+  tr: ['6.500 TL', '12.900 TL', '27.500 TL', '54.900 TL'],
+  eu: ['€149', '€349', '€790', '€1,590'],
   global: ['$250', '$490', '$1,250', '$2,600'],
 }
 
