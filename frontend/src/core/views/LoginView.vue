@@ -94,6 +94,12 @@ async function submitForgot() {
 
       <p v-if="error" class="text-sm text-red-600">{{ error }}</p>
 
+      <div class="text-right text-xs">
+        <RouterLink to="/#plans" class="font-medium text-blue-600 hover:underline dark:text-blue-400">
+          {{ t('landing.hero.cta') }}
+        </RouterLink>
+      </div>
+
       <button
         type="submit"
         :disabled="submitting"
@@ -145,11 +151,5 @@ async function submitForgot() {
         {{ t('login.backToLogin') }}
       </button>
     </form>
-
-    <p class="mt-4 text-center text-xs text-neutral-600 dark:text-neutral-400">
-      <RouterLink to="/#plans" class="font-medium text-blue-600 hover:underline dark:text-blue-400">
-        {{ t('landing.hero.ctaPrimary') }}
-      </RouterLink>
-    </p>
   </div>
 </template>
