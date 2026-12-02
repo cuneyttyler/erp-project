@@ -159,16 +159,7 @@ const migrationSources = computed(() => tm('landing.migration.sources') as strin
 const migrationSteps = computed(() => tm('landing.migration.steps') as Titled[])
 const tiers = computed(() => tm('landing.plans.tiers') as Tier[])
 
-const REGIONAL_PRICES: Record<'tr' | 'eu' | 'global', readonly string[]> = {
-  tr: ['10.000 TL'],
-  eu: ['€200'],
-  global: ['$200'],
-}
 
-function tierPrice(tier: Tier, index: number): string {
-  const region = locale.value === 'tr' ? 'tr' : 'eu'
-  return REGIONAL_PRICES[region][index] ?? rt(tier.price)
-}
 
 onMounted(() => {
   void initGeoLocale()
@@ -177,8 +168,7 @@ const todayItems = computed(() => tm('landing.roadmap.today.items') as string[])
 const nextItems = computed(() => tm('landing.roadmap.next.items') as string[])
 const faqItems = computed(() => tm('landing.faq.items') as { q: string; a: string }[])
 
-// The plan most OSB factories land on (Category 2: 15-40 users).
-const HIGHLIGHTED_TIER = 2
+
 
 const container = 'mx-auto w-full max-w-6xl px-5 sm:px-8'
 // Side-by-side sections give the screenshot the wider column: it's a full
