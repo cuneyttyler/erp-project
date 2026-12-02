@@ -150,6 +150,30 @@ async function handleNextStep() {
             </button>
           </div>
 
+          <!-- Core Starter Packages (Always Included, Locked) -->
+          <div class="text-left">
+            <p class="mb-2 text-xs font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
+              {{ locale === 'tr' ? 'Çekirdek Paketler (Her Zaman Dahil)' : 'Core Starter Packages (Included)' }}
+            </p>
+            <div class="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              <div
+                v-for="coreName in (locale === 'tr'
+                  ? ['Çoklu Şirket', 'Genel Muhasebe', 'Cari (Alacak/Borç)', 'Ürün Kataloğu']
+                  : ['Multi-Entity', 'General Ledger', 'AR / AP', 'Item Catalog'])"
+                :key="coreName"
+                class="flex items-center justify-between gap-2 rounded-lg border border-blue-200 bg-blue-50/50 px-3 py-2 text-xs font-medium text-neutral-700 opacity-85 dark:border-blue-900/50 dark:bg-blue-950/20 dark:text-neutral-300"
+              >
+                <span class="truncate">{{ coreName }}</span>
+                <CheckIcon class="h-4 w-4 shrink-0 text-blue-600 dark:text-blue-400" />
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between text-xs text-neutral-500 dark:text-neutral-400">
+            <span>{{ locale === 'tr' ? 'Ek Modüller (En fazla 3 seçin)' : 'Add-on Plugins (Select up to 3)' }}</span>
+            <span class="font-semibold text-neutral-700 dark:text-neutral-200">{{ selectedPackages.length }} / 3</span>
+          </div>
+
           <!-- Selectable Plugin Grid -->
           <div class="grid grid-cols-1 gap-2.5 text-left sm:grid-cols-2">
             <button
