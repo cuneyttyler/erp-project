@@ -84,13 +84,6 @@ interface Titled {
   title: string
   body: string
 }
-interface Tier {
-  key?: string
-  name: string
-  audience: string
-  price: string
-  features: string[]
-}
 const router = useRouter()
 const auth = useAuthStore()
 
