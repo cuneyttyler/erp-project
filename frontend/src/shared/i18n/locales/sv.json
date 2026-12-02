@@ -311,7 +311,7 @@
       "body": "Varje plan inkluderar Core Accounting, turkisk EU e-Invoicing-efterlevnad, Bas-AI-assistent och 1-dagars dataimport. Börja med en gratis provmånad.",
       "perUser": "per månad (+ moms) • 1 månads gratis provperiod",
       "indicative": "TRY-siffror är illustrativa vid 1 USD = 38,00 TRY; årlig förbetalning ger 12 månader för priset av 10.",
-      "addOn": "Behöver du ett extra modul (CRM, HR/SGK, POS, E-handel, Avancerad BI)? Lägg till det till ett fast pris per användare.",
+      "addOn": "Behöver du ett extra modul (CRM, HR & Payroll, POS, E-handel, Avancerad BI)? Lägg till det till ett fast pris per användare.",
       "popular": "Mest populär",
       "cta": "Starta 1 månads gratis provperiod",
       "tiers": [
@@ -456,7 +456,7 @@
       "body": "Importera kunder, leverantörer, produktkataloger och kontoplan från Logo, Netsis, Mikro, SAP Business One eller Excel/CSV på några minuter – utan månader av konsultarbete.",
       "sources": [
         "Logotyp (Tiger / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Spring / Hoppa / Flyg)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Årlig förbetalning och tilläggsprogram",
-          "body": "Årlig förbetalning erbjuder 12 månader till priset av 10 (16,7% besparing). Valfria tilläggsprogram (CRM, HR/SGK, POS, E-handel, Avancerad BI) kan läggas till mot en fast månadsavgift per användare."
+          "body": "Årlig förbetalning erbjuder 12 månader till priset av 10 (16,7% besparing). Valfria tilläggsprogram (CRM, HR & Payroll, POS, E-handel, Avancerad BI) kan läggas till mot en fast månadsavgift per användare."
         },
         {
           "heading": "3. Avbokning och återbetalningar",

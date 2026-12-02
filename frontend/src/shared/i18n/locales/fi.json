@@ -311,7 +311,7 @@
       "body": "Jokainen suunnitelma sisältää Core Accountingin, Turkish EU e-Invoicing:n vaatimustenmukaisuuden, Base AI Assistantin ja 1-Day Data Importin. Aloita kuukauden ilmaisella kokeilujaksolla.",
       "perUser": "kuukaudessa (+ ALV) • 1 kuukauden ilmainen kokeilu",
       "indicative": "TRY-luvut ovat havainnollistavia: 1 USD = 38,00 TRY; vuosittainen ennakkomaksu antaa 12 kuukautta hintaan 10.",
-      "addOn": "Tarvitsetko lisämoduulin (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Lisää se kiinteällä käyttäjämaksulla.",
+      "addOn": "Tarvitsetko lisämoduulin (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Lisää se kiinteällä käyttäjämaksulla.",
       "popular": "Suosituin",
       "cta": "Aloita 1 kuukauden ilmainen kokeilu",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Tuo tietosi helposti olemassa olevasta ohjelmistostasi",
       "body": "Tuo asiakkaat, toimittajat, tuotekatalogit ja tilikartat Logosta, Netsisistä, Mikrosta, SAP Business Onesta tai Excel/CSV:stä minuuteissa – ilman kuukausien konsultointia.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Juokse / Hyppää / Lennä)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Vuosittainen ennakkomaksu ja lisäosat",
-          "body": "Vuosittainen ennakkomaksu tarjoaa 12 kuukautta hintaan 10 kuukautta (16,7 % säästö). Valinnaiset lisäosat (CRM, HR/SGK, POS, VERKKOKAUPPA, Advanced BI) voidaan lisätä kiinteällä käyttäjämaksulla per käyttäjä."
+          "body": "Vuosittainen ennakkomaksu tarjoaa 12 kuukautta hintaan 10 kuukautta (16,7 % säästö). Valinnaiset lisäosat (CRM, HR & Payroll, POS, VERKKOKAUPPA, Advanced BI) voidaan lisätä kiinteällä käyttäjämaksulla per käyttäjä."
         },
         {
           "heading": "3. Peruutukset ja hyvitykset",

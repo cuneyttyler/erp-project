@@ -311,7 +311,7 @@
       "body": "Iga plaan sisaldab Core Accountingut, Türgi EU e-Invoicing vastavust, Base AI assistenti ja 1-päevast andmete importimist. Alusta 1-kuulise tasuta prooviperioodiga.",
       "perUser": "kuus (+ käibemaks) • 1-kuuline tasuta prooviperiood",
       "indicative": "TRY andmed on illustreerivad: 1 USD = 38,00 TRY; aastane ettemakse annab 12 kuud hinnaga 10.",
-      "addOn": "Kas vajad lisamoodulit (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Lisa see fikseeritud kasutaja hinnaga.",
+      "addOn": "Kas vajad lisamoodulit (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Lisa see fikseeritud kasutaja hinnaga.",
       "popular": "Kõige populaarsem",
       "cta": "Alusta 1-kuulist tasuta prooviperioodi",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Tooge oma andmed lihtsalt olemasolevast tarkvarast",
       "body": "Impordi kliendid, tarnijad, tootekataloogid ja kontograafik Logo, Netsis, Mikro, SAP Business One või Excel/CSV kaudu minutitega – ilma kuudepikkuse konsultatsioonita.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Jooks / Hüppa / Lenda)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Aastane ettemaksmine ja lisapluginad",
-          "body": "Aastane ettemakse pakub 12 kuud hinnaga 10 (16,7% sääst). Valikulisi pluginaid (CRM, HR/SGK, POS, E-Commerce, Advanced BI) saab lisada kasutaja kohta fikseeritud kuutasu eest."
+          "body": "Aastane ettemakse pakub 12 kuud hinnaga 10 (16,7% sääst). Valikulisi pluginaid (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) saab lisada kasutaja kohta fikseeritud kuutasu eest."
         },
         {
           "heading": "3. Tühistamine ja tagasimaksed",

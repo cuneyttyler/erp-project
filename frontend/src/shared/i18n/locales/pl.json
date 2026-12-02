@@ -311,7 +311,7 @@
       "body": "Każdy plan obejmuje Core Accounting, zgodność z Turkish EU e-Invoicing, Base AI Assistant oraz 1-dniowy import danych. Zacznij od miesięcznego bezpłatnego okresu próbnego.",
       "perUser": "miesięcznie (+ VAT) • 1-miesięczny bezpłatny okres próbny",
       "indicative": "Dane TRY są obrazowe przy 1 USD = 38,00 TRY; roczna przedpłata daje 12 miesięcy przy cenie 10.",
-      "addOn": "Potrzebujesz dodatkowego modułu (CRM, HR/SGK, POS, E-COMMERCE, Advanced BI)? Dodaj go za stałą stawkę za użytkownika.",
+      "addOn": "Potrzebujesz dodatkowego modułu (CRM, HR & Payroll, POS, E-COMMERCE, Advanced BI)? Dodaj go za stałą stawkę za użytkownika.",
       "popular": "Najpopularniejsze",
       "cta": "Rozpocznij 1-miesięczny bezpłatny okres próbny",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Łatwo przenieś dane z istniejącego oprogramowania",
       "body": "Importuj klientów, dostawców, katalogi produktów oraz plan kont z Logo, Netsis, Mikro, SAP Business One lub Excel/CSV w kilka minut — bez miesięcy konsultacji.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Bieg / Skok / Latanie)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Roczna przedpłata i wtyczki dodatkowe",
-          "body": "Roczna przedpłata oferuje 12 miesięcy w cenie 10 (16,7% oszczędności). Opcjonalne wtyczki (CRM, HR/SGK, POS, E-Commerce, Advanced BI) można dodać za stałą miesięczną opłatą za użytkownika."
+          "body": "Roczna przedpłata oferuje 12 miesięcy w cenie 10 (16,7% oszczędności). Opcjonalne wtyczki (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) można dodać za stałą miesięczną opłatą za użytkownika."
         },
         {
           "heading": "3. Anulowanie i zwroty",

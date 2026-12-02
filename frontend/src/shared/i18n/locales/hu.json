@@ -311,7 +311,7 @@
       "body": "Minden csomag tartalmazza a Core Accountingot, a török EU e-Invoicing megfelelőséget, a Base AI Assistantot és az 1 napos adatimportot. Kezdje egy 1 hónapos ingyenes próbaverzióval.",
       "perUser": "havonta (+ ÁFA) • 1 hónapos ingyenes próbaidőszak",
       "indicative": "A TRY adatok szemléltetőek: 1 USD = 38,00 TRY; az éves előtörlesztés 12 hónapot jelent 10 árért.",
-      "addOn": "Szüksége van egy extra modulra (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Adja hozzá fix felhasználónkénti díjért.",
+      "addOn": "Szüksége van egy extra modulra (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Adja hozzá fix felhasználónkénti díjért.",
       "popular": "Legnépszerűbb",
       "cta": "Kezdje el az 1 hónapos ingyenes próbaidőszakot",
       "tiers": [
@@ -456,7 +456,7 @@
       "body": "Importálja az ügyfeleket, beszállítókatalógusokat és számlajegyeket a Logo, Netsis, Mikro, SAP Business One vagy Excel/CSV rendszerekből percek alatt – hónapokig tartó tanácsadás nélkül.",
       "sources": [
         "Logó (Tiger / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Fuss / Ugrás / Repülés)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Éves előrefizetés és kiegészítő bővítmények",
-          "body": "Az éves előtörlesztés 12 hónapot kínál 10 hónapos áron (16,7% kedvezmény). Opcionális bővítmények (CRM, HR/SGK, POS, E-Commerce, Advanced BI) fix havi díj ellenében adhatók hozzá."
+          "body": "Az éves előtörlesztés 12 hónapot kínál 10 hónapos áron (16,7% kedvezmény). Opcionális bővítmények (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) fix havi díj ellenében adhatók hozzá."
         },
         {
           "heading": "3. Lemondás és visszatérítés",

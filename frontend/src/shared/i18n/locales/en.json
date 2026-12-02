@@ -1062,7 +1062,7 @@
         },
         "hr": {
           "title": "HR and payroll",
-          "body": "Employee records, leave requests, and monthly payroll with SGK premiums, income tax and stamp duty calculated."
+          "body": "Employee records, leave requests, and monthly payroll with social security premiums, income tax and stamp duty calculated."
         },
         "pos": {
           "title": "Retail (POS)",
@@ -1158,7 +1158,7 @@
       "body": "Every plan includes Core Accounting, EU VAT & e-Invoicing compliance, Base AI Assistant, and 1-Day Data Import. Start with a 1-month free trial.",
       "perUser": "per month (+ VAT) • 1-month free trial",
       "indicative": "TRY figures are illustrative at 1 USD = 38.00 TRY; annual prepayment gives 12 months for the price of 10.",
-      "addOn": "Need an extra module (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Add it at a flat per-user rate.",
+      "addOn": "Need an extra module (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Add it at a flat per-user rate.",
       "popular": "Most popular",
       "cta": "Start 1-Month Free Trial",
       "tiers": [
@@ -1194,7 +1194,7 @@
           "features": [
             "Everything in Category 1",
             "Included: Multi-Line MRP & Full Barcode WMS",
-            "Included: Sales & CRM + HR & Payroll (SGK)",
+            "Included: Sales & CRM + HR & Payroll",
             "Included: 2,500 Monthly AI Action Credits",
             "EU Digital Transformation & Audit Ready"
           ]
@@ -1231,9 +1231,9 @@
       "next": {
         "title": "Coming next",
         "items": [
-          "Turkish e-documents: e-Fatura, e-Arşiv, e-Defter, e-İrsaliye",
-          "SGK e-Bildirge and KDV declarations",
-          "Migration from Logo and Mikro",
+          "European e-Invoicing (UBL, Peppol, XRechnung, Factur-X)",
+          "Statutory payroll & VAT/tax declarations",
+          "Migration from local & international ERPs (DATEV, Sage, Exact, SAP B1)",
           "Scheduled AI agents that work on their own",
           "Project management",
           "Single sign-on"
@@ -1256,7 +1256,7 @@
           "a": "No. Each area is a plugin. Start with finance and add inventory, sales or payroll when you need them. Removing a plugin hides its screens without deleting any data."
         },
         {
-          "q": "Is it ready for Turkish e-Fatura and e-Defter?",
+          "q": "Is it ready for European e-Invoicing and tax compliance?",
           "a": "Not yet. The accounting follows the Tekdüzen Hesap Planı and payroll follows Turkish rules, but direct e-document filing with EU e-Invoicing is still being built. It is the first item on the roadmap."
         },
         {
@@ -1300,11 +1300,11 @@
     "migration": {
       "eyebrow": "1-Day Data Import",
       "title": "Easily bring your data from your existing software",
-      "body": "Import customers, vendors, item catalogs, and chart of accounts from Logo, Netsis, Mikro, SAP Business One, or Excel/CSV in minutes—without months of consulting.",
+      "body": "Import customers, vendors, item catalogs, and chart of accounts from DATEV, Sage, Exact, SAP Business One, or Excel/CSV in minutes—without months of consulting.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
-        "Mikro (Run / Jump / Fly)",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
+        "Visma / Pohoda / Subiekt",
         "SAP Business One",
         "Excel / CSV / JSON"
       ],
@@ -1315,7 +1315,7 @@
         },
         {
           "title": "2. Automatic Field Mapping",
-          "body": "ERPIntel automatically recognizes Logo, Netsis, Mikro, and SAP B1 columns and validates tax IDs, SKUs, and units."
+          "body": "ERPIntel automatically recognizes DATEV, Sage, Exact, and SAP B1 columns and validates tax IDs, SKUs, and units."
         },
         {
           "title": "3. Live in One Day",
@@ -1742,7 +1742,7 @@
     "step2": {
       "eyebrow": "Initial Setup • Data Import",
       "title": "Import data from your existing software",
-      "description": "Paste rows or upload an export from Logo, Netsis, Mikro, SAP Business One, or Excel/CSV. You can also skip and import later."
+      "description": "Paste rows or upload an export from DATEV, Sage, Exact, SAP Business One, or Excel/CSV. You can also skip and import later."
     },
     "packages": {
       "inventory": {
@@ -1961,7 +1961,7 @@
         },
         {
           "heading": "2. Annual Prepayment & Add-On Plugins",
-          "body": "Annual prepayment offers 12 months for the price of 10 (16.7% savings). Optional plugins (CRM, HR/SGK, POS, E-Commerce, Advanced BI) can be added at a flat per-user monthly fee."
+          "body": "Annual prepayment offers 12 months for the price of 10 (16.7% savings). Optional plugins (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) can be added at a flat per-user monthly fee."
         },
         {
           "heading": "3. Cancellation & Refunds",

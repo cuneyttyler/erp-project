@@ -311,7 +311,7 @@
       "body": "Jeder Plan umfasst Kernbuchhaltung, türkische EU e-Invoicing-Konformität, Base AI Assistant und 1-tägigen Datenimport. Beginnen Sie mit einer einmonatigen kostenlosen Testversion.",
       "perUser": "pro Monat (+ MwSt.) • 1 Monat kostenlose Testversion",
       "indicative": "Die TRY-Zahlen dienen der Veranschaulichung und betragen 1 USD = 38,00 TRY; Bei jährlicher Vorauszahlung erhalten Sie 12 Monate zum Preis von 10.",
-      "addOn": "Benötigen Sie ein zusätzliches Modul (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Fügen Sie es zu einem Pauschalpreis pro Benutzer hinzu.",
+      "addOn": "Benötigen Sie ein zusätzliches Modul (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Fügen Sie es zu einem Pauschalpreis pro Benutzer hinzu.",
       "popular": "Am beliebtesten",
       "cta": "Starten Sie eine einmonatige kostenlose Testversion",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Übertragen Sie Ihre Daten ganz einfach aus Ihrer vorhandenen Software",
       "body": "Importieren Sie Kunden, Lieferanten, Artikelkataloge und Kontenpläne in wenigen Minuten aus Logo, Netsis, Mikro, SAP Business One oder Excel/CSV – ohne monatelange Beratung.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Laufen / Springen / Fliegen)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Jährliche Vorauszahlung und Add-On-Plugins",
-          "body": "Jährliche Vorauszahlung bietet 12 Monate zum Preis von 10 (16,7 % Ersparnis). Optionale Plugins (CRM, HR/SGK, POS, E-Commerce, Advanced BI) können gegen eine monatliche Pauschalgebühr pro Benutzer hinzugefügt werden."
+          "body": "Jährliche Vorauszahlung bietet 12 Monate zum Preis von 10 (16,7 % Ersparnis). Optionale Plugins (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) können gegen eine monatliche Pauschalgebühr pro Benutzer hinzugefügt werden."
         },
         {
           "heading": "3. Stornierung und Rückerstattung",

@@ -311,7 +311,7 @@
       "body": "Fiecare plan include Core Accounting, EU VAT & e-Invoicing compliance, Base AI Assistant și import de date în 1 zi. Începeți cu o perioadă de probă gratuită de 1 lună.",
       "perUser": "pe lună (+ TVA) • 1 lună de probă gratuită",
       "indicative": "Cifrele TRY sunt ilustrative la 1 USD = 38,00 TRY; rambursarea anticipată anuală oferă 12 luni pentru prețul de 10.",
-      "addOn": "Ai nevoie de un modul suplimentar (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Adaugă-l la un tarif fix per utilizator.",
+      "addOn": "Ai nevoie de un modul suplimentar (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Adaugă-l la un tarif fix per utilizator.",
       "popular": "Cel mai popular",
       "cta": "Începe perioada de probă gratuită de 1 lună",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Aduceți cu ușurință datele din software-ul existent",
       "body": "Importați clienți, furnizori, cataloage de articole și planul contabil din Logo, Netsis, Mikro, SAP Business One sau Excel/CSV în câteva minute—fără luni întregi de consultanță.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Alergat / Sări / Zbor)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Preplată anuală și pluginuri suplimentare",
-          "body": "Plata anticipată anuală oferă 12 luni pentru prețul de 10 luni (reducere de 16,7%). Plugin-uri opționale (CRM, HR/SGK, POS, E-Commerce, Advanced BI) pot fi adăugate contra unei taxe lunare fixe per utilizator."
+          "body": "Plata anticipată anuală oferă 12 luni pentru prețul de 10 luni (reducere de 16,7%). Plugin-uri opționale (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) pot fi adăugate contra unei taxe lunare fixe per utilizator."
         },
         {
           "heading": "3. Anulare și rambursări",

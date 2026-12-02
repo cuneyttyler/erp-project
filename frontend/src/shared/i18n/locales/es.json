@@ -311,7 +311,7 @@
       "body": "Cada plan incluye contabilidad básica, cumplimiento de EU e-Invoicing turco, asistente básico de IA e importación de datos de 1 día. Comience con una prueba gratuita de 1 mes.",
       "perUser": "por mes (+ IVA) • 1 mes de prueba gratis",
       "indicative": "Las cifras de TRY son ilustrativas: 1 USD = 38,00 TRY; El prepago anual da 12 meses por el precio de 10.",
-      "addOn": "¿Necesita un módulo adicional (CRM, HR/SGK, POS, comercio electrónico, BI avanzado)? Agréguelo a una tarifa fija por usuario.",
+      "addOn": "¿Necesita un módulo adicional (CRM, HR & Payroll, POS, comercio electrónico, BI avanzado)? Agréguelo a una tarifa fija por usuario.",
       "popular": "mas popular",
       "cta": "Comience la prueba gratuita de 1 mes",
       "tiers": [
@@ -456,7 +456,7 @@
       "body": "Importe clientes, proveedores, catálogos de artículos y plan de cuentas desde Logo, Netsis, Mikro, SAP Business One o Excel/CSV en minutos, sin meses de consultoría.",
       "sources": [
         "Logotipo (Tigre / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Correr / Saltar / Volar)",
         "SAP Business One",
         "Excel/CSV/JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Complementos complementarios y de prepago anual",
-          "body": "Ofertas de prepago anual 12 meses por el precio de 10 (ahorro del 16,7%). Se pueden agregar complementos opcionales (CRM, HR/SGK, POS, comercio electrónico, BI avanzado) por una tarifa mensual fija por usuario."
+          "body": "Ofertas de prepago anual 12 meses por el precio de 10 (ahorro del 16,7%). Se pueden agregar complementos opcionales (CRM, HR & Payroll, POS, comercio electrónico, BI avanzado) por una tarifa mensual fija por usuario."
         },
         {
           "heading": "3. Cancelación y reembolsos",

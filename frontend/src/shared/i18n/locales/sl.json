@@ -456,7 +456,7 @@
       "body": "Uvozite stranke, dobavitelje, kataloge izdelkov in kontni načrt iz Logo, Netsis, Mikro, SAP Business One ali Excel/CSV v nekaj minutah – brez mesecev svetovanja.",
       "sources": [
         "Logotip (Tiger / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Tek / Skok / Letenje)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Letno predplačilo in dodatni vtičniki",
-          "body": "Letno predplačilo ponuja 12 mesecev po ceni 10 (16,7 % prihranek). Izbirni vtičniki (CRM, HR/SGK, POS, E-Commerce, Advanced BI) so na voljo za fiksno mesečno naročnino na uporabnika."
+          "body": "Letno predplačilo ponuja 12 mesecev po ceni 10 (16,7 % prihranek). Izbirni vtičniki (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) so na voljo za fiksno mesečno naročnino na uporabnika."
         },
         {
           "heading": "3. Preklic in vračila",

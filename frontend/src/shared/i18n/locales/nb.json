@@ -311,7 +311,7 @@
       "body": "Hver plan inkluderer Core Accounting, Turkish EU e-Invoicing-samsvar, Base AI Assistant og 1-dags dataimport. Start med en 1-måneds gratis prøveperiode.",
       "perUser": "per måned (+ MVA) • 1-måneds gratis prøveperiode",
       "indicative": "TRY-tallene er illustrative med 1 USD = 38,00 TRY; årlig forhåndsbetaling gir 12 måneder til prisen 10.",
-      "addOn": "Trenger du en ekstra modul (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Legg det til til en fast pris per bruker.",
+      "addOn": "Trenger du en ekstra modul (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Legg det til til en fast pris per bruker.",
       "popular": "Mest populære",
       "cta": "Start 1-måneds gratis prøveperiode",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Hent enkelt dataene dine fra din eksisterende programvare",
       "body": "Importer kunder, leverandører, varekataloger og kontoplaner fra Logo, Netsis, Mikro, SAP Business One eller Excel/CSV på få minutter—uten måneder med konsultasjon.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Løp / Hopp / Fly)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Årlig forhåndsbetaling og tilleggsplugins",
-          "body": "Årlige forhåndsinnbetalingstilbud i 12 måneder til prisen 10 (16,7 % besparelse). Valgfrie plugins (CRM, HR/SGK, POS, E-Commerce, Advanced BI) kan legges til mot en fast månedlig avgift per bruker."
+          "body": "Årlige forhåndsinnbetalingstilbud i 12 måneder til prisen 10 (16,7 % besparelse). Valgfrie plugins (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) kan legges til mot en fast månedlig avgift per bruker."
         },
         {
           "heading": "3. Avbestilling og refusjon",

@@ -311,7 +311,7 @@
       "body": "Çdo plan përfshin Kontabilitetin Bazë, përputhshmërinë turke me EU e-Invoicing, Asistentin Bazë AI dhe Importimin e të Dhënave 1-Ditore. Filloni me një provë falas 1-mujore.",
       "perUser": "për muaj (+ TVSH) • provë falas 1-mujore",
       "indicative": "Shifrat TRY janë ilustruese me 1 USD = 38.00 TRY; parapagimi vjetor jep 12 muaj për çmimin 10.",
-      "addOn": "Keni nevojë për një modul shtesë (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Shtojeni me një tarifë fikse për përdorues.",
+      "addOn": "Keni nevojë për një modul shtesë (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Shtojeni me një tarifë fikse për përdorues.",
       "popular": "Më të njohurat",
       "cta": "Filloni Provën Falas 1-Mujore",
       "tiers": [
@@ -456,7 +456,7 @@
       "body": "Importoni klientë, furnizues, katalogë artikujsh dhe diagramin e llogarive nga Logo, Netsis, Mikro, SAP Business One, ose Excel/CSV brenda pak minutash—pa muaj konsulence.",
       "sources": [
         "Logoja (Tiger / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Vrapim / Kërcim / Fluturim)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Parapagimi Vjetor & Plugin-et Shtesë",
-          "body": "Parapagimi vjetor ofron 12 muaj për çmimin 10 (kursim 16.7%). Shtojca opsionale (CRM, HR/SGK, POS, E-Commerce, Advanced BI) mund të shtohen me një tarifë fikse mujore për përdoruesin."
+          "body": "Parapagimi vjetor ofron 12 muaj për çmimin 10 (kursim 16.7%). Shtojca opsionale (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) mund të shtohen me një tarifë fikse mujore për përdoruesin."
         },
         {
           "heading": "3. Anulimi & Rimbursimet",

@@ -455,9 +455,9 @@
       "title": "Traga facilmente seus dados do seu software existente",
       "body": "Importe clientes, fornecedores, catálogos de itens e plano de contas do Logo, Netsis, Mikro, SAP Business One ou Excel/CSV em minutos—sem meses de consultoria.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
-        "Mikro (Run / Jump / Fly)",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
+        "Visma / Pohoda / Subiekt",
         "SAP Business One",
         "Excel / CSV / JSON"
       ],
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Pré-pagamento Anual & Plugins Adicionais",
-          "body": "O pré-pagamento anual oferece 12 meses pelo preço de 10 (economia de 16,7%). Plugins opcionais (CRM, HR/SGK, POS, E-Commerce, Advanced BI) podem ser adicionados por uma taxa mensal fixa por usuário."
+          "body": "O pré-pagamento anual oferece 12 meses pelo preço de 10 (economia de 16,7%). Plugins opcionais (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) podem ser adicionados por uma taxa mensal fixa por usuário."
         },
         {
           "heading": "3. Cancelamento & Reembolsos",

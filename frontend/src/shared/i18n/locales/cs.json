@@ -311,7 +311,7 @@
       "body": "Každý plán zahrnuje Core Accounting, souladu s tureckým EU e-Invoicing, Base AI Assistant a 1denní import dat. Začněte s 1měsíční zkušební verzí zdarma.",
       "perUser": "za měsíc (+ DPH) • 1měsíční zkušební verze zdarma",
       "indicative": "Čísla v TRY jsou ilustrativní při kurzu 1 USD = 38,00 TRY; roční předplacení poskytuje 12 měsíců za cenu 10.",
-      "addOn": "Potřebujete další modul (CRM, HR/SGK, POS, E-Commerce, Pokročilá BI)? Přidejte jej za jednotnou cenu na uživatele.",
+      "addOn": "Potřebujete další modul (CRM, HR & Payroll, POS, E-Commerce, Pokročilá BI)? Přidejte jej za jednotnou cenu na uživatele.",
       "popular": "Nejpopulárnější",
       "cta": "Začněte 1měsíční zkušební verzi zdarma",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Snadno přeneste svá data z vašeho stávajícího softwaru",
       "body": "Importujte zákazníky, dodavatele, katalogy položek a účtovný rozvrh z Logo, Netsis, Mikro, SAP Business One nebo Excel/CSV během několika minut – bez měsíců konzultací.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Běh / Skákání / Létání)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Roční předplatné a doplňkové pluginy",
-          "body": "Roční předplatné nabízí 12 měsíců za cenu 10 (úspora 16,7 %). Volitelné pluginy (CRM, HR/SGK, POS, E-Commerce, Pokročilý BI) lze přidat za jednotnou měsíční cenu na uživatele."
+          "body": "Roční předplatné nabízí 12 měsíců za cenu 10 (úspora 16,7 %). Volitelné pluginy (CRM, HR & Payroll, POS, E-Commerce, Pokročilý BI) lze přidat za jednotnou měsíční cenu na uživatele."
         },
         {
           "heading": "3. Zrušení a refundace",

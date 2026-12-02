@@ -311,7 +311,7 @@
       "body": "Elk plan bevat Core Accounting, Turkse EU e-Invoicing-compliance, Base AI Assistant en 1-Day Data Import. Begin met een gratis proefperiode van 1 maand.",
       "perUser": "per maand (+ btw) • 1 maand gratis proefperiode",
       "indicative": "TRY-cijfers zijn illustratief bij 1 USD = 38,00 TRY; de jaarlijkse vooraflossing geeft 12 maanden tegen de prijs van 10.",
-      "addOn": "Heb je een extra module nodig (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Voeg het toe tegen een vast tarief per gebruiker.",
+      "addOn": "Heb je een extra module nodig (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Voeg het toe tegen een vast tarief per gebruiker.",
       "popular": "Populairste",
       "cta": "Start 1 maand gratis proefperiode",
       "tiers": [
@@ -347,7 +347,7 @@
           "features": [
             "Alles in categorie 1",
             "Inbegrepen: Multi-Line MRP & Full Barcode WMS",
-            "Inbegrepen: Sales & CRM + HR & Payroll (SGK)",
+            "Inbegrepen: Sales & CRM + HR & Payroll",
             "Inbegrepen: 2.500 maandelijkse AI Action Credits",
             "EU Digital Transformation in aanmerking"
           ]
@@ -455,9 +455,9 @@
       "title": "Breng eenvoudig uw gegevens over vanuit uw bestaande software",
       "body": "Importeer klanten, leveranciers, productcatalogi en grootboekrekeningen van Logo, Netsis, Mikro, SAP Business One of Excel/CSV in enkele minuten—zonder maandenlange consultancy.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
-        "Mikro (Run / Jump / Fly)",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
+        "Visma / Pohoda / Subiekt",
         "SAP Business One",
         "Excel / CSV / JSON"
       ],
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Jaarlijkse Vooruitbetaling & Extra Plugins",
-          "body": "Jaarlijkse vooruitbetaling biedt 12 maanden voor de prijs van 10 (16,7% besparing). Optionele plugins (CRM, HR/SGK, POS, E-Commerce, Advanced BI) kunnen worden toegevoegd tegen een vast maandelijks bedrag per gebruiker."
+          "body": "Jaarlijkse vooruitbetaling biedt 12 maanden voor de prijs van 10 (16,7% besparing). Optionele plugins (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) kunnen worden toegevoegd tegen een vast maandelijks bedrag per gebruiker."
         },
         {
           "heading": "3. Annulering & Terugbetalingen",

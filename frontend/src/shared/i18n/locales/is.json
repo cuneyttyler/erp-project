@@ -311,7 +311,7 @@
       "body": "Hver áætlun inniheldur Core Accounting, Turkish EU e-Invoicing samræmi, Base AI Assistant og 1 dags gagnaflutning. Byrjaðu með 1 mánaðar ókeypis prufuáskrift.",
       "perUser": "á mánuði (+ virðisaukaskattur) • 1 mánaðar ókeypis prufuáskrift",
       "indicative": "TRY-tölur eru dæmigerðar: 1 USD = 38,00 TRY; árleg fyrirframgreiðsla gefur 12 mánuði fyrir verðið 10.",
-      "addOn": "Vantar þig auka einingu (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Bættu því við á föstu verði á hvern notanda.",
+      "addOn": "Vantar þig auka einingu (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Bættu því við á föstu verði á hvern notanda.",
       "popular": "Vinsælasti",
       "cta": "Byrjaðu 1 mánaðar ókeypis prufutímabil",
       "tiers": [
@@ -456,7 +456,7 @@
       "body": "Flytjaðu inn viðskiptavini, birgja, vöruskrár og reikningsyfirlit frá Logo, Netsis, Mikro, SAP Business One eða Excel/CSV á örfáum mínútum—án mánaða ráðgjafar.",
       "sources": [
         "Lógó (Tiger / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Hlaup / Hopp / Fljúg)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Árleg fyrirframgreiðsla og viðbætur",
-          "body": "Árleg fyrirframgreiðslutilboð í 12 mánuði fyrir verðið 10 (16,7% sparnaður). Valfrjálsar viðbætur (CRM, HR/SGK, POS, E-Commerce, Advanced BI) má bæta við gegn föstu mánaðargjaldi á hvern notanda."
+          "body": "Árleg fyrirframgreiðslutilboð í 12 mánuði fyrir verðið 10 (16,7% sparnaður). Valfrjálsar viðbætur (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) má bæta við gegn föstu mánaðargjaldi á hvern notanda."
         },
         {
           "heading": "3. Afpöntun og endurgreiðslur",

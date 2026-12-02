@@ -311,7 +311,7 @@
       "body": "Kiekvienas planas apima pagrindinę apskaitą, Turkijos GðB atitiktį, bazinį AI asistentą ir 1 dienos duomenų importą. Pradėkite nuo 1 mėnesio nemokamo bandomojo laikotarpio.",
       "perUser": "per mėnesį (+ PVM) • 1 mėnesio nemokamas bandomasis laikotarpis",
       "indicative": "TRY skaičiai iliustruoja: 1 USD = 38.00 TRY; metinis išankstinis grąžinimas suteikia 12 mėnesių už 10 mėnesių.",
-      "addOn": "Reikia papildomo modulio (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Pridėkite jį už fiksuotą mokestį vienam vartotojui.",
+      "addOn": "Reikia papildomo modulio (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Pridėkite jį už fiksuotą mokestį vienam vartotojui.",
       "popular": "Populiariausi",
       "cta": "Pradėkite 1 mėnesio nemokamą bandomąjį laikotarpį",
       "tiers": [
@@ -456,7 +456,7 @@
       "body": "Importuokite klientus, tiekėjus, prekių katalogus ir sąskaitų planus iš Logo, Netsis, Mikro, SAP Business One ar Excel/CSV per kelias minutes – be mėnesių konsultacijų.",
       "sources": [
         "Logotipas (Tiger / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Bėgimas / Šuolis / Skrydis)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Metinis išankstinis apmokėjimas ir papildomi papildiniai",
-          "body": "Metinis išankstinis apmokėjimas siūlo 12 mėnesių už 10 mėnesių kainą (16,7 % sutaupymas). Pasirenkami papildiniai (CRM, HR/SGK, POS, E-Commerce, Advanced BI) gali būti pridėti už fiksuotą mėnesinį mokestį vienam vartotojui."
+          "body": "Metinis išankstinis apmokėjimas siūlo 12 mėnesių už 10 mėnesių kainą (16,7 % sutaupymas). Pasirenkami papildiniai (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) gali būti pridėti už fiksuotą mėnesinį mokestį vienam vartotojui."
         },
         {
           "heading": "3. Atšaukimas ir grąžinimai",

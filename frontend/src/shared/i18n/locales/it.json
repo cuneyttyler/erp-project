@@ -311,7 +311,7 @@
       "body": "Ogni piano include Core Accounting, EU VAT & e-Invoicing compliance, Base AI Assistant e Import dati in 1 giorno. Inizia con una prova gratuita di 1 mese.",
       "perUser": "mese (IVA + IVA) • prova gratuita di 1 mese",
       "indicative": "I dati TRY sono illustrativi a 1 USD = 38,00 TRY; il pagamento anticipato annuale offre 12 mesi per il prezzo di 10.",
-      "addOn": "Ti serve un modulo extra (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Aggiungilo a tariffa fissa per utente.",
+      "addOn": "Ti serve un modulo extra (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Aggiungilo a tariffa fissa per utente.",
       "popular": "I più popolari",
       "cta": "Inizia la prova gratuita di 1 mese",
       "tiers": [
@@ -347,7 +347,7 @@
           "features": [
             "Tutto nella Categoria 1",
             "Incluso: Multi-Line MRP & WMS con codice a barre completo",
-            "Incluso: Sales & CRM + HR & Payroll (SGK)",
+            "Incluso: Sales & CRM + HR & Payroll",
             "Inclusi: 2.500 crediti mensili di azione AI",
             "EU Digital Transformation ammissibile"
           ]
@@ -455,9 +455,9 @@
       "title": "Trasferisci facilmente i tuoi dati dal software esistente",
       "body": "Importa clienti, fornitori, cataloghi di articoli e piano dei conti da Logo, Netsis, Mikro, SAP Business One o Excel/CSV in pochi minuti—senza mesi di consulenza.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
-        "Mikro (Run / Jump / Fly)",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
+        "Visma / Pohoda / Subiekt",
         "SAP Business One",
         "Excel / CSV / JSON"
       ],
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Pagamento Annuale Anticipato e Plugin Aggiuntivi",
-          "body": "Il pagamento annuale anticipato offre 12 mesi al prezzo di 10 (risparmio del 16,7%). I plugin opzionali (CRM, HR/SGK, POS, E-Commerce, BI Avanzato) possono essere aggiunti con una tariffa mensile fissa per utente."
+          "body": "Il pagamento annuale anticipato offre 12 mesi al prezzo di 10 (risparmio del 16,7%). I plugin opzionali (CRM, HR & Payroll, POS, E-Commerce, BI Avanzato) possono essere aggiunti con una tariffa mensile fissa per utente."
         },
         {
           "heading": "3. Cancellazione e Rimborsi",

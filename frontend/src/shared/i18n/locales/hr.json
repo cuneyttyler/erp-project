@@ -311,7 +311,7 @@
       "body": "Svaki plan uključuje osnovno računovodstvo, usklađenost s turskim EU e-Invoicing-om, Base AI Assistant i jednodnevni uvoz podataka. Započnite s jednomjesečnim besplatnim probnim razdobljima.",
       "perUser": "mjesečno (+ PDV) • 1 mjesec besplatnog probnog razdoblja",
       "indicative": "TRY podaci su ilustrativni: 1 USD = 38,00 TRY; godišnja predujam daje 12 mjeseci za cijenu od 10.",
-      "addOn": "Trebate dodatni modul (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Dodajte ga po fiksnoj cijeni po korisniku.",
+      "addOn": "Trebate dodatni modul (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Dodajte ga po fiksnoj cijeni po korisniku.",
       "popular": "Najpopularniji",
       "cta": "Započnite s jednomjesečnim besplatnim probnim razdobljem",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Jednostavno prenesite svoje podatke iz postojećeg softvera",
       "body": "Uvezite kupce, dobavljače, kataloge stavki i kontni plan iz Logo, Netsis, Mikro, SAP Business One ili Excel/CSV u nekoliko minuta—bez mjeseci konzultacija.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Trči / Skači / Leti)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Godišnja predujam i dodatni dodaci",
-          "body": "Godišnja predujam nudi 12 mjeseci po cijeni od 10 (ušteda od 16,7%). Opcionalni dodaci (CRM, HR/SGK, POS, E-Commerce, Advanced BI) mogu se dodati uz fiksnu mjesečnu naknadu po korisniku."
+          "body": "Godišnja predujam nudi 12 mjeseci po cijeni od 10 (ušteda od 16,7%). Opcionalni dodaci (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) mogu se dodati uz fiksnu mjesečnu naknadu po korisniku."
         },
         {
           "heading": "3. Otkazivanje i povrati novca",

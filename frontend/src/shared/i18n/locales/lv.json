@@ -311,7 +311,7 @@
       "body": "Katrs plāns ietver pamatgrāmatvedību, Turcijas EU e-Invoicing atbilstību, bāzes AI asistentu un 1 dienas datu importu. Sāciet ar 1 mēneša bezmaksas izmēģinājumu.",
       "perUser": "mēnesī (+ PVN) • 1 mēneša bezmaksas izmēģinājums",
       "indicative": "TRY rādītāji ir ilustratīvi – 1 USD = 38.00 TRY; gada priekšapmaksa dod 12 mēnešus par cenu 10.",
-      "addOn": "Nepieciešams papildu modulis (CRM, HR/SGK, POS, E-Commerce, Advanced BI)? Pievieno to par fiksētu likmi uz lietotāju.",
+      "addOn": "Nepieciešams papildu modulis (CRM, HR & Payroll, POS, E-Commerce, Advanced BI)? Pievieno to par fiksētu likmi uz lietotāju.",
       "popular": "Populārākie",
       "cta": "Sāciet 1 mēneša bezmaksas izmēģinājumu",
       "tiers": [
@@ -455,8 +455,8 @@
       "title": "Vienkārši iegūstiet datus no esošās programmatūras",
       "body": "Importējiet klientus, piegādātājus, preču katalogus un kontu diagrammas no Logo, Netsis, Mikro, SAP Business One vai Excel/CSV dažu minūšu laikā — bez mēnešiem ilgas konsultācijas.",
       "sources": [
-        "Logo (Tiger / GO / Netsis)",
-        "Netsis",
+        "DATEV / Lexware / sevDesk",
+        "Sage / Exact / Xero",
         "Mikro (Skriet / Lēkt / Lidot)",
         "SAP Business One",
         "Excel / CSV / JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Gada priekšapmaksas un papildinājumu spraudņi",
-          "body": "Gada priekšapmaksa piedāvā 12 mēnešus par cenu 10 (16,7% ietaupījums). Papildu spraudņi (CRM, HR/SGK, POS, E-Commerce, Advanced BI) var tikt pievienoti par fiksētu maksu katram lietotājam mēnesī."
+          "body": "Gada priekšapmaksa piedāvā 12 mēnešus par cenu 10 (16,7% ietaupījums). Papildu spraudņi (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) var tikt pievienoti par fiksētu maksu katram lietotājam mēnesī."
         },
         {
           "heading": "3. Atcelšana un atmaksas",

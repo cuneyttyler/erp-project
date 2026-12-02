@@ -311,7 +311,7 @@
       "body": "Chaque plan comprend la comptabilité de base, la conformité EU e-Invoicing ​​turque, l'assistant Base AI et l'importation de données en 1 jour. Commencez par un essai gratuit d'un mois.",
       "perUser": "par mois (+ TVA) • 1 mois d'essai gratuit",
       "indicative": "Les chiffres TRY sont indicatifs : 1 USD = 38,00 TRY ; le prépaiement annuel donne 12 mois pour le prix de 10.",
-      "addOn": "Besoin d'un module supplémentaire (CRM, HR/SGK, POS, E-Commerce, Advanced BI) ? Ajoutez-le à un tarif forfaitaire par utilisateur.",
+      "addOn": "Besoin d'un module supplémentaire (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) ? Ajoutez-le à un tarif forfaitaire par utilisateur.",
       "popular": "Le plus populaire",
       "cta": "Commencez l'essai gratuit d'un mois",
       "tiers": [
@@ -456,7 +456,7 @@
       "body": "Importez des clients, des fournisseurs, des catalogues d'articles et un plan comptable depuis Logo, Netsis, Mikro, SAP Business One ou Excel/CSV en quelques minutes, sans mois de conseil.",
       "sources": [
         "Logo (Tigre / GO / Netsis)",
-        "Netsis",
+        "Sage / Exact / Xero",
         "Mikro (Courir / Sauter / Voler)",
         "SAP Business One",
         "Excel/CSV/JSON"
@@ -711,7 +711,7 @@
         },
         {
           "heading": "2. Prépaiement annuel et plugins complémentaires",
-          "body": "Le prépaiement annuel offre 12 mois pour le prix de 10 (16,7% d'économie). Des plugins facultatifs (CRM, HR/SGK, POS, E-Commerce, Advanced BI) peuvent être ajoutés moyennant des frais mensuels fixes par utilisateur."
+          "body": "Le prépaiement annuel offre 12 mois pour le prix de 10 (16,7% d'économie). Des plugins facultatifs (CRM, HR & Payroll, POS, E-Commerce, Advanced BI) peuvent être ajoutés moyennant des frais mensuels fixes par utilisateur."
         },
         {
           "heading": "3. Annulation et remboursements",
