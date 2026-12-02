@@ -14,10 +14,7 @@ def is_licensed(plugin: Plugin, tenant) -> bool:
         return False
     if getattr(tenant, "trial_ends_on", None) is not None and getattr(tenant, "billing_status", "trialing") != "active":
         return False
-    from apps.core.billing import allowed_packages_for_tier
-
-    tier_allowed = allowed_packages_for_tier(getattr(tenant, "subscription_tier", "starter"))
-    return plugin.package in tier_allowed and plugin.package in (tenant.active_packages or [])
+    return True
 
 
 def plugin_rows(tenant) -> list[dict]:
