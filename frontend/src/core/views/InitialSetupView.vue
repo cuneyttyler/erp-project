@@ -157,13 +157,29 @@ async function handleNextStep() {
             </p>
             <div class="grid grid-cols-2 gap-2 sm:grid-cols-4">
               <div
-                v-for="coreName in (locale === 'tr'
-                  ? ['Çoklu Şirket', 'Genel Muhasebe', 'Cari (Alacak/Borç)', 'Ürün Kataloğu']
-                  : ['Multi-Entity', 'General Ledger', 'AR / AP', 'Item Catalog'])"
-                :key="coreName"
-                class="flex items-center justify-between gap-2 rounded-lg border border-blue-200 bg-blue-50/50 px-3 py-2 text-xs font-medium text-neutral-700 opacity-85 dark:border-blue-900/50 dark:bg-blue-950/20 dark:text-neutral-300"
+                v-for="core in (locale === 'tr'
+                  ? [
+                      { name: 'Çoklu Şirket', desc: 'Birden fazla şirket ve şube yapısını tek panelden yönetin.' },
+                      { name: 'Genel Muhasebe', desc: 'Hesap planı, yevmiye kayıtları, mizan ve mali tablolar.' },
+                      { name: 'Cari (Alacak/Borç)', desc: 'Müşteri ve tedarikçi faturaları, ödemeler ve yaşlandırma.' },
+                      { name: 'Ürün Kataloğu', desc: 'Stok kartları, SKU tanımları, birimler ve fiyatlandırma.' },
+                    ]
+                  : [
+                      { name: 'Multi-Entity', desc: 'Manage multiple companies, branches, and intercompany entities.' },
+                      { name: 'General Ledger', desc: 'Chart of accounts, journal entries, trial balance, and statements.' },
+                      { name: 'AR / AP', desc: 'Customer invoices, vendor bills, payments, and aging reports.' },
+                      { name: 'Item Catalog', desc: 'SKUs, product definitions, units of measure, and pricing.' },
+                    ])"
+                :key="core.name"
+                class="flex items-center justify-between gap-1.5 rounded-lg border border-blue-200 bg-blue-50/50 px-3 py-2 text-xs font-medium text-neutral-700 opacity-90 dark:border-blue-900/50 dark:bg-blue-950/20 dark:text-neutral-300"
               >
-                <span class="truncate">{{ coreName }}</span>
+                <span class="flex items-center gap-1.5 truncate">
+                  <span class="truncate">{{ core.name }}</span>
+                  <span
+                    :title="core.desc"
+                    class="inline-flex h-4 w-4 shrink-0 cursor-help items-center justify-center rounded-full border border-neutral-400 text-[10px] font-bold text-neutral-500 dark:border-neutral-600 dark:text-neutral-400"
+                  >?</span>
+                </span>
                 <CheckIcon class="h-4 w-4 shrink-0 text-blue-600 dark:text-blue-400" />
               </div>
             </div>
@@ -189,8 +205,13 @@ async function handleNextStep() {
               @click="togglePackage(pkg.key)"
             >
               <div>
-                <div class="text-sm font-semibold text-neutral-900 dark:text-white">
-                  {{ t(pkg.labelKey) }}
+                <div class="flex items-center gap-1.5 text-sm font-semibold text-neutral-900 dark:text-white">
+                  <span>{{ t(pkg.labelKey) }}</span>
+                  <span
+                    :title="t(pkg.descKey)"
+                    class="inline-flex h-4 w-4 shrink-0 cursor-help items-center justify-center rounded-full border border-neutral-400 text-[10px] font-bold text-neutral-500 dark:border-neutral-600 dark:text-neutral-400"
+                    @click.stop
+                  >?</span>
                 </div>
                 <div class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
                   {{ t(pkg.descKey) }}
