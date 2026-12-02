@@ -27,21 +27,21 @@ PLAN_CATALOG: dict[str, dict[str, Any]] = {
         "key": "starter",
         "name_tr": "Starter: Mikro Atölye",
         "name_en": "Starter: Micro Workshop",
-        "monthly_price_try": 6500,
+        "monthly_price_try": 10000,
         "packages": ["general_ledger", "arap", "item_catalog", "inventory"],
     },
     "growth": {
         "key": "growth",
         "name_tr": "Kategori 1: KOBİ / Atölye",
         "name_en": "Category 1: SME / Workshop",
-        "monthly_price_try": 12900,
+        "monthly_price_try": 12000,
         "packages": ["general_ledger", "arap", "item_catalog", "inventory", "purchasing", "manufacturing"],
     },
     "professional": {
         "key": "professional",
         "name_tr": "Kategori 2: OSB Orta Ölçekli",
         "name_en": "Category 2: OSB Mid-Size",
-        "monthly_price_try": 27500,
+        "monthly_price_try": 16000,
         "packages": [
             "general_ledger",
             "arap",
@@ -58,7 +58,7 @@ PLAN_CATALOG: dict[str, dict[str, Any]] = {
         "key": "enterprise",
         "name_tr": "Kategori 3: Kurumsal",
         "name_en": "Category 3: Enterprise",
-        "monthly_price_try": 54900,
+        "monthly_price_try": 20000,
         "packages": sorted({p.package for p in PLUGINS if p.package is not None}),
     },
 }

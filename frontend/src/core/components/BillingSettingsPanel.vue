@@ -136,10 +136,10 @@ const selectedPlanObj = computed(() => billing.value?.plans.find((p) => p.key ==
 const isCurrentActivePlan = computed(() => billing.value?.billing_status === 'active' && billing.value?.plan === selectedPlan.value)
 
 const EUR_PRICES: Record<string, number> = {
-  starter: 149,
-  growth: 349,
-  professional: 790,
-  enterprise: 1590,
+  starter: 200,
+  growth: 200,
+  professional: 200,
+  enterprise: 200,
 }
 
 function planMonthlyPrice(p: { key: string; monthly_price_try: number }) {

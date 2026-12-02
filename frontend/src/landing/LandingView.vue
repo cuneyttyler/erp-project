@@ -160,9 +160,9 @@ const migrationSteps = computed(() => tm('landing.migration.steps') as Titled[])
 const tiers = computed(() => tm('landing.plans.tiers') as Tier[])
 
 const REGIONAL_PRICES: Record<'tr' | 'eu' | 'global', readonly string[]> = {
-  tr: ['6.500 TL', '12.900 TL', '27.500 TL', '54.900 TL'],
-  eu: ['€149', '€349', '€790', '€1,590'],
-  global: ['$250', '$490', '$1,250', '$2,600'],
+  tr: ['10.000 TL'],
+  eu: ['€200'],
+  global: ['$200'],
 }
 
 function tierPrice(tier: Tier, index: number): string {
@@ -418,36 +418,67 @@ const secondaryButton =
             <h2 :class="heading">{{ t('landing.plans.title') }}</h2>
             <p :class="lead">{{ t('landing.plans.body') }}</p>
           </div>
-          <ul class="mt-12 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
-            <li
-              v-for="(tier, index) in tiers"
-              :key="rt(tier.name)"
-              class="relative flex flex-col rounded-xl border bg-white p-6 dark:bg-neutral-900"
-              :class="index === HIGHLIGHTED_TIER ? 'border-blue-600 shadow-lg ring-1 ring-blue-600' : 'border-neutral-200 dark:border-neutral-800'"
-            >
-              <span v-if="index === HIGHLIGHTED_TIER" class="absolute -top-3 left-6 rounded-full bg-blue-600 px-2.5 py-0.5 text-xs font-semibold text-white">
-                {{ t('landing.plans.popular') }}
+          <div class="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-6 md:grid-cols-2">
+            <div class="relative flex flex-col rounded-xl border border-blue-600 bg-white p-6 shadow-lg ring-1 ring-blue-600 dark:bg-neutral-900">
+              <span class="absolute -top-3 left-6 rounded-full bg-blue-600 px-2.5 py-0.5 text-xs font-semibold text-white">
+                {{ locale === 'tr' ? 'Tek Paket · Tüm Temel Modüller' : 'Single Base Plan' }}
               </span>
-              <h3 class="text-lg font-semibold text-neutral-900 dark:text-neutral-100">{{ rt(tier.name) }}</h3>
-              <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{{ rt(tier.audience) }}</p>
-              <p class="mt-5 text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50">{{ tierPrice(tier, index) }}</p>
-              <p class="mt-1 h-5 text-xs text-neutral-500">{{ t('landing.plans.perUser') }}</p>
-              <ul class="mt-6 flex-1 space-y-3 border-t border-neutral-200 pt-6 text-sm dark:border-neutral-800">
-                <li v-for="feature in tier.features" :key="rt(feature)" class="flex gap-2.5">
+              <h3 class="text-lg font-semibold text-neutral-900 dark:text-neutral-100">
+                {{ locale === 'tr' ? 'ERPIntel Base (4 Çekirdek + 3 Seçmeli Modül)' : 'ERPIntel Base (4 Core + 3 Add-on Plugins)' }}
+              </h3>
+              <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+                {{ locale === 'tr' ? 'İhtiyacınız olan 3 ek modülü seçin, hemen başlayın.' : 'Pick any 3 add-on plugins on top of the 4 core modules.' }}
+              </p>
+              <p class="mt-5 text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50">
+                {{ locale === 'tr' ? '10.000 TL' : '€200' }}
+                <span class="text-sm font-normal text-neutral-500">{{ locale === 'tr' ? '/ ay' : '/ month' }}</span>
+              </p>
+              <ul class="mt-6 flex-1 space-y-2.5 border-t border-neutral-200 pt-5 text-sm dark:border-neutral-800">
+                <li class="flex gap-2.5">
                   <CheckIcon class="mt-0.5 h-4 w-4 shrink-0 text-blue-600 dark:text-blue-400" />
-                  <span class="text-neutral-700 dark:text-neutral-300">{{ rt(feature) }}</span>
+                  <span class="text-neutral-700 dark:text-neutral-300">
+                    {{ locale === 'tr' ? '4 Çekirdek Modül: Çoklu Şirket, Genel Muhasebe, Cari (Alacak/Borç), Ürün Kataloğu' : '4 Core Plugins: Multi-Entity, General Ledger, AR/AP, Item Catalog' }}
+                  </span>
+                </li>
+                <li class="flex gap-2.5">
+                  <CheckIcon class="mt-0.5 h-4 w-4 shrink-0 text-blue-600 dark:text-blue-400" />
+                  <span class="text-neutral-700 dark:text-neutral-300">
+                    {{ locale === 'tr' ? '3 Ek Modül Dahil (Stok, Satın Alma, Satış/CRM, Üretim/MRP, İK/Bordro, POS, E-Ticaret, BI arasından)' : '3 Add-on Plugins Included (choose from Inventory, Purchasing, Sales/CRM, Manufacturing, HR/Payroll, POS, E-Commerce, BI)' }}
+                  </span>
+                </li>
+                <li class="flex gap-2.5">
+                  <CheckIcon class="mt-0.5 h-4 w-4 shrink-0 text-blue-600 dark:text-blue-400" />
+                  <span class="text-neutral-700 dark:text-neutral-300">
+                    {{ locale === 'tr' ? 'Yapay Zekâ Asistanı ve 1 Günde Veri Aktarımı dahil' : 'AI Assistant & 1-Day Data Import included' }}
+                  </span>
                 </li>
               </ul>
-              <button
-                type="button"
-                class="mt-6 w-full"
-                :class="index === HIGHLIGHTED_TIER ? primaryButton : secondaryButton"
-                @click="openSignup(tier.key ? rt(tier.key) : 'starter')"
-              >
+              <button type="button" class="mt-6 w-full" :class="primaryButton" @click="openSignup('starter')">
                 {{ t('landing.plans.cta') }}
               </button>
-            </li>
-          </ul>
+            </div>
+
+            <div class="flex flex-col rounded-xl border border-neutral-200 bg-white p-6 dark:border-neutral-800 dark:bg-neutral-900">
+              <h3 class="text-lg font-semibold text-neutral-900 dark:text-neutral-100">
+                {{ locale === 'tr' ? 'Ek Modül Fiyatlandırması' : 'Additional Plugins' }}
+              </h3>
+              <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+                {{ locale === 'tr' ? '3 seçmeli modülün üzerine istediğiniz zaman ekleyin.' : 'Add more plugins anytime beyond the 3 included.' }}
+              </p>
+              <p class="mt-5 text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50">
+                +{{ locale === 'tr' ? '2.000 TL' : '€50' }}
+                <span class="text-sm font-normal text-neutral-500">{{ locale === 'tr' ? '/ modül / ay' : '/ plugin / month' }}</span>
+              </p>
+              <ul class="mt-6 flex-1 space-y-2 border-t border-neutral-200 pt-5 text-sm text-neutral-700 dark:border-neutral-800 dark:text-neutral-300">
+                <li>• Inventory / WMS</li>
+                <li>• Purchasing</li>
+                <li>• Sales &amp; CRM</li>
+                <li>• Manufacturing / MRP</li>
+                <li>• HR &amp; Payroll</li>
+                <li>• POS, E-Commerce, BI Analytics</li>
+              </ul>
+            </div>
+          </div>
           <p class="mt-8 text-center text-sm text-neutral-600 dark:text-neutral-400">{{ t('landing.plans.addOn') }}</p>
           <p class="mt-2 text-center text-xs text-neutral-500">{{ t('landing.plans.indicative') }}</p>
         </div>
