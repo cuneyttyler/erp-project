@@ -95,7 +95,7 @@ async function submitForgot() {
       <p v-if="error" class="text-sm text-red-600">{{ error }}</p>
 
       <div class="text-right text-xs">
-        <RouterLink to="/#plans" class="font-medium text-blue-600 hover:underline dark:text-blue-400">
+        <RouterLink :to="{ name: 'signup' }" class="font-medium text-blue-600 hover:underline dark:text-blue-400">
           {{ $i18n.locale === 'tr' ? 'Kayıt Ol' : 'Sign Up' }}
         </RouterLink>
       </div>
