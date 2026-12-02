@@ -36,7 +36,7 @@ const CORE_KEYS = new Set(['entities', 'general_ledger', 'receivables_payables',
 const maxAddons = ref(3)
 const extraSlots = ref(0)
 const enabledAddonCount = computed(() =>
-  manifests.filter((m) => !CORE_KEYS.has(m.key) && store.isEnabled(m.key)).length,
+  store.plugins.filter((p) => !CORE_KEYS.has(p.key) && p.is_enabled).length,
 )
 
 onMounted(async () => {
