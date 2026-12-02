@@ -157,7 +157,7 @@ const assistantExamples = computed(() => tm('landing.assistant.examples') as str
 const safetySteps = computed(() => tm('landing.safety.steps') as Titled[])
 const migrationSources = computed(() => tm('landing.migration.sources') as string[])
 const migrationSteps = computed(() => tm('landing.migration.steps') as Titled[])
-const tiers = computed(() => tm('landing.plans.tiers') as Tier[])
+
 
 
 
