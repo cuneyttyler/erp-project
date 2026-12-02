@@ -83,9 +83,12 @@ export const useAuthStore = defineStore('auth', () => {
     applyUser(data)
   }
 
-  async function signup(payload: { company_name: string; username: string; email?: string; password: string; plan?: string }) {
+  async function signup(payload: { company_name: string; username: string; email?: string; password: string; plan?: string; preferred_locale?: string }) {
     await fetchCsrfCookie()
-    const { data } = await apiClient.post<CurrentUser & { confirmation_url?: string; email_sent?: boolean }>('core/auth/signup/', payload)
+    const { data } = await apiClient.post<CurrentUser & { confirmation_url?: string; email_sent?: boolean }>('core/auth/signup/', {
+      ...payload,
+      preferred_locale: payload.preferred_locale ?? i18n.global.locale.value,
+    })
     applyUser(data)
     return data
   }
