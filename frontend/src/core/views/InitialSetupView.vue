@@ -187,8 +187,14 @@ async function handleNextStep() {
           </div>
 
           <div class="flex items-center justify-between text-xs text-neutral-500 dark:text-neutral-400">
-            <span>{{ locale === 'tr' ? 'Ek Modüller (En fazla 3 seçin)' : 'Add-on Plugins (Select up to 3)' }}</span>
-            <span class="font-semibold text-neutral-700 dark:text-neutral-200">{{ selectedPackages.length }} / 3</span>
+            <span>
+              {{ auth.user?.tenant?.is_in_trial
+                ? (locale === 'tr' ? 'Ek Modüller (Deneme süresinde sınırsız)' : 'Add-on Plugins (All available during trial)')
+                : (locale === 'tr' ? 'Ek Modüller (En fazla 3 seçin)' : 'Add-on Plugins (Select up to 3)') }}
+            </span>
+            <span class="font-semibold text-neutral-700 dark:text-neutral-200">
+              {{ auth.user?.tenant?.is_in_trial ? selectedPackages.length : `${selectedPackages.length} / 3` }}
+            </span>
           </div>
 
           <!-- Selectable Plugin Grid -->
