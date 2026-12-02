@@ -29,6 +29,7 @@ export const router = createRouter({
     { path: '/confirm-email', name: 'confirm-email', component: () => import('@/landing/ConfirmEmailView.vue'), meta: { public: true, bare: true } },
     { path: '/reset-password', name: 'reset-password', component: () => import('@/landing/ResetPasswordView.vue'), meta: { public: true, bare: true } },
     { path: '/login', name: 'login', component: LoginView, meta: { public: true } },
+    { path: '/signup', name: 'signup', component: () => import('@/core/views/SignupView.vue'), meta: { public: true } },
     { path: '/setup', name: 'setup', component: () => import('@/core/views/InitialSetupView.vue'), meta: { bare: true } },
     { path: '/panel', name: 'dashboard', component: DashboardView },
     { path: '/settings', name: 'settings', component: () => import('@/core/views/SettingsView.vue') },
