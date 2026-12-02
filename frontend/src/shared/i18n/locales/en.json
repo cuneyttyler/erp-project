@@ -1089,7 +1089,7 @@
     "assistant": {
       "eyebrow": "AI assistant",
       "title": "Ask for it instead of clicking for it",
-      "body": "The assistant can do what you can do in the screens, described in plain language, in Turkish or English.",
+      "body": "The assistant can do what you can do in the screens, described in plain language.",
       "points": [
         {
           "title": "Answers you can check",
