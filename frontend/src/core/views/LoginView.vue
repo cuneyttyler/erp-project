@@ -96,7 +96,7 @@ async function submitForgot() {
 
       <div class="text-right text-xs">
         <RouterLink to="/#plans" class="font-medium text-blue-600 hover:underline dark:text-blue-400">
-          {{ t('landing.hero.cta') }}
+          {{ locale === 'tr' ? 'Kayıt Ol' : 'Sign Up' }}
         </RouterLink>
       </div>
 
