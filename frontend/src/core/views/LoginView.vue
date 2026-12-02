@@ -145,5 +145,11 @@ async function submitForgot() {
         {{ t('login.backToLogin') }}
       </button>
     </form>
+
+    <p class="mt-4 text-center text-xs text-neutral-600 dark:text-neutral-400">
+      <RouterLink to="/#plans" class="font-medium text-blue-600 hover:underline dark:text-blue-400">
+        {{ t('landing.hero.ctaPrimary') }}
+      </RouterLink>
+    </p>
   </div>
 </template>
