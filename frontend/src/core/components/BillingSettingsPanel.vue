@@ -324,10 +324,10 @@ async function cancelSubscription() {
         </div>
       </div>
 
-      <!-- 4 Plans -->
-      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <!-- Base Plan -->
+      <div class="grid gap-3 sm:grid-cols-1 max-w-md">
         <button
-          v-for="p in billing.plans"
+          v-for="p in billing.plans.filter((x) => x.key === 'starter')"
           :key="p.key"
           type="button"
           class="rounded-xl border p-3.5 text-left transition"
