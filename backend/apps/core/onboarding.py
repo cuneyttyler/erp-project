@@ -962,7 +962,7 @@ class OnboardingSetupView(APIView):
                 allowed = allowed_packages_for_tier(getattr(tenant, "subscription_tier", "starter"))
             cleaned_packages = sorted({str(p) for p in packages if str(p) in allowed})
             max_addons = 3 + int(getattr(tenant, "extra_plugin_slots", 0) or 0)
-            if len(cleaned_packages) > max_addons:
+            if not getattr(tenant, "is_in_trial", False) and len(cleaned_packages) > max_addons:
                 return Response(
                     {"detail": f"Your plan allows up to {max_addons} add-on plugins. Purchase additional plugin slots in Settings > Subscription."},
                     status=status.HTTP_400_BAD_REQUEST,

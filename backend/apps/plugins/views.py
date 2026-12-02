@@ -45,7 +45,7 @@ class PluginDetailView(APIView):
                 {"detail": f"Your subscription does not include the '{plugin.package}' package."},
                 status=status.HTTP_400_BAD_REQUEST,
             )
-        if is_enabled and plugin.package is not None:
+        if is_enabled and plugin.package is not None and not getattr(tenant, "is_in_trial", False):
             from .registry import PLUGINS
             addon_keys = [p.key for p in PLUGINS if p.package is not None]
             enabled_count = PluginState.objects.filter(is_enabled=True, key__in=addon_keys).exclude(key=key).count()

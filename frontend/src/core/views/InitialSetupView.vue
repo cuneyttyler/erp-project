@@ -57,7 +57,8 @@ function togglePackage(key: PackageKey) {
   if (selectedPackages.value.includes(key)) {
     selectedPackages.value = selectedPackages.value.filter((k) => k !== key)
   } else {
-    if (selectedPackages.value.length >= 3) {
+    const isTrial = auth.user?.tenant?.billing_status === 'trialing'
+    if (!isTrial && selectedPackages.value.length >= 3) {
       errorMessage.value = 'Base plan includes up to 3 add-on plugins. You can add more in Settings > Subscription.'
       return
     }
