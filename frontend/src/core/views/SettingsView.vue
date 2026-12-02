@@ -17,9 +17,9 @@ const router = useRouter()
 type SettingsTab = 'profile' | 'import' | 'billing' | 'traffic'
 
 const activeTab = ref<SettingsTab>(
-  route.query.tab === 'import' && auth.isOrgAdmin
+  route.query.tab === 'import'
     ? 'import'
-    : route.query.tab === 'billing' && auth.isOrgAdmin
+    : route.query.tab === 'billing'
       ? 'billing'
       : route.query.tab === 'traffic' && auth.user?.username === 'admin'
         ? 'traffic'
@@ -29,9 +29,9 @@ const activeTab = ref<SettingsTab>(
 watch(
   () => route.query.tab,
   (tab) => {
-    if (tab === 'import' && auth.isOrgAdmin) {
+    if (tab === 'import') {
       activeTab.value = 'import'
-    } else if (tab === 'billing' && auth.isOrgAdmin) {
+    } else if (tab === 'billing') {
       activeTab.value = 'billing'
     } else if (tab === 'traffic' && auth.user?.username === 'admin') {
       activeTab.value = 'traffic'
