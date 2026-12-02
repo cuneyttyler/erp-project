@@ -62,7 +62,7 @@ class TrackVisitView(APIView):
 
 
 class TrafficStatsView(APIView):
-    permission_classes = [permissions.IsAuthenticated, access_permissions.IsOrgAdmin]
+    permission_classes = [permissions.IsAuthenticated, permissions.IsAdminUser]
 
     def get(self, request):
         try:

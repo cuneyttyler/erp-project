@@ -21,7 +21,7 @@ const activeTab = ref<SettingsTab>(
     ? 'import'
     : route.query.tab === 'billing' && auth.isOrgAdmin
       ? 'billing'
-      : route.query.tab === 'traffic' && auth.isOrgAdmin
+      : route.query.tab === 'traffic' && auth.user?.username === 'admin'
         ? 'traffic'
         : 'profile',
 )
@@ -33,7 +33,7 @@ watch(
       activeTab.value = 'import'
     } else if (tab === 'billing' && auth.isOrgAdmin) {
       activeTab.value = 'billing'
-    } else if (tab === 'traffic' && auth.isOrgAdmin) {
+    } else if (tab === 'traffic' && auth.user?.username === 'admin') {
       activeTab.value = 'traffic'
     } else if (tab === 'profile') {
       activeTab.value = 'profile'
@@ -161,7 +161,7 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
       </button>
 
       <button
-        v-if="auth.isOrgAdmin"
+        v-if="auth.user?.username === 'admin'"
         type="button"
         class="inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition"
         :class="
@@ -176,7 +176,7 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
       </button>
 
       <button
-        v-if="auth.isOrgAdmin"
+        v-if="auth.user?.username === 'admin'"
         type="button"
         class="inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition"
         :class="
@@ -191,7 +191,7 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
       </button>
 
       <button
-        v-if="auth.isOrgAdmin"
+        v-if="auth.user?.username === 'admin'"
         type="button"
         class="inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition"
         :class="
@@ -391,7 +391,7 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
       <DataImportWidget />
     </div>
 
-    <div v-else-if="activeTab === 'traffic' && auth.isOrgAdmin" class="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+    <div v-else-if="activeTab === 'traffic' && auth.user?.username === 'admin'" class="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
       <TrafficAnalyticsPanel />
     </div>
   </div>
