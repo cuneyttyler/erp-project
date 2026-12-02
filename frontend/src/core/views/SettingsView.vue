@@ -161,7 +161,6 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
       </button>
 
       <button
-        v-if="auth.user?.username === 'admin'"
         type="button"
         class="inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition"
         :class="
@@ -176,7 +175,6 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
       </button>
 
       <button
-        v-if="auth.user?.username === 'admin'"
         type="button"
         class="inline-flex items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition"
         :class="
