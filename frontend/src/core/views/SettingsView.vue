@@ -377,11 +377,11 @@ const trialEndsOn = computed(() => auth.user?.tenant?.trial_ends_on || null)
     </div>
 
     <!-- Billing Tab -->
-    <BillingSettingsPanel v-else-if="activeTab === 'billing' && auth.isOrgAdmin" />
+    <BillingSettingsPanel v-else-if="activeTab === 'billing'" />
 
     <!-- Data Import Tab -->
     <div
-      v-else-if="activeTab === 'import' && auth.isOrgAdmin"
+      v-else-if="activeTab === 'import'"
       class="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900"
     >
       <div class="mb-4">
