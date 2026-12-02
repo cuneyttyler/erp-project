@@ -45,6 +45,16 @@ class PluginDetailView(APIView):
                 {"detail": f"Your subscription does not include the '{plugin.package}' package."},
                 status=status.HTTP_400_BAD_REQUEST,
             )
+        if is_enabled and plugin.package is not None:
+            from .registry import PLUGINS
+            addon_keys = [p.key for p in PLUGINS if p.package is not None]
+            enabled_count = PluginState.objects.filter(is_enabled=True, key__in=addon_keys).exclude(key=key).count()
+            max_addons = 3 + int(getattr(tenant, "extra_plugin_slots", 0) or 0)
+            if enabled_count >= max_addons:
+                return Response(
+                    {"detail": f"Your plan allows up to {max_addons} add-on plugins. Purchase additional plugin slots in Settings > Subscription."},
+                    status=status.HTTP_400_BAD_REQUEST,
+                )
 
         state, _ = PluginState.objects.get_or_create(key=key)
         if state.is_enabled != is_enabled:

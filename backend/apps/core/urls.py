@@ -31,6 +31,7 @@ urlpatterns = [
     path("onboarding/import/", onboarding.DataImportView.as_view(), name="onboarding-import"),
     path("billing/", billing.BillingStatusView.as_view(), name="billing-status"),
     path("billing/subscribe/", billing.BillingSubscribeView.as_view(), name="billing-subscribe"),
+    path("billing/addons/", billing.AddonCheckoutView.as_view(), name="billing-addons"),
     path("billing/cancel/", billing.BillingCancelView.as_view(), name="billing-cancel"),
     path("billing/paddle/webhook/", billing.PaddleWebhookView.as_view(), name="paddle-webhook"),
     path("reports/trial-balance/", views.TrialBalanceView.as_view(), name="trial-balance"),

@@ -162,6 +162,33 @@ function formatPrice(val: number) {
   return '€' + new Intl.NumberFormat('en-US', { maximumFractionDigits: 0 }).format(val)
 }
 
+const addonQty = ref(1)
+const buyingAddons = ref(false)
+
+async function buyAddons() {
+  errorMsg.value = ''
+  successMsg.value = ''
+  buyingAddons.value = true
+  try {
+    const { data } = await apiClient.post<{ mode?: string; checkout_url?: string; quantity?: number }>(
+      'core/billing/addons/',
+      { quantity: addonQty.value },
+    )
+    if (data.checkout_url) {
+      window.location.href = data.checkout_url
+      return
+    }
+    successMsg.value = locale.value === 'tr'
+      ? `+${addonQty.value} ek modül hakkı eklendi.`
+      : `Added +${addonQty.value} additional plugin slot(s).`
+    await loadBilling()
+  } catch (err: unknown) {
+    errorMsg.value = (err as { response?: { data?: { detail?: string } } })?.response?.data?.detail || 'Failed to purchase additional plugins.'
+  } finally {
+    buyingAddons.value = false
+  }
+}
+
 async function submitPayment() {
   errorMsg.value = ''
   successMsg.value = ''
@@ -365,6 +392,40 @@ async function cancelSubscription() {
         </button>
       </div>
     </form>
+
+    <!-- Additional Plugins -->
+    <div class="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h3 class="text-base font-semibold text-neutral-900 dark:text-white">
+            {{ locale === 'tr' ? 'Ek Modül Satın Al' : 'Additional Plugins' }}
+          </h3>
+          <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+            {{ locale === 'tr'
+              ? `Temel pakete 3 modül dahildir. Mevcut ek modül hakkınız: ${(billing as any).extra_plugin_slots ?? 0} (Toplam: ${(billing as any).max_addons ?? 3})`
+              : `Base plan includes 3 add-on plugins. Current extra slots: ${(billing as any).extra_plugin_slots ?? 0} (Total allowed: ${(billing as any).max_addons ?? 3})` }}
+          </p>
+        </div>
+        <div class="flex items-center gap-3">
+          <select
+            v-model.number="addonQty"
+            class="rounded-lg border border-neutral-300 bg-white px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-900"
+          >
+            <option v-for="n in 5" :key="n" :value="n">
+              +{{ n }} {{ locale === 'tr' ? 'Modül' : 'Plugin(s)' }} ({{ formatPrice(n * (locale === 'tr' ? 2000 : 50)) }}/{{ locale === 'tr' ? 'ay' : 'mo' }})
+            </option>
+          </select>
+          <button
+            type="button"
+            :disabled="buyingAddons"
+            class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 disabled:opacity-50"
+            @click="buyAddons"
+          >
+            {{ buyingAddons ? t('settings.billing.processing') : (locale === 'tr' ? 'Ek Modül Öde' : 'Pay for Additional Plugins') }}
+          </button>
+        </div>
+      </div>
+    </div>
 
     <!-- Payment History -->
     <div class="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">

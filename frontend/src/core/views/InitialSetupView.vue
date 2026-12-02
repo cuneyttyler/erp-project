@@ -57,6 +57,11 @@ function togglePackage(key: PackageKey) {
   if (selectedPackages.value.includes(key)) {
     selectedPackages.value = selectedPackages.value.filter((k) => k !== key)
   } else {
+    if (selectedPackages.value.length >= 3) {
+      errorMessage.value = 'Base plan includes up to 3 add-on plugins. You can add more in Settings > Subscription.'
+      return
+    }
+    errorMessage.value = ''
     selectedPackages.value = [...selectedPackages.value, key]
   }
 }

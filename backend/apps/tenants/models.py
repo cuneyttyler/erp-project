@@ -46,6 +46,7 @@ class Client(TenantMixin):
     iyzico_customer_ref = models.CharField(max_length=120, blank=True)
     iyzico_subscription_ref = models.CharField(max_length=120, blank=True)
     billing_history = models.JSONField(default=list, blank=True)
+    extra_plugin_slots = models.PositiveIntegerField(default=0)
     created_on = models.DateField(auto_now_add=True)
 
     auto_create_schema = True

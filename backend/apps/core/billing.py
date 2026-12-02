@@ -162,6 +162,11 @@ def _serialize_billing(tenant: Client) -> dict[str, Any]:
         "paddle_environment": "sandbox" if "sandbox" in base_url else "production",
         "subscription_ref": tenant.iyzico_subscription_ref,
         "plans": list(PLAN_CATALOG.values()),
+        "included_addons": 3,
+        "extra_plugin_slots": int(getattr(tenant, "extra_plugin_slots", 0) or 0),
+        "max_addons": 3 + int(getattr(tenant, "extra_plugin_slots", 0) or 0),
+        "addon_price_try": 2000,
+        "addon_price_eur": 50,
         "history": list(reversed(tenant.billing_history or []))[:20],
     }
 
@@ -421,3 +426,61 @@ class PaddleWebhookView(APIView):
                 tenant.save(update_fields=["billing_status"])
 
         return Response({"received": True, "event_type": event_type})
+
+
+class AddonCheckoutView(APIView):
+    """Purchase N additional add-on plugin slots (€50 / 2.000 TL each per month)."""
+
+    def post(self, request):
+        if not access_permissions.is_org_admin(request.user):
+            return Response({"detail": "Only an organization administrator can purchase add-ons."}, status=status.HTTP_403_FORBIDDEN)
+        tenant = getattr(request, "tenant", None)
+        if tenant is None:
+            return Response({"detail": "No tenant context."}, status=status.HTTP_400_BAD_REQUEST)
+
+        try:
+            quantity = int(request.data.get("quantity", 1))
+        except (TypeError, ValueError):
+            quantity = 0
+        if quantity < 1 or quantity > 8:
+            return Response({"detail": "Quantity must be between 1 and 8."}, status=status.HTTP_400_BAD_REQUEST)
+
+        price_id = os.environ.get("PADDLE_PRICE_ADDON_PLUGIN", "").strip()
+        if is_paddle_configured() and price_id:
+            resp = _paddle_request(
+                "POST",
+                "/transactions",
+                {
+                    "items": [{"price_id": price_id, "quantity": quantity}],
+                    "custom_data": {"tenant_schema": tenant.schema_name, "addon_quantity": quantity},
+                },
+            )
+            data = resp.get("data") or {}
+            checkout_url = (data.get("checkout") or {}).get("url")
+            return Response({
+                "mode": "paddle",
+                "transaction_id": data.get("id", ""),
+                "checkout_url": checkout_url,
+                "quantity": quantity,
+            })
+
+        with schema_context("public"):
+            tenant.extra_plugin_slots = int(getattr(tenant, "extra_plugin_slots", 0) or 0) + quantity
+            history = list(tenant.billing_history or [])
+            history.append({
+                "date": timezone.now().isoformat(),
+                "plan": f"+{quantity} Add-on Plugin(s)",
+                "cycle": "monthly",
+                "amount": quantity * 2000,
+                "status": "paid",
+                "provider": "paddle_demo",
+            })
+            tenant.billing_history = history
+            tenant.save(update_fields=["extra_plugin_slots", "billing_history"])
+
+        return Response({
+            "mode": "demo",
+            "quantity": quantity,
+            "extra_plugin_slots": tenant.extra_plugin_slots,
+            "max_addons": 3 + tenant.extra_plugin_slots,
+        })
