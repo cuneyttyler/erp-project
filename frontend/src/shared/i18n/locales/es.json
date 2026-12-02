@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "libro mayor",
-          "body": "Plan de cuentas basado en el Tekdüzen Hesap Planı, asientos de diario, balance de comprobación y consolidación multiempresa."
+          "body": "Plan de cuentas basado en el standard chart of accounts, asientos de diario, balance de comprobación y consolidación multiempresa."
         },
         "receivables": {
           "title": "Cuentas por cobrar y por pagar",
@@ -407,10 +407,6 @@
         {
           "q": "¿Tengo que usar todos los módulos?",
           "a": "No. Cada área es un complemento. Comience con finanzas y agregue inventario, ventas o nómina cuando los necesite. Eliminar un complemento oculta sus pantallas sin eliminar ningún dato."
-        },
-        {
-          "q": "¿Está preparado para los e-Fatura y e-Defter turcos?",
-          "a": "Aún no. La contabilidad sigue el Tekdüzen Hesap Planı y la nómina sigue las normas turcas, pero todavía se está construyendo el archivo directo de documentos electrónicos con EU e-Invoicing. Es el primer punto de la hoja de ruta."
         },
         {
           "q": "¿Puedo deshacer un error?",

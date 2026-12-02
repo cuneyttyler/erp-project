@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Grootboek",
-          "body": "Rekeningschema gebaseerd op het Tekdüzen Hesap Planı, dagboekboeken, proefbalans en consolidatie tussen meerdere bedrijven."
+          "body": "Rekeningschema gebaseerd op het standard chart of accounts, dagboekboeken, proefbalans en consolidatie tussen meerdere bedrijven."
         },
         "receivables": {
           "title": "Vorderingen en openen",
@@ -407,10 +407,6 @@
         {
           "q": "Moet ik elke module gebruiken?",
           "a": "Nee. Elk gebied is een plugin. Begin met financiën en voeg voorraad, verkoop of payroll toe wanneer je ze nodig hebt. Het verwijderen van een plugin verbergt de schermen zonder gegevens te verwijderen."
-        },
-        {
-          "q": "Is het klaar voor Turkse e-Fatura en e-Defter?",
-          "a": "Nog niet. De boekhouding volgt het Tekdüzen Hesap Planı en de loonadministratie volgt de Turkse regels, maar directe elektronische indiening bij EU e-Invoicing wordt nog opgebouwd. Het is het eerste item op de roadmap."
         },
         {
           "q": "Kan ik een fout ongedaan maken?",

@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Livro contábil geral",
-          "body": "Plano de contas baseado no Tekdüzen Hesap Planı, registros de diário, balanço comprovativo e consolidação multiempresa."
+          "body": "Plano de contas baseado no standard chart of accounts, registros de diário, balanço comprovativo e consolidação multiempresa."
         },
         "receivables": {
           "title": "Contas a receber e a pagar",
@@ -407,10 +407,6 @@
         {
           "q": "Preciso usar todos os módulos?",
           "a": "Não. Cada área é um plugin. Comece com finanças e adicione estoque, vendas ou folha de pagamento quando precisar. Remover um plugin esconde suas telas sem deletar nenhum dado."
-        },
-        {
-          "q": "Está pronto para o e-Fatura e o e-Defter turcos?",
-          "a": "Ainda não. A contabilidade segue o Tekdüzen Hesap Planı e a folha de pagamento segue as regras turcas, mas o envio direto de documentos eletrônicos ao EU e-Invoicing ainda está sendo elaborado. É o primeiro item do roteiro."
         },
         {
           "q": "Posso desfazer um erro?",

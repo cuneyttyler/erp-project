@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Glavna knjiga",
-          "body": "Kontni načrt na podlagi Tekdüzen Hesap Planı, knjižnih zapisov, preizkusnega stanja in konsolidacije več podjetij."
+          "body": "Kontni načrt na podlagi standard chart of accounts, knjižnih zapisov, preizkusnega stanja in konsolidacije več podjetij."
         },
         "receivables": {
           "title": "Terjatve in obveznosti",
@@ -410,7 +410,7 @@
         },
         {
           "q": "Je pripravljen na turško e-Faturo in e-Defter?",
-          "a": "Še ne. Računovodstvo sledi Tekdüzen Hesap Planı, plače pa turškim pravilom, vendar se neposredna oddaja elektronskih dokumentov pri EU e-Invoicing še razvija. To je prva točka na načrtu."
+          "a": "Še ne. Računovodstvo sledi standard chart of accounts, plače pa turškim pravilom, vendar se neposredna oddaja elektronskih dokumentov pri EU e-Invoicing še razvija. To je prva točka na načrtu."
         },
         {
           "q": "Ali lahko popravim napako?",

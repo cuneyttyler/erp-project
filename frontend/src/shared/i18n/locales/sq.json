@@ -409,10 +409,6 @@
           "a": "Jo. Çdo zonë është një plugin. Filloni me financat dhe shtoni inventarin, shitjet ose pagat kur ju nevojiten. Heqja e një plugin-i fsheh ekranet pa fshirë asnjë të dhënë."
         },
         {
-          "q": "A është gati për e-Fatura dhe e-Defter turke?",
-          "a": "Akoma jo. Kontabiliteti ndjek Tekdüzen Hesap Planı dhe pagat sipas rregullave turke, por dorëzimi i drejtpërdrejtë i dokumenteve elektronike me EU e-Invoicing është ende në ndërtim. Është pika e parë në planin e veprimit."
-        },
-        {
           "q": "A mund të korrigjoj një gabim?",
           "a": "Zakonisht, po. Krijimi, redaktimi dhe fshirja e regjistrave mund të zhbëhen nga regjistri i auditimit, ashtu si edhe hapa si dërgimi i një fature ose miratimi i një kërkese. Veprimet që lëvizin stok ose para, si marrja e mallrave ose shitja POS, korrigjohen me një deklaratë ose një hyrje korrigjuese në vend të kësaj."
         },

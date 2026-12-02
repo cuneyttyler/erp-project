@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Generalregister",
-          "body": "Kontoplan baserad på Tekdüzen Hesap Planı, journalposteringar, provbalans och konsolidering mellan flera företag."
+          "body": "Kontoplan baserad på standard chart of accounts, journalposteringar, provbalans och konsolidering mellan flera företag."
         },
         "receivables": {
           "title": "Fordringar och skulder",
@@ -407,10 +407,6 @@
         {
           "q": "Måste jag använda varje modul?",
           "a": "Nej. Varje område är ett plugin. Börja med ekonomi och lägg till lager, försäljning eller löner när du behöver dem. Att ta bort ett plugin döljer dess skärmar utan att radera några data."
-        },
-        {
-          "q": "Är det redo för turkisk e-Fatura och e-Defter?",
-          "a": "Inte än. Redovisningen följer Tekdüzen Hesap-planen och lönehanteringen följer turkiska regler, men direkt e-dokumentdeklaration hos EU e-Invoicing håller fortfarande på att byggas upp. Det är den första punkten på färdplanen."
         },
         {
           "q": "Kan jag rätta till ett misstag?",

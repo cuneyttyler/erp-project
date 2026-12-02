@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Glavna knjiga",
-          "body": "Plan računa temeljen na Tekdüzen Hesap Planı, knjiženju dnevnika, probnom stanju i konsolidaciji više tvrtki."
+          "body": "Plan računa temeljen na standard chart of accounts, knjiženju dnevnika, probnom stanju i konsolidaciji više tvrtki."
         },
         "receivables": {
           "title": "Potraživanja i obveze",
@@ -407,10 +407,6 @@
         {
           "q": "Moram li koristiti svaki modul?",
           "a": "Ne. Svako područje je dodatak. Počnite s financijama i dodajte zalihe, prodaju ili obračun plaća kad vam zatrebaju. Uklanjanje dodatka skriva njegove zaslone bez brisanja podataka."
-        },
-        {
-          "q": "Je li spreman za turski e-Fatura i e-Defter?",
-          "a": "Još ne. Računovodstvo slijedi Tekdüzen Hesap Planı, a obračun plaća prema turskim pravilima, ali izravno podnošenje e-dokumenata EU e-Invoicing-u još se razvija. To je prva stavka na planu razvoja."
         },
         {
           "q": "Mogu li poništiti pogrešku?",

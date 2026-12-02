@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Almennur aðalbók",
-          "body": "Reikningsyfirlit byggt á Tekdüzen Hesap Planı, dagbókarfærslur, prófbalance og samþættingu margra fyrirtækja."
+          "body": "Reikningsyfirlit byggt á standard chart of accounts, dagbókarfærslur, prófbalance og samþættingu margra fyrirtækja."
         },
         "receivables": {
           "title": "Krafur og skuldir",
@@ -407,10 +407,6 @@
         {
           "q": "Þarf ég að nota allar einingar?",
           "a": "Nei. Hvert svið er viðbót. Byrjaðu á fjármálum og bættu við birgðum, sölu eða launagreiðslum þegar þú þarft á þeim að halda. Að fjarlægja viðbót felur skjáina án þess að eyða neinum gögnum."
-        },
-        {
-          "q": "Er það tilbúið fyrir tyrkneska e-Fatura og e-Defter?",
-          "a": "Ekki enn. Bókhaldið fylgir Tekdüzen Hesap áætluninni og launakerfi fylgir tyrkneskum reglum, en bein rafræn skjölaskráning hjá EU e-Invoicing er enn í vinnslu. Þetta er fyrsta liðurinn á vegakortinu."
         },
         {
           "q": "Get ég lagað mistök?",

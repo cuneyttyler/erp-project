@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Hovedbog",
-          "body": "Kontoplan baseret på Tekdüzen Hesap Planı, journalposter, saldoopgørelse og konsolidering for flere selskaber."
+          "body": "Kontoplan baseret på standard chart of accounts, journalposter, saldoopgørelse og konsolidering for flere selskaber."
         },
         "receivables": {
           "title": "Tilgodehavender og gæld",
@@ -407,10 +407,6 @@
         {
           "q": "Skal jeg bruge alle moduler?",
           "a": "Nej. Hvert område er et plugin. Start med økonomi og tilføj lager, salg eller løn, når du har brug for det. At fjerne et plugin skjuler dets skærme uden at slette nogen data."
-        },
-        {
-          "q": "Er det klar til tyrkisk e-Fatura og e-Defter?",
-          "a": "Ikke endnu. Regnskabet følger Tekdüzen Hesap-planen, og lønsystemet følger tyrkiske regler, men direkte e-dokumentindberetning hos EU e-Invoicing er stadig under opbygning. Det er det første punkt på køreplanen."
         },
         {
           "q": "Kan jeg rette en fejl tilbage?",

@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Hlavná kniha",
-          "body": "Účtovná osnova založená na Tekdüzen Hesap Planı, účtovných zápisoch, skúšobnej bilancii a konsolidácii viacerých spoločností."
+          "body": "Účtovná osnova založená na standard chart of accounts, účtovných zápisoch, skúšobnej bilancii a konsolidácii viacerých spoločností."
         },
         "receivables": {
           "title": "Pohľadávky a záväzky",
@@ -410,7 +410,7 @@
         },
         {
           "q": "Je pripravený na tureckú e-Faturu a e-Defter?",
-          "a": "Ešte nie. Účtovníctvo sa riadi Tekdüzen Hesap Planı a mzdy podľa tureckých pravidiel, ale priame podávanie elektronických dokumentov s EU e-Invoicing sa stále buduje. Je to prvý bod na cestovnej mape."
+          "a": "Ešte nie. Účtovníctvo sa riadi standard chart of accounts a mzdy podľa tureckých pravidiel, ale priame podávanie elektronických dokumentov s EU e-Invoicing sa stále buduje. Je to prvý bod na cestovnej mape."
         },
         {
           "q": "Môžem napraviť chybu?",

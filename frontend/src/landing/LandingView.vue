@@ -470,7 +470,6 @@ const secondaryButton =
             </div>
           </div>
           <p class="mt-8 text-center text-sm text-neutral-600 dark:text-neutral-400">{{ t('landing.plans.addOn') }}</p>
-          <p class="mt-2 text-center text-xs text-neutral-500">{{ t('landing.plans.indicative') }}</p>
         </div>
       </section>
 

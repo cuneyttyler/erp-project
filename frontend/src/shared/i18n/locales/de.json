@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Hauptbuch",
-          "body": "Kontenplan basierend auf dem Tekdüzen Hesap Planı, Journaleinträgen, Probebilanz und Konsolidierung mehrerer Unternehmen."
+          "body": "Kontenplan basierend auf dem standard chart of accounts, Journaleinträgen, Probebilanz und Konsolidierung mehrerer Unternehmen."
         },
         "receivables": {
           "title": "Forderungen und Verbindlichkeiten",
@@ -407,10 +407,6 @@
         {
           "q": "Muss ich jedes Modul nutzen?",
           "a": "Nein. Jeder Bereich ist ein Plugin. Beginnen Sie mit den Finanzen und fügen Sie bei Bedarf Lagerbestände, Verkäufe oder Gehaltsabrechnungen hinzu. Durch das Entfernen eines Plugins werden dessen Bildschirme ausgeblendet, ohne dass Daten gelöscht werden."
-        },
-        {
-          "q": "Ist es bereit für die türkische e-Fatura und e-Defter?",
-          "a": "Noch nicht. Die Buchhaltung folgt dem Tekdüzen Hesap Planı und die Lohn- und Gehaltsabrechnung erfolgt nach türkischen Regeln, die direkte E-Dokument-Einreichung bei EU e-Invoicing befindet sich jedoch noch im Aufbau. Es ist der erste Punkt auf der Roadmap."
         },
         {
           "q": "Kann ich einen Fehler rückgängig machen?",

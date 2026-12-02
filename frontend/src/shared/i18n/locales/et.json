@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Pearaamat",
-          "body": "Konto skeem põhineb Tekdüzen Hesap Planıl, päevikukannetel, proovibilansil ja mitme ettevõtte konsolideerimisel."
+          "body": "Konto skeem põhineb standard chart of accountsl, päevikukannetel, proovibilansil ja mitme ettevõtte konsolideerimisel."
         },
         "receivables": {
           "title": "Nõuded ja võlgnevused",
@@ -407,10 +407,6 @@
         {
           "q": "Kas ma pean kasutama kõiki mooduleid?",
           "a": "Ei. Iga valdkond on pistikprogramm. Alustage rahandusest ja lisage vajadusel lao-, müügi- või palgamoodul. Pistikprogrammi eemaldamine peidab selle ekraanid ilma andmeid kustutamata."
-        },
-        {
-          "q": "Kas see on valmis Türgi e-Fatura ja e-Defteri jaoks?",
-          "a": "Veel mitte. Raamatupidamine järgib Tekdüzen Hesap Planı-d ja palgaarvestus järgib Türgi reegleid, kuid otsene e-dokumendi esitamine EU e-Invoicing-ile on endiselt ehitusjärgus. See on juhtplaanis esimene punkt."
         },
         {
           "q": "Kas ma saan vea tagasi võtta?",

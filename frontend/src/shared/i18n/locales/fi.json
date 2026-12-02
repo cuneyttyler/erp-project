@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Pääkirja",
-          "body": "Tilikartta, joka perustuu Tekdüzen Hesap Planı, päiväkirjamerkintöihin, koetilitasapainoon ja moniyrityksen konsolidointiin."
+          "body": "Tilikartta, joka perustuu standard chart of accounts, päiväkirjamerkintöihin, koetilitasapainoon ja moniyrityksen konsolidointiin."
         },
         "receivables": {
           "title": "Saamiset ja maksut",
@@ -407,10 +407,6 @@
         {
           "q": "Täytyykö minun käyttää kaikkia moduuleja?",
           "a": "Ei. Jokainen alue on lisäosa. Aloita taloudesta ja lisää varasto, myynti tai palkanlaskenta tarpeen mukaan. Lisäosan poistaminen piilottaa sen näytöt poistamatta tietoja."
-        },
-        {
-          "q": "Onko se valmis turkkilaisille e-Faturalle ja e-Defterille?",
-          "a": "Ei vielä. Kirjanpito noudattaa Tekdüzen Hesap Planıa ja palkanlaskenta Turkin sääntöjä, mutta suora sähköinen asiakirja EU e-Invoicing:lle on vielä työn alla. Se on tiekartan ensimmäinen kohta."
         },
         {
           "q": "Voinko korjata virheen?",

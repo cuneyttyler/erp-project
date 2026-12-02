@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Bendrasis žurnalas",
-          "body": "Sąskaitų planas pagal Tekdüzen Hesap Planı, žurnalų įrašai, balanso patikrinimas ir kelių įmonių konsolidacija."
+          "body": "Sąskaitų planas pagal standard chart of accounts, žurnalų įrašai, balanso patikrinimas ir kelių įmonių konsolidacija."
         },
         "receivables": {
           "title": "Gautinos ir sumokėtinos sumos",
@@ -407,10 +407,6 @@
         {
           "q": "Ar turiu naudoti kiekvieną modulį?",
           "a": "Ne. Kiekviena sritis yra papildinys. Pradėkite nuo finansų ir pridėkite inventorių, pardavimus ar atlyginimus, kai jų reikia. Pašalinus papildinį, jo ekranai paslepiami neištrinant jokių duomenų."
-        },
-        {
-          "q": "Ar ji paruošta Turkijos e-Fatura ir e-Defter?",
-          "a": "Dar ne. Apskaita atitinka Tekdüzen Hesap Planı, o darbo užmokestis – Turkijos taisykles, tačiau tiesioginis elektroninių dokumentų pateikimas EU e-Invoicing vis dar vykdomas. Tai pirmasis žingsnis kelyje."
         },
         {
           "q": "Ar galiu ištaisyti klaidą?",

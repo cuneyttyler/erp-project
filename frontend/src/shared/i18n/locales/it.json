@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Libro mastro generale",
-          "body": "Piano dei conti basato sul Tekdüzen Hesap Planı, scritture contabili, bilancio di verifica e consolidamento multi-azienda."
+          "body": "Piano dei conti basato sul standard chart of accounts, scritture contabili, bilancio di verifica e consolidamento multi-azienda."
         },
         "receivables": {
           "title": "Crediti e debiti",
@@ -410,7 +410,7 @@
         },
         {
           "q": "È pronto per la e-Fattura e e-Defter turche?",
-          "a": "Non ancora. La contabilità segue il Tekdüzen Hesap Planı e il libro paga segue le regole turche, ma l'invio diretto di documenti elettronici alla EU e-Invoicing è ancora in fase di sviluppo. È il primo punto della roadmap."
+          "a": "Non ancora. La contabilità segue il standard chart of accounts e il libro paga segue le regole turche, ma l'invio diretto di documenti elettronici alla EU e-Invoicing è ancora in fase di sviluppo. È il primo punto della roadmap."
         },
         {
           "q": "Posso annullare un errore?",

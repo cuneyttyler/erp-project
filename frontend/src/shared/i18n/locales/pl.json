@@ -409,10 +409,6 @@
           "a": "Nie. Każdy obszar to wtyczka. Zacznij od finansów i dodawaj zapasy, sprzedaż lub płace, gdy będziesz ich potrzebować. Usunięcie wtyczki ukrywa jej ekrany bez usuwania danych."
         },
         {
-          "q": "Czy jest gotowy na Turkish e-Fatura i e-Defter?",
-          "a": "Jeszcze nie. Księgowość opiera się na planie Tekdüzen Hesap, a płace według tureckich przepisów, ale bezpośrednie składanie dokumentów elektronicznych do EU e-Invoicing jest nadal budowane. To pierwszy punkt na mapie drogowej."
-        },
-        {
           "q": "Czy mogę cofnąć błąd?",
           "a": "Zazwyczaj tak. Tworzenie, edytowanie i usuwanie rekordów można cofnąć z dziennika audytu, podobnie jak kroki takie jak wysłanie faktury czy zatwierdzenie wniosku. Działania przenoszące zapasy lub pieniądze, takie jak odbiór towarów czy sprzedaż POS, są korygowane zwrotem lub wpisem poprawiającym."
         },

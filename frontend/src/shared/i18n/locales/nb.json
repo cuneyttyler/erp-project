@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Hovedbok",
-          "body": "Kontoplan basert på Tekdüzen Hesap Planı, journalføringer, prøvebalanse og konsolidering mellom flere selskaper."
+          "body": "Kontoplan basert på standard chart of accounts, journalføringer, prøvebalanse og konsolidering mellom flere selskaper."
         },
         "receivables": {
           "title": "Fordringer og gjeld",
@@ -407,10 +407,6 @@
         {
           "q": "Må jeg bruke alle modulene?",
           "a": "Nei. Hvert område er et plugin. Start med økonomi og legg til lager, salg eller lønn når du trenger dem. Fjerning av et plugin skjuler skjermene uten å slette noen data."
-        },
-        {
-          "q": "Er det klart for tyrkisk e-Fatura og e-Defter?",
-          "a": "Ikke ennå. Regnskapet følger Tekdüzen Hesap Planı, og lønn følger tyrkiske regler, men direkte e-dokumentinnlevering til EU e-Invoicing er fortsatt under utvikling. Det er det første punktet på veikartet."
         },
         {
           "q": "Kan jeg angre en feil?",

@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "főkönyv",
-          "body": "Számlatérkép a Tekdüzen Hesap Planı alapján, naplóbejegyzések, próbamérleg és több vállalat konszolidációja."
+          "body": "Számlatérkép a standard chart of accounts alapján, naplóbejegyzések, próbamérleg és több vállalat konszolidációja."
         },
         "receivables": {
           "title": "Követelések és törlesztések",
@@ -407,10 +407,6 @@
         {
           "q": "Minden modult használnom kell?",
           "a": "Nem. Minden terület egy plugin. Kezdd a pénzüggyel, és add hozzá az árukészletet, értékesítést vagy a bért, amikor szükséged van rájuk. Egy plugin eltávolítása elrejti a képernyőit anélkül, hogy bármilyen adatot törölne."
-        },
-        {
-          "q": "Készen áll a török e-Fatura és e-Defter számára?",
-          "a": "Még nem. A számvitel a Tekdüzen Hesap Planı szerint zajlik, a bérszámfejtés pedig a török szabályok szerint történik, de a közvetlen e-dokumentumok benyújtása a EU e-Invoicing-hez még folyamatban van. Ez az első pont az ütemtervben."
         },
         {
           "q": "Vissza tudom hozni a hibát?",

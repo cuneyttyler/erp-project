@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Grand livre général",
-          "body": "Plan comptable basé sur le Tekdüzen Hesap Planı, les écritures de journal, la balance de vérification et la consolidation multi-entreprises."
+          "body": "Plan comptable basé sur le standard chart of accounts, les écritures de journal, la balance de vérification et la consolidation multi-entreprises."
         },
         "receivables": {
           "title": "Créances et dettes",
@@ -407,10 +407,6 @@
         {
           "q": "Dois-je utiliser tous les modules ?",
           "a": "Non, chaque zone est un plugin. Commencez par les finances et ajoutez les stocks, les ventes ou la paie lorsque vous en avez besoin. La suppression d'un plugin masque ses écrans sans supprimer aucune donnée."
-        },
-        {
-          "q": "Est-il prêt pour l'e-Fatura et l'e-Defter turcs ?",
-          "a": "Pas encore. La comptabilité suit le Tekdüzen Hesap Planı et la paie suit les règles turques, mais le dépôt direct de documents électroniques auprès du EU e-Invoicing est toujours en cours de construction. C'est le premier élément de la feuille de route."
         },
         {
           "q": "Puis-je réparer une erreur ?",

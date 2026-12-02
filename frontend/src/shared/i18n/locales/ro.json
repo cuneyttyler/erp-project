@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Registrul general",
-          "body": "Planul de conturi bazat pe Tekdüzen Hesap Planı, înregistrările în jurnal, balanța de verificare și consolidarea pentru mai multe companii."
+          "body": "Planul de conturi bazat pe standard chart of accounts, înregistrările în jurnal, balanța de verificare și consolidarea pentru mai multe companii."
         },
         "receivables": {
           "title": "Creanțe și datorii",
@@ -407,10 +407,6 @@
         {
           "q": "Trebuie să folosesc fiecare modul?",
           "a": "Nu. Fiecare domeniu este un plugin. Începe cu finanțele și adaugă inventarul, vânzările sau salariile când ai nevoie de ele. Eliminarea unui plugin ascunde ecranele sale fără a șterge datele."
-        },
-        {
-          "q": "Este pregătit pentru e-Fatura și e-Defter turcește?",
-          "a": "Încă nu. Contabilitatea urmează Tekdüzen Hesap Planı, iar salarizarea urmează regulile turcești, dar depunerea directă a documentelor electronice la EU e-Invoicing este încă în curs de elaborare. Este primul element din foaia de parcurs."
         },
         {
           "q": "Pot să repar o greșeală?",

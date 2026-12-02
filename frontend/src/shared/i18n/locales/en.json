@@ -1038,7 +1038,7 @@
       "items": {
         "ledger": {
           "title": "General ledger",
-          "body": "Chart of accounts based on the Tekdüzen Hesap Planı, journal entries, trial balance, and multi-company consolidation."
+          "body": "Standard chart of accounts, journal entries, trial balance, and multi-company consolidation."
         },
         "receivables": {
           "title": "Receivables and payables",
@@ -1254,10 +1254,6 @@
         {
           "q": "Do I have to use every module?",
           "a": "No. Each area is a plugin. Start with finance and add inventory, sales or payroll when you need them. Removing a plugin hides its screens without deleting any data."
-        },
-        {
-          "q": "Is it ready for European e-Invoicing and tax compliance?",
-          "a": "Not yet. The accounting follows the Tekdüzen Hesap Planı and payroll follows Turkish rules, but direct e-document filing with EU e-Invoicing is still being built. It is the first item on the roadmap."
         },
         {
           "q": "Can I undo a mistake?",

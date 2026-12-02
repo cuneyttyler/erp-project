@@ -191,7 +191,7 @@
       "items": {
         "ledger": {
           "title": "Vispārējā grāmata",
-          "body": "Kontu plāns, balstīts uz Tekdüzen Hesap Planı, žurnāla ieraksti, izmēģinājuma bilance un vairāku uzņēmumu konsolidācija."
+          "body": "Kontu plāns, balstīts uz standard chart of accounts, žurnāla ieraksti, izmēģinājuma bilance un vairāku uzņēmumu konsolidācija."
         },
         "receivables": {
           "title": "Debitoru un kreditoru parādi",
@@ -407,10 +407,6 @@
         {
           "q": "Vai man jāizmanto visi moduli?",
           "a": "Nē. Katra joma ir spraudnis. Sāc ar finansēm un pievieno inventāru, pārdošanu vai algu aprēķinu, kad tas nepieciešams. Spraudņa noņemšana paslēpj tā ekrānus, neizdzēšot datus."
-        },
-        {
-          "q": "Vai tas ir gatavs Turcijas e-Fatura un e-Defter lietošanai?",
-          "a": "Vēl ne. Grāmatvedība seko Tekdüzen Hesap Planı, un algu sistēma – pēc Turcijas noteikumiem, taču tieša e-dokumentu iesniegšana EU e-Invoicing joprojām tiek veidota. Tas ir pirmais punkts ceļvedī."
         },
         {
           "q": "Vai es varu labot kļūdu?",
