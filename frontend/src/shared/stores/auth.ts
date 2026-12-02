@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 
 import { useAIStore } from '@/ai-panel/store'
 import { apiClient } from '@/shared/api/client'
+import { i18n } from '@/shared/i18n'
 import { usePluginStore } from '@/shared/stores/plugins'
 import { useTenantStore, type PackageKey } from '@/shared/stores/tenant'
 
