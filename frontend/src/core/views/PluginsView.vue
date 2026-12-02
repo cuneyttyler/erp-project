@@ -13,21 +13,41 @@ import {
   TableCellsIcon,
   XMarkIcon,
 } from '@heroicons/vue/24/outline'
-import { computed, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute, useRouter } from 'vue-router'
 
 import { plugins as manifests } from '@/plugins/registry'
+import { apiClient } from '@/shared/api/client'
+import { useAuthStore } from '@/shared/stores/auth'
 import { usePluginStore, type WidgetKind, type WidgetSize, type WidgetState } from '@/shared/stores/plugins'
 
 // Plugin management: which plugins this tenant has installed (tenant-wide,
 // admins only) and which widgets are on this user's home panel (per user).
 // Both live here because they're the same act -- deciding what the app
 // shows -- and a widget only exists while its plugin is installed.
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const route = useRoute()
 const router = useRouter()
+const auth = useAuthStore()
 const store = usePluginStore()
+
+const CORE_KEYS = new Set(['entities', 'general_ledger', 'receivables_payables', 'item_catalog'])
+const maxAddons = ref(3)
+const extraSlots = ref(0)
+const enabledAddonCount = computed(() =>
+  manifests.filter((m) => !CORE_KEYS.has(m.key) && store.isEnabled(m.key)).length,
+)
+
+onMounted(async () => {
+  try {
+    const { data } = await apiClient.get<{ max_addons?: number; extra_plugin_slots?: number }>('core/billing/')
+    if (typeof data.max_addons === 'number') maxAddons.value = data.max_addons
+    if (typeof data.extra_plugin_slots === 'number') extraSlots.value = data.extra_plugin_slots
+  } catch {
+    // fallback to 3
+  }
+})
 
 type Tab = 'plugins' | 'widgets'
 const tab = computed<Tab>(() => (route.query.tab === 'widgets' ? 'widgets' : 'plugins'))
@@ -250,6 +270,22 @@ const iconButton =
         <LockClosedIcon class="h-4 w-4 shrink-0" />
         {{ t('plugins.readOnly') }}
       </p>
+
+      <div class="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-blue-200 bg-blue-50/60 px-3.5 py-2.5 text-xs text-neutral-700 dark:border-blue-900/50 dark:bg-blue-950/30 dark:text-neutral-200">
+        <span v-if="auth.user?.tenant?.is_in_trial">
+          {{ locale === 'tr'
+            ? `Deneme sürümü aktif: 4 Çekirdek + tüm ek modüller kullanılabilir (${enabledAddonCount} aktif).`
+            : `Trial active: 4 Core + all add-on plugins available (${enabledAddonCount} active).` }}
+        </span>
+        <span v-else>
+          {{ locale === 'tr'
+            ? `4 Çekirdek Modül dahil · Ek Modüller: ${enabledAddonCount} / ${maxAddons} (3 temel + ${extraSlots} ek)`
+            : `4 Core Plugins included · Add-on Plugins: ${enabledAddonCount} / ${maxAddons} (3 base + ${extraSlots} purchased)` }}
+        </span>
+        <RouterLink to="/settings?tab=billing" class="font-semibold text-blue-600 hover:underline dark:text-blue-400">
+          {{ locale === 'tr' ? 'Ek Modül Satın Al →' : 'Buy Additional Plugins →' }}
+        </RouterLink>
+      </div>
 
       <div class="mt-4 flex flex-wrap items-center gap-3">
         <div class="relative">
