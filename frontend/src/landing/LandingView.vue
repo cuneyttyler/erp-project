@@ -569,8 +569,8 @@ const secondaryButton =
         <div>
           <label class="mb-1 block text-xs text-neutral-500">{{ t('landing.signup.plan') }}</label>
           <select v-model="signupForm.plan" class="w-full rounded border border-neutral-300 px-2.5 py-1.5 text-sm dark:border-neutral-700 dark:bg-neutral-800">
-            <option v-for="tier in tiers" :key="rt(tier.name)" :value="tier.key ? rt(tier.key) : 'starter'">
-              {{ rt(tier.name) }}
+            <option value="starter">
+              {{ locale === 'tr' ? 'Temel Paket (10.000 TL/ay)' : 'Base Plan (€200/mo)' }}
             </option>
           </select>
         </div>
