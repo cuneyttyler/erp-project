@@ -341,6 +341,9 @@ async function cancelSubscription() {
           <div class="text-xs font-semibold text-neutral-900 dark:text-white">
             {{ locale === 'tr' ? 'Temel Paket' : 'Base Plan' }}
           </div>
+          <div class="mt-0.5 text-[11px] text-neutral-500 dark:text-neutral-400">
+            {{ locale === 'tr' ? '4 Çekirdek Modül + 3 ek modül' : '4 Core Plugins + 3 additional plugins' }}
+          </div>
           <div class="mt-1 text-lg font-bold text-blue-600 dark:text-blue-400">
             {{ formatPrice(billingCycle === 'annual' ? Math.round(planMonthlyPrice(p) * 12 * 0.8) : planMonthlyPrice(p)) }}
           </div>
