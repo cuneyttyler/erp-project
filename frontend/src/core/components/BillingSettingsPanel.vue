@@ -339,7 +339,7 @@ async function cancelSubscription() {
           @click="selectedPlan = p.key"
         >
           <div class="text-xs font-semibold text-neutral-900 dark:text-white">
-            {{ locale === 'tr' ? p.name_tr : p.name_en }}
+            {{ locale === 'tr' ? 'Temel Paket' : 'Base Plan' }}
           </div>
           <div class="mt-1 text-lg font-bold text-blue-600 dark:text-blue-400">
             {{ formatPrice(billingCycle === 'annual' ? Math.round(planMonthlyPrice(p) * 12 * 0.8) : planMonthlyPrice(p)) }}
